@@ -49,10 +49,31 @@ pass the checklist at the bottom before it is committed.
   which parts correspond), and it retires after use — no analogies that return
   chapters later as running mascots.
 - Worked examples include the mistake a student would actually make and why it is
-  wrong, not just the clean solution path.
-- Self-check questions demand prediction or application ("ibuprofen has pKa 4.9 —
-  will it be absorbed better in the stomach or the ileum, and why?"), never recall
-  of the previous paragraph's wording.
+  wrong, not just the clean solution path. State the mistake factually; do not
+  editorialise about it ("the classic error" → "a common error is…").
+
+## Examples policy
+
+- Default to normal physiology and homeostasis a lay reader already knows:
+  breathing, exercise, digestion, stomach acid, sweat, urine — and household
+  chemistry (vinegar, fizzy drinks, soap, antacids).
+- Drug examples use household names only: aspirin, paracetamol, ibuprofen,
+  antacids, caffeine, nicotine, alcohol, penicillin, insulin, a dental
+  anaesthetic. No specialist drugs, rare diseases, or procedure-level clinical
+  detail unless the chapter's own topic demands it.
+- A clinical setting may anchor a point in a sentence ("a pH of 7.0 means
+  intensive care"), but the worked example itself should be an everyday process
+  whenever one exists.
+
+## Self-checks: multiple-choice
+
+- Single best answer from four options (A–D). One step of reasoning per question —
+  these exist to build confidence, so a student who followed the chapter should
+  get most of them right. No trick questions, no "all of the above".
+- Each question still demands prediction or application, never recall of the
+  previous paragraph's wording.
+- Every distractor embodies a real mistake. The collapsible answer explains why
+  the correct option is right *and* what error each tempting distractor represents.
 
 ## Banned words and constructions
 
@@ -71,6 +92,14 @@ of", "When it comes to", "plays a (crucial/vital/key) role", "serves as", "acts 
 X, let's look at Y", "Whether you're a … or a …", "not only … but also",
 "On one hand … on the other hand".
 
+**Editorial distance — no commentary on the material itself.** The text explains;
+it never appraises its own content or winks at the reader. Banned: classic,
+famous, well-known, surprisingly, interestingly, notably, importantly,
+counterintuitively, "fun fact", "exam favourite", "exam-grade", beautiful or
+elegant (about content). No stage-whisper parentheticals that step outside the
+explanation to address the reader about the explanation. If a fact is surprising,
+give the numbers and let it surprise.
+
 **Habits:**
 - The rule of three ("fast, efficient, and reliable") — if three parallel items keep
   appearing, cut one or say more about each.
@@ -84,6 +113,13 @@ X, let's look at Y", "Whether you're a … or a …", "not only … but also",
   reader ("as you've cleverly noticed").
 - Symmetric sentence templates repeated across sections (generated text loves
   reusing one syntactic frame).
+- Sentence-openers that dress up emphasis as analysis: Crucially, Critically,
+  Essentially, Ultimately, Fundamentally, Simply put, In essence, In practice,
+  That said, At its core, Here's the thing, The answer lies in.
+- Rhetorical questions as section glue ("So what does this mean for the cell?").
+- Reader-management phrases: "Remember that", "Keep in mind", "Notice that",
+  "As you can see", "think of it as". Show the thing instead of instructing the
+  reader to perceive it.
 
 ## Review checklist (run before committing a chapter)
 

@@ -11,7 +11,7 @@ A Jupyter Book teaching the general and organic chemistry needed for preclinical
 - **Audience:** assume O-level chemistry at most, and rusty. Re-derive concepts; never assume A-level/H2 knowledge or calculus.
 - **Scope discipline:** every topic must serve biochemistry or pharmacology. No synthetic organic chemistry, no mechanism catalogues, no chemistry-exam material. When in doubt, check the PRD non-goals.
 - **Ordering:** later chapters may assume earlier ones, never the reverse. No forward references.
-- **Chapter template:** clinical hook → learning objectives → content with worked examples → "Why this matters for medicine" → self-check questions with collapsible answers (MyST `{dropdown}` or `{admonition}` with `dropdown` class).
+- **Chapter template:** factual hook → learning objectives → content with worked examples → "Why this matters for medicine" (bold-labelled enumeration) → "Check your understanding": multiple-choice questions, four options, single best answer, with collapsible answer explanations (MyST `{dropdown}`).
 - **Language:** British English (ionisation, colour, metabolised). Define every new term at first use. Plain and direct; no condescension.
 - **Figures:** prefer generated over hand-drawn — matplotlib for plots, RDKit from SMILES for chemical structures. Alt text on every figure. Colour-blind-safe palettes.
 

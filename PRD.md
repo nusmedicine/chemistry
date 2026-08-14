@@ -58,11 +58,11 @@ By the end of the book a student can:
 
 ## 6. Pedagogical requirements
 
-- **Clinical anchoring:** every chapter opens with a motivating clinical or biomedical hook and ends with a "Why this matters for medicine" section.
+- **Biomedical anchoring:** every chapter opens with a brief factual hook and ends with a "Why this matters for medicine" section. Examples default to everyday physiology and homeostasis; drug examples use household names only (see WRITING.md examples policy).
 - **Learning objectives:** listed at the top of each chapter; content maps to them.
 - **Progressive build:** strict dependency ordering; later chapters may assume earlier ones but never forward-reference.
 - **Worked examples** for every quantitative skill (concentrations, pH, Henderson–Hasselbalch).
-- **Self-check questions** at the end of each chapter with hidden/collapsible answers.
+- **Self-check MCQs** at the end of each chapter: four options, single best answer, one-step reasoning pitched to build confidence; collapsible answers explain the correct choice and the mistake behind each distractor.
 - **Visual-first:** structures, diagrams, and plots preferred over prose where possible. Interactive figures (e.g. titration curves, energy diagrams, ionisation explorers) where manipulation genuinely aids understanding — see Interactivity strategy below.
 - **Molecular structures** rendered programmatically (RDKit from SMILES) for consistency, or as static images where simpler.
 - **Language:** British English, consistent with NUS conventions. Tone: direct, plain, and friendly; no condescension, no unnecessary jargon; every new term defined at first use.

@@ -121,3 +121,12 @@ superimpose, D/L and R/S (read as fixed labels; assignment rules out of
 scope), single-enantiomer drug (named).
 Notation: wedge (bond towards the viewer) and dash (bond behind the
 page).
+
+## Chapter 13 — Carboxylic acids, amines, and ionisation
+
+Terms: typical pKa ranges (carboxyl ≈ 2–5; amine ≈ 8–11, quoted for the
+protonated form per chapter 7's convention), the ionised form (acid:
+deprotonated and negative; base: protonated and positive), zwitterion,
+hydrochloride salt (named, from medicine labels), amino acid transport
+channels (named), the neutral-form-crosses-membranes rule.
+Notation: COO⁻ and NH₃⁺ charged-group formulas.

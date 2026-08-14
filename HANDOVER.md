@@ -143,12 +143,12 @@ reused tabs restore old slider/form state, which can look like a bug.
    where they earn their place; static seaborn/RDKit figures otherwise
    (RDKit-from-SMILES pipeline proven in ch 10's figure script); five
    `{chem-mcq}` plus one `{chem-progress}` per chapter; ledger sweep every
-   time. Chapters 10–12 are drafted and verified (10 carbon frameworks;
-   11 functional groups with the chem-groupspot widget; 12 stereochemistry,
-   whose L/D-alanine SDFs are generated locally by the ch12 figure script —
-   RDKit ETKDG embed + MMFF optimise, seeded for reproducible builds — not
-   downloaded). Chapter 13 (acids, amines, ionisation) is next; it should
-   reuse `{chem-ionisation}` for carboxyl/amine examples. Part II order
+   time. Chapters 10–13 are drafted and verified (10 carbon frameworks;
+   11 functional groups + chem-groupspot; 12 stereochemistry +
+   chem-superpose, its alanine pair embedded/aligned locally by the ch12
+   figure script — no downloads; 13 ionisation, reusing `{chem-ionisation}`
+   for aspirin and adrenaline). Chapter 14 (carbonyl chemistry) is next,
+   then 15 (condensation/hydrolysis) completes Part II. Part II order
    after the August 2026 swap:
    10 frameworks · 11 functional groups · 12 stereochemistry ·
    13 acids/amines/ionisation · 14 carbonyl chemistry · 15 condensation/

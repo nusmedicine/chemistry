@@ -15,24 +15,25 @@ project:
         - file: content/part1-foundations/01-atoms-and-elements.md
         - file: content/part1-foundations/02-chemical-bonding.md
         - file: content/part1-foundations/03-shape-and-intermolecular-forces.md
-        - file: content/part1-foundations/04-moles-and-concentration.md
-        - file: content/part1-foundations/05-equilibrium.md
-        - file: content/part1-foundations/06-acids-bases-buffers.md
-        - file: content/part1-foundations/07-energy-and-rates.md
-        - file: content/part1-foundations/08-redox.md
+        - file: content/part1-foundations/04-chemical-reactions.md
+        - file: content/part1-foundations/05-moles-and-concentration.md
+        - file: content/part1-foundations/06-equilibrium.md
+        - file: content/part1-foundations/07-acids-bases-buffers.md
+        - file: content/part1-foundations/08-energy-and-rates.md
+        - file: content/part1-foundations/09-redox.md
     - title: Part II — Organic chemistry for the life sciences
       children:
-        - file: content/part2-organic/09-carbon-frameworks.md
-        - file: content/part2-organic/10-functional-groups.md
-        - file: content/part2-organic/11-stereochemistry.md
-        - file: content/part2-organic/12-carbonyl-chemistry.md
-        - file: content/part2-organic/13-acids-amines-ionisation.md
-        - file: content/part2-organic/14-condensation-hydrolysis.md
+        - file: content/part2-organic/10-carbon-frameworks.md
+        - file: content/part2-organic/11-functional-groups.md
+        - file: content/part2-organic/12-stereochemistry.md
+        - file: content/part2-organic/13-carbonyl-chemistry.md
+        - file: content/part2-organic/14-acids-amines-ionisation.md
+        - file: content/part2-organic/15-condensation-hydrolysis.md
     - title: Part III — Bridge to biochemistry and pharmacology
       children:
-        - file: content/part3-bridge/15-biomolecules.md
-        - file: content/part3-bridge/16-molecular-recognition.md
-        - file: content/part3-bridge/17-drug-chemistry.md
+        - file: content/part3-bridge/16-biomolecules.md
+        - file: content/part3-bridge/17-molecular-recognition.md
+        - file: content/part3-bridge/18-drug-chemistry.md
     - title: Appendix
       children:
         - file: content/widgets-demo.md

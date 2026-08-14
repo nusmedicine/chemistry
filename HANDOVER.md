@@ -28,18 +28,23 @@ captures the whole stack recipe for reuse in other projects.
 ## Current status (August 2026)
 
 - **M1 complete**; M2 (Part I) most of the way through.
-- **Part I was resequenced in August 2026** (scaffolding review): equilibrium
-  was split out of the old thermodynamics chapter and moved *before* acids so
-  Ka/buffers never lean on untaught concepts. Current order:
-  1 atoms · 2 bonding · 3 shape/forces · 4 moles/concentration ·
-  5 equilibrium · 6 acids/bases/buffers · 7 reaction energy and rates ·
-  8 redox.
-- **Drafted and verified: chapters 1–6.** Chapter 6 (acids) is the original
+- **Part I was resequenced twice in August 2026** after scaffolding reviews:
+  first, equilibrium was split out of thermodynamics and moved before acids;
+  second, a curse-of-knowledge audit found the book used reactions, equations,
+  → and ⇌ without ever teaching them — a new "Chemical reactions" chapter was
+  inserted as ch 4 (GCSE order: equations before moles) and everything after
+  shifted by one. The book is now 18 chapters. Current Part I order:
+  1 atoms · 2 bonding · 3 shape/forces · 4 chemical reactions ·
+  5 moles/concentration · 6 equilibrium · 7 acids/bases/buffers ·
+  8 reaction energy and rates · 9 redox.
+- **[LEDGER.md](LEDGER.md) is the defence against recurrence**: every term and
+  notation each chapter introduces, with a mandatory pre-commit sweep (rule in
+  WRITING.md). Keep it current in the same commit as any chapter change.
+- **Drafted and verified: chapters 1–7.** Chapter 7 (acids) is the original
   style-calibration sample; match its voice, widget usage, and MCQ style.
-- **Chapter 7 is a partial draft**: the ΔG/spontaneity/coupling/ATP sections
-  are final (moved from the old chapter 6); the rate/activation/enzyme
-  sections are stubs awaiting the chapter 7 writing pass. Chapter 8 (redox)
-  and Parts II–III are stubs.
+- **Chapter 8 is a partial draft**: the ΔG/spontaneity/coupling/ATP sections
+  are final; the rate/activation/enzyme sections are stubs awaiting the
+  writing pass. Chapter 9 (redox) and Parts II–III are stubs.
 
 ## The widget toolkit (all proven, all theme-aware)
 
@@ -47,11 +52,11 @@ captures the whole stack recipe for reuse in other projects.
 | --- | --- | --- |
 | `{chem-atom}` | Electron-shell viewer, H through Ca, valence highlighted | Ch 1 |
 | `{chem-bond}` | Electron-pair tug-of-war across the covalent–polar–ionic continuum | Ch 2 |
-| `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 15–17 |
-| `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 4 |
-| `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 5 |
-| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 6; later 13, 17 |
-| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 6 |
+| `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 16–18 |
+| `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 5 |
+| `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 6 |
+| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 7; later 14, 18 |
+| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 7 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 
@@ -102,9 +107,10 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. Finish chapter 7 (rate/activation-energy/enzyme sections plus three more
+1. Finish chapter 8 (rate/activation-energy/enzyme sections plus three more
    MCQs — the ΔG half is already final).
-2. Draft chapter 8 (redox), completing Part I.
-3. Then Part II, chapter by chapter, to the chapter 6 standard (widgets where
+2. Draft chapter 9 (redox), completing Part I.
+3. Then Part II, chapter by chapter, to the chapter 7 standard (widgets where
    they earn their place; static seaborn/RDKit figures otherwise; five
-   `{chem-mcq}` plus one `{chem-progress}` per chapter).
+   `{chem-mcq}` plus one `{chem-progress}` per chapter; ledger sweep every
+   time).

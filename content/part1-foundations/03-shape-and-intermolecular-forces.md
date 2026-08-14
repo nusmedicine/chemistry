@@ -74,7 +74,7 @@ Soap works by cheating both sides:
 
 :::{figure} figures/soap-micelle.svg
 :alt: Left: a single soap molecule drawn as an amber charged head with a zigzag hydrocarbon tail labelled as having no charges anywhere. Right: fourteen soap molecules arranged in a ring around a grease droplet, tails buried inward in the grease and heads facing outward into the water, forming a micelle.
-A soap molecule is two chapters in one: a charged, water-loving head and a nonpolar, water-fearing tail. Around grease, the tails bury themselves and the heads face the water — the parcel, a micelle, rinses away.
+A soap molecule has two agendas: a charged, water-loving head and a nonpolar, water-fearing tail. Around grease, the tails bury themselves and the heads face the water — the parcel, a micelle, rinses away.
 :::
 
 A molecule with a hydrophilic end and a hydrophobic end is called **amphipathic**, and the trick is bigger than washing-up. Cell membranes are built from amphipathic molecules running the same manoeuvre — Part III opens that door.
@@ -85,7 +85,7 @@ Three previews of later chapters:
 
 - **Membranes.** Every cell is wrapped in a double layer of amphipathic molecules, tails inward — the hydrophobic effect holding your anatomy together at the smallest scale.
 - **Protein shape.** Proteins fold with hydrogen bonds and bury their nonpolar parts in hydrophobic cores; the forces of this chapter set the shapes of Part III.
-- **Which drugs dissolve where.** "Like dissolves like" plus chapter 5's ionisation decides whether a medicine dissolves in gut fluid and crosses a fatty membrane — chapter 17's central trade-off.
+- **Which drugs dissolve where.** "Like dissolves like" plus chapter 7's ionisation decides whether a medicine dissolves in gut fluid and crosses a fatty membrane — chapter 18's central trade-off.
 
 ## Check your understanding
 

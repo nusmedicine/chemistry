@@ -17,7 +17,7 @@ By the end of this chapter you can:
 
 ## Downhill and uphill
 
-Equilibrium (chapter 5) answers *where* a reaction rests. The first question of this chapter is *which way it rolls to get there* — and reactions, like balls, roll downhill.
+Equilibrium (chapter 6) answers *where* a reaction rests. The first question of this chapter is *which way it rolls to get there* — and reactions, like balls, roll downhill.
 
 The steepness and direction of the hill is written **ΔG** ("delta G", the Gibbs energy change). A reaction with **negative ΔG** is downhill: it releases energy and happens unaided. Positive ΔG is uphill: left to itself, it does not go. Burning glucose to CO₂ and water is steeply downhill — the reaction your body runs for a living. Building a protein from small molecules is uphill.
 

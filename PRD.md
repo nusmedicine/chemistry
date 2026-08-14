@@ -37,24 +37,25 @@ By the end of the book a student can:
 1. **Atoms and elements** — atomic structure, electron shells/orbitals (qualitative), periodic trends for biologically relevant elements (CHNOPS, Na, K, Ca, Cl, Fe, Mg, Zn, I).
 2. **Chemical bonding** — ionic vs covalent, electronegativity, polarity, dipoles.
 3. **Molecular shape and intermolecular forces** — VSEPR (qualitative), hydrogen bonding, van der Waals, hydrophobic effect. *Bridge: water, protein folding, membranes.*
-4. **Amount of substance and concentration** — moles, molarity, dilutions, clinical units and unit conversion. *Bridge: lab values, drug dosing.*
-5. **Equilibrium** — dynamic equilibrium, the equilibrium constant, Le Chatelier's principle (qualitative), open systems. *Bridge: haemoglobin loading, drug–receptor binding.*
-6. **Water, acids, bases, and buffers** — pH, Ka/pKa as equilibrium constants, conjugate pairs, Henderson–Hasselbalch, titration curves, buffers as Le Chatelier at work. *Bridge: bicarbonate buffer, acid–base physiology.*
-7. **Reaction energy and rates** — ΔG and spontaneity, coupled reactions and ATP, reaction rates, activation energy, catalysis. *Bridge: metabolic pathway logic, enzymes, Michaelis–Menten intuition.*
-8. **Oxidation and reduction** — oxidation states, electron transfer, redox couples. *Bridge: NAD⁺/NADH, FAD, electron transport chain.*
+4. **Chemical reactions** — reactants and products, conservation of atoms, reading and balancing equations, coefficients vs subscripts, exothermic/endothermic (qualitative), reversible reactions and the ⇌ arrow. *Bridge: respiration as the managed burn, digestion as bond accounting.*
+5. **Amount of substance and concentration** — moles, molarity, dilutions, clinical units and unit conversion. *Bridge: lab values, drug dosing.*
+6. **Equilibrium** — dynamic equilibrium, the equilibrium constant, Le Chatelier's principle (qualitative), open systems. *Bridge: haemoglobin loading, drug–receptor binding.*
+7. **Water, acids, bases, and buffers** — pH, Ka/pKa as equilibrium constants, conjugate pairs, Henderson–Hasselbalch, titration curves, buffers as Le Chatelier at work. *Bridge: bicarbonate buffer, acid–base physiology.*
+8. **Reaction energy and rates** — ΔG and spontaneity, coupled reactions and ATP, reaction rates, activation energy, catalysis. *Bridge: metabolic pathway logic, enzymes, Michaelis–Menten intuition.*
+9. **Oxidation and reduction** — oxidation states, electron transfer, redox couples. *Bridge: NAD⁺/NADH, FAD, electron transport chain.*
 
 ### Part II — Organic chemistry for the life sciences
-9. **Carbon frameworks** — hybridisation (qualitative), skeletal formulae, drawing and reading organic structures.
-10. **Functional groups** — hydroxyl, carbonyl (aldehyde/ketone), carboxyl, amino, amide, ester, ether, thiol, phosphate; recognising them in biomolecules and drugs.
-11. **Isomerism and stereochemistry** — structural isomers, cis/trans, chirality, enantiomers, R/S and D/L conventions. *Bridge: L-amino acids, D-sugars, thalidomide, single-enantiomer drugs.*
-12. **Reactions of the carbonyl group** — nucleophilic addition, hemiacetals/acetals, imines. *Bridge: sugar ring forms, glycation (HbA1c), pyridoxal phosphate.*
-13. **Carboxylic acids, amines, and ionisation** — pKa of functional groups, charge state at physiological pH, zwitterions. *Bridge: amino acids, drug absorption and distribution.*
-14. **Condensation and hydrolysis** — esters, amides, phosphoesters/anhydrides; making and breaking biological polymers. *Bridge: peptide bonds, triglycerides, DNA backbone, ATP.*
+10. **Carbon frameworks** — hybridisation (qualitative), skeletal formulae, drawing and reading organic structures.
+11. **Functional groups** — hydroxyl, carbonyl (aldehyde/ketone), carboxyl, amino, amide, ester, ether, thiol, phosphate; recognising them in biomolecules and drugs.
+12. **Isomerism and stereochemistry** — structural isomers, cis/trans, chirality, enantiomers, R/S and D/L conventions. *Bridge: L-amino acids, D-sugars, thalidomide, single-enantiomer drugs.*
+13. **Reactions of the carbonyl group** — nucleophilic addition, hemiacetals/acetals, imines. *Bridge: sugar ring forms, glycation (HbA1c), pyridoxal phosphate.*
+14. **Carboxylic acids, amines, and ionisation** — pKa of functional groups, charge state at physiological pH, zwitterions. *Bridge: amino acids, drug absorption and distribution.*
+15. **Condensation and hydrolysis** — esters, amides, phosphoesters/anhydrides; making and breaking biological polymers. *Bridge: peptide bonds, triglycerides, DNA backbone, ATP.*
 
 ### Part III — Bridge to biochemistry and pharmacology
-15. **The biomolecules** — carbohydrates, lipids, amino acids and proteins, nucleotides, viewed as applied functional-group chemistry.
-16. **Molecular recognition** — non-covalent binding, complementarity, affinity; receptor–ligand and enzyme–substrate interactions.
-17. **The chemistry of drugs** — ionisation and pKa in absorption, lipophilicity (logP), the chemistry of phase I/II drug metabolism, prodrugs; worked examples with common drugs (aspirin, paracetamol, penicillin, omeprazole).
+16. **The biomolecules** — carbohydrates, lipids, amino acids and proteins, nucleotides, viewed as applied functional-group chemistry.
+17. **Molecular recognition** — non-covalent binding, complementarity, affinity; receptor–ligand and enzyme–substrate interactions.
+18. **The chemistry of drugs** — ionisation and pKa in absorption, lipophilicity (logP), the chemistry of phase I/II drug metabolism, prodrugs; worked examples with common drugs (aspirin, paracetamol, penicillin, omeprazole).
 
 ## 6. Pedagogical requirements
 

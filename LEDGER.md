@@ -1,0 +1,75 @@
+# Taught ledger
+
+The cumulative record of every term and every piece of notation the book has
+introduced, chapter by chapter. Purpose: defeat the curse of knowledge. A
+novice reader owns *only* what appears above the line they are reading.
+
+**The rule:** before committing a chapter, sweep its text for every technical
+term and every piece of notation (arrows, brackets, subscripts, symbols). Each
+one must either appear in an earlier chapter's ledger entry or be introduced —
+defined at first use — in the chapter itself, and added to this ledger in the
+same commit. Anything that fails the sweep is a gap: teach it or move it.
+"Obvious" is not an exemption; the reactions-before-equilibrium gap this file
+exists to prevent was made of obvious things.
+
+## Chapter 1 — Atoms and elements
+
+Terms: atom, nucleus, proton, neutron, electron, charge (+/−), atomic number,
+element, mass number, isotope, shell, outer shell, valence electrons, ion,
+electrolyte, CHNOPS, trace element, periodic table, group/column.
+Notation: element symbols (H, C, Na…), shell configurations "2, 8, 1",
+ion charges Na⁺ / Cl⁻ / Ca²⁺, carbon-12 style isotope names, 10²¹-style powers
+of ten (large counts).
+
+## Chapter 2 — Chemical bonding
+
+Terms: ionic bond, lattice, covalent bond, molecule, shared pair, double bond,
+triple bond, electronegativity, polar/nonpolar bond, dipole, partial charge.
+Notation: chemical formulas (H₂O, CO₂, CH₄, NaCl, MgCl₂ — subscripts as
+identity), bond lines (O=O, N≡N), δ+ / δ−, ΔEN.
+
+## Chapter 3 — Molecular shape and intermolecular forces
+
+Terms: lone pair, tetrahedron/tetrahedral, bent, pyramid, bond angle, polar
+molecule, hydrogen bond, dispersion forces, van der Waals forces, like
+dissolves like, hydrophobic, hydrophilic, hydrophobic effect, amphipathic,
+micelle, physical change (boiling/melting/dissolving leave molecules intact).
+Notation: degree angles (109.5°), dashed H-bond lines in figures.
+
+## Chapter 4 — Chemical reactions
+
+Terms: chemical reaction, reactant, product, conservation of atoms, chemical
+equation, coefficient (vs subscript), balanced equation, exothermic,
+endothermic, reversible reaction.
+Notation: the reaction arrow →, coefficients (2 H₂O), the double arrow ⇌.
+
+## Chapter 5 — Amount of substance and concentration
+
+Terms: mole, molar mass, concentration, solute, solvent, dilution, molarity.
+Notation: mol, g/mol, mol/L, mmol/L, µmol/L, nmol/L, prefixes milli/micro/nano,
+scientific notation refresher (10⁻³ etc.), C₁V₁ = C₂V₂, mg/dL.
+
+## Chapter 6 — Equilibrium
+
+Terms: dynamic equilibrium, equilibrium constant, Le Chatelier's principle,
+open vs closed system.
+Notation: K, square brackets [A] for concentration in expressions.
+
+## Chapter 7 — Water, acids, bases, and buffers
+
+Terms: pH, acid (proton donor), base (proton acceptor), conjugate pair,
+strong/weak acid, Ka, pKa, ionised/un-ionised, buffer, half-equivalence,
+equivalence point, titration.
+Notation: pH = −log₁₀[H⁺], pKa, Henderson–Hasselbalch equation, HA / A⁻ / B /
+BH⁺ shorthand.
+
+## Chapter 8 — Reaction energy and rates (partial)
+
+Terms so far: ΔG (Gibbs energy change), spontaneous (energetically allowed),
+activation energy (named, not yet taught), coupled reactions, ATP/ADP.
+Terms pending the writing pass: reaction rate, catalyst, enzyme.
+Notation: ΔG sign convention.
+
+## Chapter 9 — Oxidation and reduction (stub)
+
+Pending.

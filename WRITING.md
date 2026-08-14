@@ -149,6 +149,17 @@ cross-reference ("as chapter 2 described").
   "As you can see", "think of it as". Show the thing instead of instructing the
   reader to perceive it.
 
+## The ledger sweep (curse-of-knowledge defence)
+
+[LEDGER.md](LEDGER.md) records every term and notation each chapter introduces.
+Before committing a chapter, sweep its text for every technical term and every
+piece of notation — arrows, brackets, subscripts, Greek letters, symbols — and
+check each against the ledger of earlier chapters. Anything unlisted must be
+taught in the chapter (and added to the ledger in the same commit) or the
+chapter is in the wrong place. The expert's fluency is the enemy here: the most
+dangerous presuppositions are the ones too basic to notice, like "what a
+chemical reaction is".
+
 ## Review checklist (run before committing a chapter)
 
 1. Read a random paragraph aloud. If it sounds like a press release or a listicle,
@@ -162,3 +173,5 @@ cross-reference ("as chapter 2 described").
 6. Do the self-checks require thought, or could they be answered by re-reading the
    previous paragraph?
 7. British spelling pass (ionise, -ise verbs, colour, oesophagus).
+8. Ledger sweep: every term and notation either appears in an earlier chapter's
+   LEDGER.md entry or is introduced here and added to the ledger.

@@ -13,14 +13,20 @@ pass the checklist at the bottom before it is committed.
 - Confident and plain. State facts without cushioning. Where there is genuine
   uncertainty or simplification, say so once, precisely ("this model breaks down for
   concentrated solutions; that won't matter in this book").
-- British English throughout (ionisation, metabolised, colour). SI units plus the
-  clinical units used in Singapore practice (mmol/L).
+- Dry wit is allowed, sparingly — understated, never jokey, only where it helps
+  something stick. Well under one instance per section; if in doubt, cut it.
+- British English throughout (ionisation, metabolised, colour).
+- Localise to Singapore practice: mmol/L and local lab reference ranges, SG
+  formulary drug choices, locally relevant conditions (G6PD deficiency,
+  thalassaemia) where they fit the chemistry being taught.
 
 ## Structure
 
-- Start every chapter and most sections from something concrete: a patient, a lab
-  value, a drug, a number — then develop the chemistry that explains it. Never open
-  with a definition of the field or a survey of what the chapter will cover.
+- Open every chapter with a **brief factual hook** — a striking fact or number, not
+  a narrative patient vignette ("your arterial pH moves by less than 0.05 all day;
+  this chapter is about the chemistry that pins it there"). Sections likewise start
+  concrete: a lab value, a drug, a number. Never open with a definition of the
+  field or a survey of what the chapter will cover.
 - One idea per paragraph. Vary paragraph length deliberately — a one-sentence
   paragraph is a legitimate emphasis tool.
 - Prose is the default. Bullet lists only for true enumerations (a set of named

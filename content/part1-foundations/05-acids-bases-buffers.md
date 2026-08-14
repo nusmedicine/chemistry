@@ -20,7 +20,7 @@ $$
 \mathrm{pH} = -\log_{10}[\mathrm{H^+}]
 $$
 
-Two consequences follow. First, small pH differences are large concentration differences: one pH unit is a tenfold change in $[\mathrm{H^+}]$, so stomach acid at pH 1.5 (about 30 mmol/L of $\mathrm{H^+}$) is nearly a million times more acidic than blood at pH 7.4 (about 40 *nano*mol/L). Second, the scale runs backwards — more acid means a lower number. A fall from pH 7.4 to 7.1 sounds small; it is a doubling of hydrogen ion concentration.
+Two consequences follow. First, small pH differences are large concentration differences: one pH unit is a tenfold change in $[\mathrm{H^+}]$, so stomach acid at pH 1.5 (about 30 mmol/L of $\mathrm{H^+}$) is nearly a million times more acidic than blood at pH 7.4 (about 40 *nano*mol/L — the leftmost point on chapter 4's blood chart, five orders below sodium). Second, the scale runs backwards — more acid means a lower number. A fall from pH 7.4 to 7.1 sounds small; it is a doubling of hydrogen ion concentration.
 
 :::{figure} figures/ph-scale.svg
 :alt: A pH number line from 0 to 14 marking gastric acid at pH 1.5 to 2, typical urine at 6, pure water at 7, arterial blood highlighted in a narrow band at 7.35 to 7.45, and pancreatic secretions at 8.3.

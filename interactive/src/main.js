@@ -9,6 +9,7 @@ import './ChapterProgress.svelte';
 import './AtomViewer.svelte';
 import './BondExplorer.svelte';
 import './DilutionExplorer.svelte';
+import './LeChatelier.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -33,6 +34,7 @@ const WIDGETS = {
   'chem-atom': ['element'],
   'chem-bond': ['pair'],
   'chem-dilution': [],
+  'chem-lechatelier': [],
 };
 
 const upgraded = new WeakSet();

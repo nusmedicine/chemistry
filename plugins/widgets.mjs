@@ -157,9 +157,17 @@ const dilution = {
   },
 };
 
+const lechatelier = {
+  name: 'chem-lechatelier',
+  doc: 'Le Chatelier explorer: disturb an A-to-B equilibrium and watch the mixture convert its way back to the fixed ratio.',
+  run() {
+    return [{ type: 'html', value: '<div class="chem-widget chem-lechatelier"></div>' }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier],
 };
 
 export default plugin;

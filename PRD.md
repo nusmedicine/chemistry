@@ -38,9 +38,9 @@ By the end of the book a student can:
 2. **Chemical bonding** — ionic vs covalent, electronegativity, polarity, dipoles.
 3. **Molecular shape and intermolecular forces** — VSEPR (qualitative), hydrogen bonding, van der Waals, hydrophobic effect. *Bridge: water, protein folding, membranes.*
 4. **Amount of substance and concentration** — moles, molarity, dilutions, clinical units and unit conversion. *Bridge: lab values, drug dosing.*
-5. **Water, acids, bases, and buffers** — pH, Ka/pKa, conjugate pairs, Henderson–Hasselbalch, titration curves. *Bridge: bicarbonate buffer, acid–base physiology.*
-6. **Equilibrium and thermodynamics** — Le Chatelier (qualitative), ΔG, spontaneity, coupled reactions. *Bridge: ATP, metabolic pathway logic.*
-7. **Kinetics and catalysis** — reaction rates, activation energy, catalysts. *Bridge: enzymes, Michaelis–Menten intuition.*
+5. **Equilibrium** — dynamic equilibrium, the equilibrium constant, Le Chatelier's principle (qualitative), open systems. *Bridge: haemoglobin loading, drug–receptor binding.*
+6. **Water, acids, bases, and buffers** — pH, Ka/pKa as equilibrium constants, conjugate pairs, Henderson–Hasselbalch, titration curves, buffers as Le Chatelier at work. *Bridge: bicarbonate buffer, acid–base physiology.*
+7. **Reaction energy and rates** — ΔG and spontaneity, coupled reactions and ATP, reaction rates, activation energy, catalysis. *Bridge: metabolic pathway logic, enzymes, Michaelis–Menten intuition.*
 8. **Oxidation and reduction** — oxidation states, electron transfer, redox couples. *Bridge: NAD⁺/NADH, FAD, electron transport chain.*
 
 ### Part II — Organic chemistry for the life sciences

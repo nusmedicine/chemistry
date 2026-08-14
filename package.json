@@ -5,7 +5,7 @@
   "description": "Chemistry Foundations for Medicine - Jupyter Book 2 (MyST) textbook",
   "scripts": {
     "start": "myst start",
-    "build": "npm run build:widgets && myst build --html && node scripts/postbuild-widgets.mjs",
+    "build": "node scripts/build-site.mjs",
     "build:widgets": "npm run build --prefix interactive"
   },
   "devDependencies": {

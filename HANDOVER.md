@@ -27,21 +27,31 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1 complete.** Site scaffold, all 17 chapter stubs in the TOC, build
-  pipeline, widget pipeline proven end to end.
-- **Chapter 5 (acids/bases/buffers) fully drafted and style-calibrated.** It is
-  the calibration sample: match its voice, structure, widget usage, and MCQ
-  style in every other chapter.
-- **Chapters 1–4, 6–17 are stubs.** Next milestone is M2: draft Part I
-  (chapters 1–4, 6–8), Python figure pipeline per chapter as needed.
+- **M1 complete**; M2 (Part I) most of the way through.
+- **Part I was resequenced in August 2026** (scaffolding review): equilibrium
+  was split out of the old thermodynamics chapter and moved *before* acids so
+  Ka/buffers never lean on untaught concepts. Current order:
+  1 atoms · 2 bonding · 3 shape/forces · 4 moles/concentration ·
+  5 equilibrium · 6 acids/bases/buffers · 7 reaction energy and rates ·
+  8 redox.
+- **Drafted and verified: chapters 1–6.** Chapter 6 (acids) is the original
+  style-calibration sample; match its voice, widget usage, and MCQ style.
+- **Chapter 7 is a partial draft**: the ΔG/spontaneity/coupling/ATP sections
+  are final (moved from the old chapter 6); the rate/activation/enzyme
+  sections are stubs awaiting the chapter 7 writing pass. Chapter 8 (redox)
+  and Parts II–III are stubs.
 
 ## The widget toolkit (all proven, all theme-aware)
 
 | Directive | What it does | Chapter use |
 | --- | --- | --- |
-| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 5; later 13, 17 |
-| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 5 |
-| `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/` | Ch 3, 15–17 |
+| `{chem-atom}` | Electron-shell viewer, H through Ca, valence highlighted | Ch 1 |
+| `{chem-bond}` | Electron-pair tug-of-war across the covalent–polar–ionic continuum | Ch 2 |
+| `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 15–17 |
+| `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 4 |
+| `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 5 |
+| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 6; later 13, 17 |
+| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 6 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 
@@ -85,9 +95,6 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Open questions
 
-- **Chapter 5/6 ordering:** ch 5 uses a qualitative equilibrium primer and
-  points to ch 6. Swapping them (equilibrium first) was flagged as an option;
-  owner has not decided. Cheap to do now, expensive after Part I is drafted.
 - Deployment target (GitHub Pages vs Netlify) unchosen; BASE_URL handling in
   the postbuild script exists but is untested under a subpath.
 - mystmd may ship `site.options.scripts` (myst-theme#437) — if it lands, the
@@ -95,9 +102,9 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. M2: draft chapters 1–4 and 6–8 to chapter 5's standard (widgets where they
-   earn their place; static seaborn/RDKit figures otherwise; five `{chem-mcq}`
-   plus one `{chem-progress}` per chapter).
-2. Generate per-chapter figures via scripts in `scripts/figures/` (commit both
-   script and SVG output).
-3. Consider the ch 5/6 swap before drafting ch 6.
+1. Finish chapter 7 (rate/activation-energy/enzyme sections plus three more
+   MCQs — the ΔG half is already final).
+2. Draft chapter 8 (redox), completing Part I.
+3. Then Part II, chapter by chapter, to the chapter 6 standard (widgets where
+   they earn their place; static seaborn/RDKit figures otherwise; five
+   `{chem-mcq}` plus one `{chem-progress}` per chapter).

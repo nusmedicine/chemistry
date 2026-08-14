@@ -48,7 +48,7 @@ Built site lands in `_build/html/`. A build with cell-execution errors or MyST w
 
 ## Repository conventions
 
-- Content lives under `content/` grouped by part (`part1-foundations/`, `part2-organic/`, `part3-bridge/`); one file per chapter, named `NN-slug.md` (e.g. `05-acids-bases-buffers.md`).
+- Content lives under `content/` grouped by part (`part1-foundations/`, `part2-organic/`, `part3-bridge/`); one file per chapter, named `NN-slug.md` (e.g. `06-acids-bases-buffers.md`).
 - The `toc:` in `myst.yml` is the single source of truth for chapter order; keep it in sync with the PRD outline.
 - Interactive widget source in `interactive/` (Svelte); compiled bundle is a build artefact.
 - `_build/`, `node_modules/`, and compiled bundles are git-ignored; never commit build output.

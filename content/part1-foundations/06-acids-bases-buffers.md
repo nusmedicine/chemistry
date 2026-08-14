@@ -39,7 +39,7 @@ $$
 \mathrm{HA \rightleftharpoons H^+ + A^-}
 $$
 
-settling into a dynamic balance in which the forward and reverse rates are equal. This two-way balance is an equilibrium — chapter 6's subject. The balance point is a fixed, measurable property of each acid, written as an equilibrium constant:
+settling into the dynamic equilibrium of chapter 5: both directions running, the amounts holding steady. The balance point is a fixed property of each acid, written as its own equilibrium constant:
 
 $$
 K_\mathrm{a} = \frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}
@@ -71,7 +71,7 @@ $$
 
 The equation is a see-saw with the p*K*{sub}`a` at its pivot. When pH equals p*K*{sub}`a`, the log term is zero and the two forms are balanced. Each pH unit above the p*K*{sub}`a` multiplies the deprotonated share tenfold; each unit below multiplies the protonated share tenfold.
 
-In the explorer below, every circle is one molecule and the two pools are the two forms. Drag the pH and molecules migrate between the pools. Then hold still: the trading continues, one molecule dissociating while another re-associates, in equal numbers each way. That endless equal exchange is what the word *equilibrium* means:
+The explorer below is chapter 5's two-pool picture with pH in charge of the balance point. Every circle is one molecule; the pools are the two forms. Drag the pH and the equilibrium shifts; hold still and the equal two-way trading carries on:
 
 :::{chem-ionisation} acetic acid (vinegar)
 :pka: 4.76
@@ -107,7 +107,7 @@ A common error is writing the ratio upside down, $10^{6.1-7.4}$, which concludes
 
 Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet blood pH barely moves. The reason is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
 
-Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). Either way, the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
+Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is chapter 5's Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
 
 A buffer only works while both partners are present in quantity. Once the ratio passes about 10:1 in either direction — one pH unit either side of the p*K*{sub}`a` — the minority partner is nearly exhausted and resistance collapses:
 
@@ -131,7 +131,7 @@ $$
 \mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}
 $$
 
-This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, draining the left-hand side and pulling $\mathrm{H^+}$ back into water. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is an *open* system with a vent and a refill line. That plumbing, not the chemistry alone, is what lets it defend pH 7.4.
+This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the equilibrium chases the loss leftwards, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is chapter 5's opened bottle run under management — an *open* system with a vent and a refill line. That plumbing, not the chemistry alone, is what lets it defend pH 7.4.
 
 ## Why this matters for medicine
 

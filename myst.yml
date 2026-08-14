@@ -16,9 +16,9 @@ project:
         - file: content/part1-foundations/02-chemical-bonding.md
         - file: content/part1-foundations/03-shape-and-intermolecular-forces.md
         - file: content/part1-foundations/04-moles-and-concentration.md
-        - file: content/part1-foundations/05-acids-bases-buffers.md
-        - file: content/part1-foundations/06-equilibrium-thermodynamics.md
-        - file: content/part1-foundations/07-kinetics-catalysis.md
+        - file: content/part1-foundations/05-equilibrium.md
+        - file: content/part1-foundations/06-acids-bases-buffers.md
+        - file: content/part1-foundations/07-energy-and-rates.md
         - file: content/part1-foundations/08-redox.md
     - title: Part II — Organic chemistry for the life sciences
       children:

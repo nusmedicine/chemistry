@@ -16,7 +16,17 @@ By the end of this chapter you can:
 
 Sodium (2, 8, 1) sheds its spare electron; chlorine (2, 8, 7) takes it. Both walk away with full outer shells — as Na⁺ and Cl⁻. Opposite charges attract, and that attraction is the **ionic bond**.
 
+:::{figure} figures/ionic-transfer.svg
+:alt: Shell diagrams of sodium with configuration 2, 8, 1 and chlorine with 2, 8, 7. An arrow carries sodium's single outer electron, drawn in amber, across to chlorine. After the transfer, sodium is a plus ion with the full configuration 2, 8 and chloride is a minus ion with the full configuration 2, 8, 8, holding the amber electron.
+One electron changes hands. Sodium's spare (amber) completes chlorine's outer shell, and both atoms leave as ions with full shells.
+:::
+
 The attraction has no direction and no partner limit, so ions do not pair up — they stack. A grain of salt is a single continuous lattice of Na⁺ and Cl⁻, each ion gripped by six neighbours of the opposite charge, about 10¹⁸ ions per grain. The grip is strong: salt melts at 801 °C.
+
+:::{figure} figures/nacl-lattice.svg
+:alt: A grid of alternating circles: large blue chloride ions and smaller amber sodium ions, arranged so every ion's nearest neighbours all carry the opposite charge. A caption notes this is one layer of a stack that repeats in every direction.
+Salt has no molecules. Every Na⁺ touches only Cl⁻ and every Cl⁻ only Na⁺, on and on until the crystal ends.
+:::
 
 The formula of an ionic compound is bookkeeping — total positive charge must cancel total negative charge. NaCl works one-for-one because +1 meets −1.
 
@@ -35,6 +45,11 @@ Water undoes what the lattice built. Drop the grain into a glass and the ions dr
 Two hydrogen atoms meet, each one electron short of a full first shell. Neither can take from the other — equal atoms, equal pull — so they share: both electrons orbit both nuclei, and each atom counts the pair towards its shell. That shared pair is a **covalent bond**, and the bonded unit is a **molecule**: H₂.
 
 Sharing can go further. Two oxygen atoms (2, 6) each need two more electrons, so they share two pairs — a **double bond**, written O=O. Two nitrogen atoms (2, 5) each need three, so they share three pairs: a **triple bond**, N≡N. The more pairs shared, the harder the bond is to break — and N≡N is the strongest bond in this book. Nearly four-fifths of every breath you take is nitrogen gas, and every molecule of it comes back out untouched; body temperature does not begin to loosen a triple bond.
+
+:::{figure} figures/covalent-sharing.svg
+:alt: Three panels of two overlapping circles. In H–H the overlap holds one electron pair, drawn as one dot from the left atom and one cross from the right atom. In O=O the overlap holds two pairs, with each oxygen keeping four electrons of its own outside the overlap. In N≡N the overlap holds three pairs, with each nitrogen keeping one pair of its own.
+Shared pairs sit where the atoms overlap and count towards both shells. Dots belong to the left atom, crosses to the right — ownership stops mattering the moment they are shared.
+:::
 
 An atom shares once for each electron it needs, which fixes how many bonds each element makes:
 

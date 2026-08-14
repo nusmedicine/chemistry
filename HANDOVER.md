@@ -107,6 +107,17 @@ reused tabs restore old slider/form state, which can look like a bug.
   everyday examples first, medical depth deferred to Part III, interactive MCQs
   pitched to build confidence.
 - MCQ persistence: localStorage (not sessionStorage), payload-hashed keys.
+- **Part-opening map pages** (August 2026): each part opens with a map page
+  (`00-part1-map.md` is the template) — a static figure of the part's
+  chapters grouped into question-framed "acts", plus one plain-language
+  paragraph per act. Advance-organizer style: deliberately sparse, teaches
+  no terms (see the ledger note and the sanctioned exception in
+  WRITING.md). Part I's four acts: Structure / Change / What governs
+  change / Two particles run the body. Deferred by explicit decision: a
+  Novak-style concept web as an end-of-part look-back; a "threads" map
+  showing anchoring ideas recurring across all 18 chapters (revisit once
+  Part II exists); upgrading the map to a clickable `chem-map` widget with
+  per-chapter MCQ progress read from localStorage.
 
 ## Open questions
 

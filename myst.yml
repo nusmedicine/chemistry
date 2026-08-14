@@ -12,6 +12,7 @@ project:
     - file: index.md
     - title: Part I — Foundations of general chemistry
       children:
+        - file: content/part1-foundations/00-part1-map.md
         - file: content/part1-foundations/01-atoms-and-elements.md
         - file: content/part1-foundations/02-chemical-bonding.md
         - file: content/part1-foundations/03-shape-and-intermolecular-forces.md

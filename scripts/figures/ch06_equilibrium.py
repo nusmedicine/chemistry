@@ -103,7 +103,7 @@ drop_arrow(ax, 0.85, 0.3, 1.0, "#dc2626")
 level(ax, 1.15, 1.85, 1.9, "ATP", BLUE)
 level(ax, 2.05, 2.75, 0.55, "ADP", BLUE)
 drop_arrow(ax, 1.95, 1.9, 0.55, BLUE)
-ax.text(1.45, 2.35, "paired: the big drop pays for the climb",
+ax.text(1.45, 2.35, "paired: the drop outweighs the climb",
         ha="center", fontsize=9, color=MUTED)
 ax.set_title("coupled — downhill overall", fontsize=10, color=INK)
 

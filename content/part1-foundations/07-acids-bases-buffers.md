@@ -1,8 +1,8 @@
 # Water, acids, bases, and buffers
 
-Your arterial blood holds its pH between 7.35 and 7.45 — through sleep, sprints, and every meal you have ever eaten. Pure water sits at 7.0, and if your blood ever matched it, you would be in intensive care. This chapter builds the chemistry behind that steadiness, using things you already know: vinegar, fizzy drinks, stomach acid, and what happens to your breathing when you run for a bus.
+Chapter 6 established that a reversible reaction settles at a ratio fixed by its equilibrium constant. This chapter applies that result to one reaction above all others: a proton leaving one molecule and joining another. The constants acquire special names along the way, but they are chapter 6's constants throughout.
 
-Chapter 6 established that a reversible reaction settles at a ratio fixed by its equilibrium constant. This chapter applies that machinery to one reaction above all others: a proton leaving one molecule and joining another. The constants acquire special names along the way, but they are chapter 6's constants throughout.
+Your arterial blood holds its pH between 7.35 and 7.45 — through sleep, sprints, and every meal you have ever eaten. Pure water sits at 7.0, and if your blood ever matched it, you would be in intensive care. This chapter builds the chemistry behind that steadiness, using things you already know: vinegar, fizzy drinks, stomach acid, and what happens to your breathing when you run for a bus.
 
 ## Learning objectives
 
@@ -117,7 +117,7 @@ A buffer only works while both partners are present in quantity. Once the ratio 
 :pka: 4.76
 :::
 
-The flat stretch of the curve is the buffer at work: base pours in, pH creeps. The shaded band is the effective range, p*K*{sub}`a` ± 1. At the curve's flattest point — half-equivalence — pH equals p*K*{sub}`a`. Beyond the band the curve turns vertical: the buffer is spent, and each drop of base lands on an undefended solution. Dragging the p*K*{sub}`a` slider moves the whole geometry with it.
+The flat stretch of the curve is the buffer at work: base pours in, pH creeps. The shaded band is the effective range, p*K*{sub}`a` ± 1. At the curve's flattest point — half-equivalence — pH equals p*K*{sub}`a`. Beyond the band the curve turns vertical: the buffer is exhausted, and each added drop moves the pH unopposed. Dragging the p*K*{sub}`a` slider moves the whole geometry with it.
 
 :::{note} Worked example: phosphate inside cells
 **The fluid inside cells has pH about 7.0, and phosphate's relevant p*K*{sub}`a` is 6.8. What is the ratio of $\mathrm{HPO_4^{2-}}$ to $\mathrm{H_2PO_4^-}$?**
@@ -133,7 +133,7 @@ $$
 \mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}
 $$
 
-This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the equilibrium chases the loss leftwards, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is chapter 6's opened bottle run under management — an *open* system with a vent and a refill line. That plumbing, not the chemistry alone, is what lets it defend pH 7.4.
+This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the equilibrium chases the loss leftwards, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is chapter 6's opened bottle run under management — an *open* system with a vent and a refill line. That plumbing, not the chemistry alone, is what lets it hold pH at 7.4.
 
 ## Why this matters for medicine
 

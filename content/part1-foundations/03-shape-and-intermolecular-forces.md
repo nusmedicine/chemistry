@@ -1,8 +1,8 @@
 # Molecular shape and intermolecular forces
 
-Water boils at 100 °C. Methane, a molecule of almost the same size and weight, boils at −162 °C. Nothing inside either molecule explains a gap of 262 degrees — the explanation sits *between* the molecules, in forces that depend on two things this chapter builds: what shape a molecule has, and whether that shape leaves its charges showing.
+Chapter 2 built molecules bond by bond, and showed that many bonds share their electrons unevenly, leaving partial charges δ+ and δ− on the atoms. This chapter puts those bonds into three dimensions.
 
-Chapter 2 built molecules bond by bond, and showed that many bonds share their electrons unevenly, leaving partial charges δ+ and δ− on the atoms. This chapter puts those bonds into three dimensions, where a molecule's shape decides whether the partial charges show.
+Water boils at 100 °C. Methane, a molecule of almost the same size and weight, boils at −162 °C. Nothing inside either molecule explains a gap of 262 degrees — the explanation sits *between* the molecules, in forces that depend on two things this chapter builds: what shape a molecule has, and whether that shape leaves its charges showing.
 
 ## Learning objectives
 

@@ -27,12 +27,13 @@ pass the checklist at the bottom before it is committed.
   this chapter is about the chemistry that pins it there"). Sections likewise start
   concrete: a lab value, a drug, a number. Never open with a definition of the
   field or a survey of what the chapter will cover.
-- Chapters after the first follow the hook with a short **bridge paragraph** (two
-  or three sentences): what the previous chapter established, stated as chemistry,
-  and how this chapter builds on it ("Chapter 3 ended with molecules left intact;
-  a reaction is the other kind of event"). No tour-guide narration ("Now that we
-  have covered…", "In the last chapter we learned…") — the subject is the
-  chemistry, never the reader or the book.
+- Chapters after the first **open with the bridge**: a two-or-three-sentence
+  paragraph, before the hook, stating what the previous chapter established and
+  pointing it at this chapter's question ("Chapter 3 ended with molecules left
+  intact. The other kind of change is the subject of this chapter."). The hook
+  follows as its own paragraph and lands the concrete opening fact. No
+  tour-guide narration ("Now that we have covered…", "In the last chapter we
+  learned…") — the subject is the chemistry, never the reader or the book.
 - One idea per paragraph. Vary paragraph length deliberately — a one-sentence
   paragraph is a legitimate emphasis tool.
 - Prose is the default. Bullet lists only for true enumerations (a set of named
@@ -155,6 +156,13 @@ cross-reference ("as chapter 2 described").
 - Sentence-openers that dress up emphasis as analysis: Crucially, Critically,
   Essentially, Ultimately, Fundamentally, Simply put, In essence, In practice,
   That said, At its core, Here's the thing, The answer lies in.
+- Transactional metaphors as a running register: entry fees, payoffs, prices,
+  bills, purchases, "X sells Y". One is a tic; a family of them is a voice.
+  Say the chemistry plainly ("collisions supply that energy", not "collisions
+  pay the fee").
+- Mixed or drifting metaphors ("equilibrium defends its ratio", buffers as
+  soldiers, ladders that price food). A metaphor stays in its own domain, maps
+  structurally, and retires after use — see Explanations.
 - Rhetorical questions as section glue ("So what does this mean for the cell?").
 - Reader-management phrases: "Remember that", "Keep in mind", "Notice that",
   "As you can see", "think of it as". Show the thing instead of instructing the

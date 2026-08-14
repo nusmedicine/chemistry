@@ -1,8 +1,8 @@
 # Reaction energy and rates
 
-A bowl of sugar keeps for years on the kitchen counter, sitting in the very oxygen it could burn in. Touch a flame to it and the same sugar burns fiercely, releasing everything it was holding back. Two questions hide in that bowl — which way does the reaction *want* to go, and what decides whether it actually *goes* — and they have different answers.
+Chapters 6 and 7 mapped where reactions come to rest. Two questions remain: which changes run on their own, and what decides how quickly they happen. Both answers are about energy.
 
-Chapters 6 and 7 mapped where reactions come to rest. Two questions remain: why a reaction moves towards its resting point at all, and what decides how quickly it gets there. Both answers are about energy.
+A bowl of sugar keeps for years on the kitchen counter, sitting in the very oxygen it could burn in. Touch a flame to it and the same sugar burns fiercely, releasing everything it was holding back. Both questions hide in that bowl, and they have different answers.
 
 ## Learning objectives
 
@@ -11,7 +11,7 @@ By the end of this chapter you can:
 1. Use the sign of ΔG to say which direction of a reaction happens unaided, and connect it to *K*.
 2. Explain why a spontaneous reaction can still be immeasurably slow.
 3. Describe activation energy and how temperature and catalysts change reaction rates.
-4. Explain how coupling lets a downhill reaction pay for an uphill one, and where ATP fits.
+4. Explain how coupling lets a downhill reaction drive an uphill one, and where ATP fits.
 
 ## Downhill and uphill
 
@@ -29,16 +29,16 @@ The sugar bowl again: glucose and oxygen side by side, ΔG steeply negative — 
 
 A lit gas hob is methane — CH₄, the natural gas piped to the kitchen — burning in oxygen, and the burn is steeply downhill, like the sugar's. Yet gas can pour over the burner all day without lighting; nothing happens until the igniter clicks a spark into it. After that one spark, the flame keeps itself alight for as long as the gas flows.
 
-The spark is needed because no reaction goes straight downhill. Partway between reactants and products, the molecules pass through a half-rearranged stage: old bonds must loosen before the new ones have finished forming, and loosening bonds costs energy even when the completed reaction returns far more. Plotted against progress, the energy of the route climbs before it falls. The height of the climb, measured from the reactants, is the **activation energy** — an entry fee charged up front to every reaction, downhill ones included.
+The spark is needed because no reaction goes straight downhill. Partway between reactants and products, the molecules pass through a half-rearranged stage: old bonds must loosen before the new ones have finished forming, and loosening bonds takes energy even when the completed reaction releases far more. Plotted against progress, the energy of the route climbs before it falls. The height of the climb, measured from the reactants, is the **activation energy**. Every reaction has one, downhill reactions included.
 
 :::{figure} figures/reaction-profile.svg
 :alt: Energy against progress of reaction for burning glucose. The curve starts at the level of glucose plus oxygen, climbs over a hump, then falls to well below its starting level at carbon dioxide and water. The climb from the starting level to the top of the hump is labelled activation energy; the overall fall from start to finish is labelled delta G.
 The route from glucose to CO₂ climbs before it drops. ΔG measures start against finish; the activation energy is the hump in between, and ΔG does not see it.
 :::
 
-Collisions pay the fee. Molecules are in constant motion — the same jostling that spreads chapter 5's dilution particles and keeps chapter 6's exchange running — and they collide constantly, but most collisions are too gentle to change anything. Only a collision carrying at least the activation energy pushes the colliding molecules over the hump; the rest bounce apart unchanged. How often such crossings happen is the reaction's **rate**: the amount of reactant becoming product per second.
+Collisions supply that energy. Molecules are in constant motion — the same jostling that spreads chapter 5's dilution particles and keeps chapter 6's exchange running — and they collide constantly, but most collisions are too gentle to change anything. Only a collision carrying at least the activation energy pushes the colliding molecules over the hump; the rest bounce apart unchanged. How often such crossings happen is the reaction's **rate**: the amount of reactant becoming product per second.
 
-That settles the sugar bowl. Burning sugar has a high activation energy, and at room temperature almost no collision in the bowl covers it, so a steeply downhill reaction runs at no measurable rate. A flame changes the arithmetic locally: it heats one patch of sugar until collisions there do clear the barrier, and the energy those first reactions release heats the next patch. After ignition the fire pays its own entry fee, which is why fires spread.
+That settles the sugar bowl. Burning sugar has a high activation energy, and at room temperature almost no collision in the bowl covers it, so a steeply downhill reaction runs at no measurable rate. A flame changes the arithmetic locally: it heats one patch of sugar until collisions there do clear the barrier, and the energy those first reactions release heats the next patch. After ignition the burning supplies its own activation energy, which is why fires spread.
 
 Temperature sets the pace because it sets the collisions. Warmer molecules move faster: they collide somewhat more often, and a much larger fraction of the collisions carries enough energy to cross the barrier. A working rule: near room temperature, a 10 °C rise roughly doubles the rate of many reactions. A refrigerator runs the rule in reverse: at 4 °C instead of a Singapore kitchen's 30 °C, the reactions that spoil food run several-fold slower. That slowdown is the whole job description of a fridge. Your body holds itself at 37 °C for the matching reason: rates depend on temperature, and the body needs its rates dependable.
 
@@ -53,20 +53,20 @@ The route-changer is a **catalyst**: a substance that speeds a reaction by provi
 A catalyst offers the same drop over a lower pass. Start and finish are untouched, so ΔG — and the equilibrium — are exactly what they were.
 :::
 
-A catalyst changes the route, never the destination. Reactants and products sit at the same energies as before, so ΔG is untouched — and so is the equilibrium, because *K* is a property of start and finish, not of the path between. The lowered barrier is lower from both sides: forward and reverse reactions speed up by the same factor, so equilibrium arrives sooner and sits where it always did. A catalyst sells time, not energy.
+A catalyst changes the route, never the destination. Reactants and products sit at the same energies as before, so ΔG is untouched — and so is the equilibrium, because *K* is a property of start and finish, not of the path between. The lowered barrier is lower from both sides: forward and reverse reactions speed up by the same factor, so equilibrium arrives sooner and sits where it always did.
 
 The body's catalysts are **enzymes**: proteins, each shaped to catalyse one particular reaction and little else. The speed-ups are enormous — reactions that would take years unaided finish in milliseconds — and the selectivity is what turns speed into control. A cell holds hundreds of possible downhill reactions, nearly all of them stalled behind their barriers; which ones run, and how fast, is decided by which enzymes are present and active. Glucose keeps for years in a jar, and the same glucose entering a cell is dismantled within seconds, one enzyme-managed step at a time. The dismantling was energetically allowed all along; enzymes decide that it happens now. How an enzyme's shape does the barrier-lowering is chapter 17's territory.
 
-## Paying for uphill: coupled reactions and ATP
+## Coupled reactions and ATP
 
-Uphill reactions do run in the body — proteins get built, ions get pumped. The trick is never to run one alone. **Couple** an uphill reaction to a steeper downhill one, so the pair share a step, and the combined slope is downhill overall: the big drop pays for the climb.
+Uphill reactions do run in the body — proteins get built, ions get pumped. The trick is never to run one alone. **Couple** an uphill reaction to a steeper downhill one, so the pair share a step, and the combined slope is downhill overall: the drop outweighs the climb.
 
 :::{figure} figures/energy-coupling.svg
-:alt: Three energy-level diagrams. Downhill: glucose plus oxygen at a high level dropping to carbon dioxide and water, labelled happens unaided, delta G negative. Uphill: small molecules rising to protein, labelled does not happen on its own, delta G positive. Coupled: the protein climb drawn beside a larger ATP to ADP drop, labelled paired, the big drop pays for the climb — downhill overall.
+:alt: Three energy-level diagrams. Downhill: glucose plus oxygen at a high level dropping to carbon dioxide and water, labelled happens unaided, delta G negative. Uphill: small molecules rising to protein, labelled does not happen on its own, delta G positive. Coupled: the protein climb drawn beside a larger ATP to ADP drop, labelled paired, the drop outweighs the climb — downhill overall.
 An uphill reaction runs when it shares a step with a steeper downhill one. In the body, the downhill partner is usually ATP becoming ADP.
 :::
 
-The body's standard downhill partner is **ATP**, a molecule that works like a charged battery: converting ATP to ADP is a reliable, steep drop that can be coupled to almost any climb — the way a power bank, charged once from the mains, can pay for many small charges. Food's downhill energy recharges ADP back to ATP; ATP's drop then pays for the body's uphill work, molecule by molecule. Each ATP is recycled this way hundreds of times a day. How the coupling is done chemically — and why phosphate bonds suit the job — is Part III's territory.
+The body's standard downhill partner is **ATP**, a molecule that works like a charged battery: converting ATP to ADP is a reliable, steep drop that can be coupled to almost any climb — the way a power bank, charged once from the mains, can recharge many devices. Food's downhill energy recharges ADP back to ATP; ATP's drop then drives the body's uphill work, molecule by molecule. Each ATP is recycled this way hundreds of times a day. How the coupling is done chemically — and why phosphate bonds suit the job — is Part III's territory.
 
 ## Why this matters for medicine
 
@@ -115,8 +115,8 @@ Glucose keeps for years in a jar, yet the same glucose is dismantled within seco
 
 :::{chem-mcq}
 Building proteins is uphill (ΔG positive), yet cells do it constantly, because they:
-* couple the climb to the steeper downhill drop of ATP becoming ADP || Sharing a step with a bigger drop makes the pair downhill overall — the body's standard purchase.
+* couple the climb to the steeper downhill drop of ATP becoming ADP || Sharing a step with a bigger drop makes the pair downhill overall — the body's standard arrangement.
 - contain enzymes that make ΔG negative || Enzymes change speed, never the slope; an uphill reaction stays uphill with the best enzyme in the world.
 - are warm enough to push reactions uphill || Warmth speeds traffic in both directions; it does not buy energy.
-- build proteins slowly enough that the energy cost is negligible || Slowness spreads the cost over time; the total bill is unchanged and still must be paid.
+- build proteins slowly enough that the energy cost is negligible || Slowness does not change the total energy needed; uphill is uphill at any speed.
 :::

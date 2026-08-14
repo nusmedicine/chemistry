@@ -1,8 +1,8 @@
 # Equilibrium
 
-A capped bottle of sparkling water keeps its fizz for years. Open it, and the same drink is flat by tomorrow. The liquid did not change when the cap came off — what changed is which chemical balance it was allowed to reach. This chapter is about those balances: what they are, where they sit, and what happens when they are pushed.
+Chapter 4 introduced reversible reactions, running forwards and backwards at once; chapter 5 gave concentration as the measure of how much is present. Put together, they raise a question: where does a reaction that runs both ways end up?
 
-Chapter 4 introduced reversible reactions, running forwards and backwards at once; chapter 5 gave concentration as the measure of how much is present. This chapter combines the two: a reversible reaction left alone settles at a fixed ratio of concentrations, and defends that ratio when disturbed.
+A capped bottle of sparkling water keeps its fizz for years. Open it, and the same drink is flat by tomorrow. The liquid did not change when the cap came off — what changed is which chemical balance it was allowed to reach. This chapter is about those balances: what they are, where they sit, and what happens when they are pushed.
 
 ## Learning objectives
 
@@ -53,7 +53,7 @@ The flat drink is this principle running to completion. With the cap off, escape
 
 Three previews of later chapters:
 
-- **Blood pH is a guarded equilibrium.** The body's most closely defended number is set by acid–base balances — chapter 7 applies this chapter's tools to them directly.
+- **Blood pH is a managed equilibrium.** The body's most tightly held number is set by acid–base balances — chapter 7 applies this chapter's tools to them directly.
 - **Oxygen delivery is a travelling equilibrium.** Haemoglobin binding O₂ rests at different balance points in the lungs and in the tissues — loading where O₂ is abundant, unloading where it is scarce, Le Chatelier riding the bloodstream.
 - **Drugs bind by equilibrium.** A drug on its receptor is an A ⇌ B balance; dose sets how far it shifts. Chapters 17 and 18 build on exactly this.
 

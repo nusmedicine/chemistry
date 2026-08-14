@@ -1,8 +1,8 @@
 # Chemical reactions
 
-Light a gas stove and methane vanishes — yet nothing is destroyed. Every carbon, hydrogen and oxygen atom that went into the flame comes out the other side, rearranged into carbon dioxide and water. A chemical reaction is exactly that: a rearrangement, with the atoms conserved and only the partnerships changed. This chapter is about the event itself, and about the compact notation chemists use to keep the books on it.
+Chapter 3 ended with physical change: boiling, melting and dissolving rearrange molecules but leave every one of them intact. The other kind of change is the subject of this chapter.
 
-Chapter 3 ended with physical change: boiling, melting and dissolving rearrange molecules but leave every one of them intact. A reaction is the other kind of event — the flame on the stove breaks molecules apart and builds new ones from the pieces.
+Light a gas stove and methane vanishes — yet nothing is destroyed. Every carbon, hydrogen and oxygen atom that went into the flame comes out the other side, rearranged into carbon dioxide and water. A chemical reaction is exactly that: a rearrangement, with the atoms conserved and only the partnerships changed. This chapter is about the event itself, and about the compact notation chemists use to keep the books on it.
 
 ## Learning objectives
 

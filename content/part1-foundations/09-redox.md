@@ -1,8 +1,8 @@
 # Oxidation and reduction
 
-You breathe in about half a kilogram of oxygen a day, and almost none of it stays. Its job is to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
+Chapter 7 followed the proton from molecule to molecule; this chapter follows the electron. The accounting rests on chapter 2's electronegativity, and the energetics on chapter 8's ΔG: the body's largest energy releases are electron transfers.
 
-Chapter 7 followed the proton from molecule to molecule; this chapter follows the electron. The bookkeeping runs on chapter 2's electronegativity, and the payoff runs on chapter 8's ΔG — electron transfer is how the body's largest energy releases happen.
+You breathe in about half a kilogram of oxygen a day, and almost none of it stays. Its job is to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
 
 ## Learning objectives
 
@@ -50,7 +50,7 @@ One carbon, five states of oxidation. Every step down trades hydrogen for oxygen
 
 A single carbon atom can carry anywhere from four hydrogens (methane, CH₄) to none (CO₂), and each rung between them is one oxidation apart. Height on the ladder is stored energy: electrons shared with hydrogen sit high, electrons captured by oxygen sit low, and every step down is a downhill reaction in chapter 8's sense, releasing the difference.
 
-The ladder prices your food. The carbons of a fat are almost all CH₂ units — hydrogen-rich, near the top rung. The carbons of a carbohydrate each already carry an oxygen — one rung down before you start. Burnt to CO₂, a fat carbon simply has further to fall, and 37 against 17 kJ per gram is that extra height, printed on the packet.
+Food energy follows the ladder. The carbons of a fat are almost all CH₂ units — hydrogen-rich, near the top rung. The carbons of a carbohydrate each already carry an oxygen — one rung down before you start. Burnt to CO₂, a fat carbon simply has further to fall, and 37 against 17 kJ per gram is that extra height, printed on the packet.
 
 :::{note} Worked example: what your liver does to a drink
 **Alcohol is cleared in two steps: ethanol (C₂H₅OH) is converted to acetaldehyde (CH₃CHO), then to acetate (CH₃COO⁻). Are these steps oxidations or reductions?**
@@ -73,7 +73,7 @@ The electrons stripped out along the way are not handed straight to oxygen. Most
 NAD⁺ collects electrons from food reactions and, as NADH, delivers them towards oxygen — then returns empty for the next load.
 :::
 
-NADH delivers its cargo to the **electron transport chain**, a relay of proteins that passes the electrons downhill to oxygen, capturing energy along the way to recharge ADP back to ATP. The relay's workings belong to your biochemistry course; the chemical point is the destination. Oxygen takes the electrons, picks up protons, and leaves as water — it is the final electron acceptor, and keeping it supplied is what breathing is for. Half a kilogram a day, collected four electrons at a time.
+NADH hands its electrons to the **electron transport chain**, a relay of proteins that passes the electrons downhill to oxygen, capturing energy along the way to recharge ADP back to ATP. The relay's workings belong to your biochemistry course; the chemical point is the destination. Oxygen takes the electrons, picks up protons, and leaves as water — it is the final electron acceptor, and keeping it supplied is what breathing is for. Half a kilogram a day, collected four electrons at a time.
 
 ## Why this matters for medicine
 
@@ -81,7 +81,7 @@ Three previews of later chapters:
 
 - **Metabolism is a chain of small oxidations.** Food carbons walk down the ladder step by enzyme-run step, handing electrons to NAD⁺ at each one; Part III follows the carriers into the biomolecules.
 - **Drug clearance is mostly oxidation.** The liver's main chemical treatment of foreign molecules — ethanol included — is enzyme-run oxidation, the subject of chapter 18.
-- **Oxidants cut both ways.** Immune cells kill microbes with deliberate bursts of oxidising agents, and red blood cells need constant chemical defence against the same weapons — G6PD deficiency, common in Singapore, is that defence running short.
+- **Oxidants cut both ways.** Immune cells kill microbes with deliberate bursts of oxidising agents, and red blood cells need constant protection from the same chemistry — G6PD deficiency, common in Singapore, is a gap in that protection.
 
 ## Check your understanding
 
@@ -125,5 +125,5 @@ The oxygen you breathe is needed as:
 - a fuel that releases energy when burnt || Oxygen is not the fuel; it is electron-poor. The energy is in your food's electron-rich carbons — oxygen is what they fall towards.
 - a building block for making glucose || Your body does not build glucose from thin air; the oxygen you inhale leaves mostly as water and CO₂ within hours.
 * the final acceptor for the electrons stripped from food || Every electron taken from food carbons must land somewhere; oxygen takes them, picks up protons, and leaves as water.
-- a carrier that shuttles electrons between reactions || Shuttling is NAD⁺/NADH's job; oxygen is the terminus, not the taxi.
+- a carrier that shuttles electrons between reactions || Shuttling is NAD⁺/NADH's job; oxygen is the destination, not the carrier.
 :::

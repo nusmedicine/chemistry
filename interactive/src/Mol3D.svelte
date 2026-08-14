@@ -11,6 +11,7 @@
     view = 'stick',
     label = '',
     height = '320',
+    zoom = '1',
     theme = 'light',
   } = $props();
 
@@ -47,6 +48,8 @@
       v.addModel(data, format);
       v.setStyle({}, STYLES[view] ?? STYLES.stick);
       v.zoomTo();
+      const z = Number(zoom) || 1;
+      if (z !== 1) v.zoom(z);
       v.render();
       viewer = v;
       status = 'ready';

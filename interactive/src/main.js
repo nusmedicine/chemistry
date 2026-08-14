@@ -25,7 +25,7 @@ import './BondExplorer.svelte';
  */
 const WIDGETS = {
   'chem-ionisation': ['pka', 'kind', 'label', 'start'],
-  'chem-mol3d': ['src', 'format', 'view', 'label', 'height'],
+  'chem-mol3d': ['src', 'format', 'view', 'label', 'height', 'zoom'],
   'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
   'chem-mcq': ['data'],
   'chem-progress': [],

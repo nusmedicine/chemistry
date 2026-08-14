@@ -46,6 +46,7 @@ const mol3d = {
     format: { type: String, doc: 'File format: sdf (default), pdb, mol2, xyz.' },
     view: { type: String, doc: 'Render style: stick (default), sphere, line, cartoon.' },
     height: { type: String, doc: 'Viewport height in px (default 320).' },
+    zoom: { type: String, doc: 'Extra zoom after fitting (default 1; small molecules read better at 1.5-2).' },
   },
   run(data) {
     const classes = [
@@ -56,6 +57,7 @@ const mol3d = {
       token('view', data.options?.view ?? 'stick'),
       token('label', data.arg ?? ''),
       token('height', data.options?.height ?? '320'),
+      token('zoom', data.options?.zoom ?? '1'),
     ];
     return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
   },

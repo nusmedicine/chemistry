@@ -1,5 +1,5 @@
-# Python dependencies for generated figures (matplotlib plots, RDKit structures).
-# Python is not yet installed on the authoring machine — install it at M2 and
-# pin exact versions here (PRD requires a reproducible build).
-matplotlib
-rdkit
+# Python dependencies for generated figures. Pinned for reproducible builds.
+# Environment: uv-managed CPython 3.13 in .venv (see CLAUDE.md).
+rdkit==2026.3.5
+matplotlib==3.11.1
+seaborn==0.13.2

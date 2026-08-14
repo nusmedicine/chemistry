@@ -1,0 +1,92 @@
+# Writing guide
+
+House style for all chapter content. The goal is prose that reads like a good tutor
+explaining something they know cold — not like generated text. Every chapter must
+pass the checklist at the bottom before it is committed.
+
+## Voice
+
+- Address the reader as **you**. Use **we** only when genuinely working through
+  something together ("if we substitute into Henderson–Hasselbalch…").
+- Active voice by default. Passive only when the actor is irrelevant ("the ester is
+  hydrolysed in the liver").
+- Confident and plain. State facts without cushioning. Where there is genuine
+  uncertainty or simplification, say so once, precisely ("this model breaks down for
+  concentrated solutions; that won't matter in this book").
+- British English throughout (ionisation, metabolised, colour). SI units plus the
+  clinical units used in Singapore practice (mmol/L).
+
+## Structure
+
+- Start every chapter and most sections from something concrete: a patient, a lab
+  value, a drug, a number — then develop the chemistry that explains it. Never open
+  with a definition of the field or a survey of what the chapter will cover.
+- One idea per paragraph. Vary paragraph length deliberately — a one-sentence
+  paragraph is a legitimate emphasis tool.
+- Prose is the default. Bullet lists only for true enumerations (a set of named
+  things), never to avoid writing connected paragraphs. No bolded lead-in phrases
+  on every bullet.
+- Sentence-case headings ("Why buffers resist pH change"), no Title Case, no
+  "Topic: Clever Subtitle" colon constructions.
+- Do not end sections by restating what the section said. End when the point is made.
+- Numbers with units beat adjectives: "arterial pH stays between 7.35 and 7.45",
+  not "pH is tightly controlled".
+
+## Explanations
+
+- Mechanism before assertion: show *why* something happens, then name it.
+- Define each term once, precisely, at first use — then use it freely without
+  re-apologising ("as a reminder, pKa is…" is banned after the definition chapter).
+- At most one analogy per concept. It must map structurally onto the chemistry (say
+  which parts correspond), and it retires after use — no analogies that return
+  chapters later as running mascots.
+- Worked examples include the mistake a student would actually make and why it is
+  wrong, not just the clean solution path.
+- Self-check questions demand prediction or application ("ibuprofen has pKa 4.9 —
+  will it be absorbed better in the stomach or the ileum, and why?"), never recall
+  of the previous paragraph's wording.
+
+## Banned words and constructions
+
+These are the fingerprints of generated text. Zero tolerance in committed content.
+
+**Words:** delve, crucial, vital (as emphasis), pivotal, comprehensive, seamless,
+robust, leverage, harness, unlock, empower, journey, landscape, realm, tapestry,
+navigate (metaphorically), embark, dive/deep-dive, explore (as filler), fascinating,
+exciting, remarkable, elegant (about content, not proofs), myriad, plethora,
+"a wide range of", various, numerous, key (as a universal adjective).
+
+**Phrases:** "It is important to note", "It is worth noting", "Note that" (more than
+once per chapter), "In conclusion", "To summarise", "In the world of", "In the realm
+of", "When it comes to", "plays a (crucial/vital/key) role", "serves as", "acts as",
+"is essential for" (without saying why), "Let's dive in", "Now that we have covered
+X, let's look at Y", "Whether you're a … or a …", "not only … but also",
+"On one hand … on the other hand".
+
+**Habits:**
+- The rule of three ("fast, efficient, and reliable") — if three parallel items keep
+  appearing, cut one or say more about each.
+- Chains of Moreover/Furthermore/Additionally as paragraph glue. Connect ideas by
+  their logic, not by transition adverbs.
+- Hedging stacks ("can potentially", "may often", "generally tends to") — commit to
+  a claim or quantify the exception.
+- Em-dash pairs more than about once per page.
+- Every paragraph the same 2–3 sentence shape.
+- Cheerleading ("the amazing world of organic chemistry!") and flattery of the
+  reader ("as you've cleverly noticed").
+- Symmetric sentence templates repeated across sections (generated text loves
+  reusing one syntactic frame).
+
+## Review checklist (run before committing a chapter)
+
+1. Read a random paragraph aloud. If it sounds like a press release or a listicle,
+   rewrite it.
+2. Search the diff for every banned word/phrase above. Zero hits.
+3. Delete test: for each sentence, would the chapter lose information without it?
+   Kill any sentence that only restates, previews, or pads.
+4. Check paragraph rhythm: are three consecutive paragraphs the same length and
+   shape? Break the pattern.
+5. Does every section start concrete (patient/number/drug) rather than abstract?
+6. Do the self-checks require thought, or could they be answered by re-reading the
+   previous paragraph?
+7. British spelling pass (ionise, -ise verbs, colour, oesophagus).

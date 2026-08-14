@@ -6,6 +6,8 @@ A Jupyter Book teaching the general and organic chemistry needed for preclinical
 
 ## Ground rules for content
 
+**Before writing or editing any chapter prose, read [WRITING.md](WRITING.md) and follow it.** Run its review checklist on every content change; the banned-word list is zero-tolerance.
+
 - **Audience:** assume O-level chemistry at most, and rusty. Re-derive concepts; never assume A-level/H2 knowledge or calculus.
 - **Scope discipline:** every topic must serve biochemistry or pharmacology. No synthetic organic chemistry, no mechanism catalogues, no chemistry-exam material. When in doubt, check the PRD non-goals.
 - **Ordering:** later chapters may assume earlier ones, never the reverse. No forward references.
@@ -26,6 +28,11 @@ A Jupyter Book teaching the general and organic chemistry needed for preclinical
 # environment (repo root, then widget toolchain)
 npm install
 npm install --prefix interactive
+
+# python (figures): uv-managed venv — uv lives at ~\.local\bin\uv.exe
+uv venv .venv --python 3.13
+uv pip install --python .venv/Scripts/python.exe -r requirements.txt
+# run figure scripts with: .venv\Scripts\python.exe <script>
 
 # dev server with live reload (NOTE: interactive widgets do not load here)
 npm run start
@@ -66,7 +73,7 @@ mystmd (v1.10.1) has no config for site-wide custom JS (`site.options.scripts` i
 
 - This repo lives inside Dropbox. `_build` is a **junction** to `%LOCALAPPDATA%\book-chem\_build` so build output stays off Dropbox — recreate with `New-Item -ItemType Junction -Path _build -Target $env:LOCALAPPDATA\book-chem\_build` on a fresh clone. `node_modules` and `interactive/dist` carry the `com.dropbox.ignored` NTFS stream (`Set-Content -Path <dir> -Stream com.dropbox.ignored -Value 1`).
 - If a build fails with `EPERM`/`UNKNOWN` errors on files under `_build`, Dropbox or Defender is holding a lock — verify the junction exists and retry.
-- No Python on this machine yet (needed from M2 for matplotlib/RDKit figures); Node 24 is installed.
+- Python: the python.org MSI installer fails on this machine (Windows Installer error 0x80070003 even unsandboxed) — use **uv** instead (`~\.local\bin\uv.exe`), which manages a standalone CPython 3.13 and the project `.venv`. `.venv` carries the `com.dropbox.ignored` stream like the other artefact dirs. Node 24 is installed. Matplotlib figures use `seaborn.set_theme()` for house style.
 
 ## Verification checklist for content changes
 

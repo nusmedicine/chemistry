@@ -149,9 +149,17 @@ const bond = {
   },
 };
 
+const dilution = {
+  name: 'chem-dilution',
+  doc: 'Dilution explorer: a fixed amount of solute in a variable volume — amount stays, concentration falls.',
+  run() {
+    return [{ type: 'html', value: '<div class="chem-widget chem-dilution"></div>' }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution],
 };
 
 export default plugin;

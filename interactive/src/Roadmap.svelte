@@ -72,17 +72,17 @@
           label: 'The reactions of biology',
           cls: 'a3',
           chapters: [
-            { n: 13, q: 'What makes C=O reactive?', t: 'Carbonyl chemistry', slug: 'carbonyl-chemistry' },
-            { n: 14, q: 'What is charged at body pH?', t: 'Acids, amines, ionisation', slug: 'acids-amines-ionisation' },
+            { n: 13, q: 'What is charged at body pH?', t: 'Acids, amines, ionisation', slug: 'acids-amines-ionisation' },
+            { n: 14, q: 'What makes C=O reactive?', t: 'Carbonyl chemistry', slug: 'carbonyl-chemistry' },
             { n: 15, q: 'How are molecules joined and split?', t: 'Condensation and hydrolysis', slug: 'condensation-hydrolysis' },
           ],
         },
       ],
       deps: [
         { from: 10, to: 12, note: "Chapter 12's mirror-image pairs stand on chapter 10's four-bonded carbons." },
-        { from: 11, to: 13, note: "Chapter 13 works through the most reactive of chapter 11's groups." },
-        { from: 11, to: 14, note: "Chapter 14 gives chapter 11's acidic and basic groups their charge at body pH." },
-        { from: 13, to: 15, note: "Chapter 15's joining and splitting reactions are chapter 13's C=O chemistry at work." },
+        { from: 11, to: 13, note: "Chapter 13 gives chapter 11's acidic and basic groups their charge at body pH." },
+        { from: 11, to: 14, note: "Chapter 14 works through the most reactive of chapter 11's groups." },
+        { from: 12, to: 14, note: "Chapter 14's sugar rings need chapter 12's handedness." },
       ],
     },
   };

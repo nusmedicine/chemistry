@@ -177,7 +177,7 @@ const ROADMAP_FALLBACKS = {
     '<p>The stages of organic chemistry:</p><ol>' +
     '<li>The carbon skeleton — ch 10 carbon frameworks.</li>' +
     '<li>What makes molecules distinct — ch 11 functional groups; ch 12 stereochemistry.</li>' +
-    '<li>The reactions of biology — ch 13 carbonyl chemistry; ch 14 acids, amines, ionisation; ch 15 condensation and hydrolysis.</li>' +
+    '<li>The reactions of biology — ch 13 acids, amines, ionisation; ch 14 carbonyl chemistry; ch 15 condensation and hydrolysis.</li>' +
     '</ol>',
 };
 

@@ -48,8 +48,8 @@ By the end of the book a student can:
 10. **Carbon frameworks** — hybridisation (qualitative), skeletal formulae, drawing and reading organic structures.
 11. **Functional groups** — hydroxyl, carbonyl (aldehyde/ketone), carboxyl, amino, amide, ester, ether, thiol, phosphate; recognising them in biomolecules and drugs.
 12. **Isomerism and stereochemistry** — structural isomers, cis/trans, chirality, enantiomers, R/S and D/L conventions. *Bridge: L-amino acids, D-sugars, thalidomide, single-enantiomer drugs.*
-13. **Reactions of the carbonyl group** — nucleophilic addition, hemiacetals/acetals, imines. *Bridge: sugar ring forms, glycation (HbA1c), pyridoxal phosphate.*
-14. **Carboxylic acids, amines, and ionisation** — pKa of functional groups, charge state at physiological pH, zwitterions. *Bridge: amino acids, drug absorption and distribution.*
+13. **Carboxylic acids, amines, and ionisation** — pKa of functional groups, charge state at physiological pH, zwitterions. *Bridge: amino acids, drug absorption and distribution.*
+14. **Reactions of the carbonyl group** — nucleophilic addition, hemiacetals/acetals, imines. *Bridge: sugar ring forms, glycation (HbA1c), pyridoxal phosphate.*
 15. **Condensation and hydrolysis** — esters, amides, phosphoesters/anhydrides; making and breaking biological polymers. *Bridge: peptide bonds, triglycerides, DNA backbone, ATP.*
 
 ### Part III — Bridge to biochemistry and pharmacology

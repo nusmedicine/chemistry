@@ -28,8 +28,8 @@ project:
         - file: content/part2-organic/10-carbon-frameworks.md
         - file: content/part2-organic/11-functional-groups.md
         - file: content/part2-organic/12-stereochemistry.md
-        - file: content/part2-organic/13-carbonyl-chemistry.md
-        - file: content/part2-organic/14-acids-amines-ionisation.md
+        - file: content/part2-organic/13-acids-amines-ionisation.md
+        - file: content/part2-organic/14-carbonyl-chemistry.md
         - file: content/part2-organic/15-condensation-hydrolysis.md
     - title: Part III — Bridge to biochemistry and pharmacology
       children:

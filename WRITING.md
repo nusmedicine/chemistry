@@ -126,11 +126,12 @@ chapter"). A cross-reference is one short factual sentence ("Chapter 6 treats
 equilibrium.") — never a promise about what the reader will gain there. Before
 committing, delete any sentence whose subject is the book, the chapter, the
 section, or the reader's learning process rather than the chemistry.
-One sanctioned exception: a **part-opening map page** (e.g. `00-part1-map.md`)
-exists to describe structure, so it may name chapters, their order, and how
-they connect. It follows every other rule in this guide, and it teaches no
-technical terms — anything technical appears only as a chapter title or is
-glossed in plain words, because its reader has not yet met chapter 1.
+One sanctioned exception: a **part-opening roadmap page** (e.g.
+`00-roadmap.md`) exists to describe structure, so it may name chapters, their
+order, and how they connect. It follows every other rule in this guide, and
+it teaches no technical terms — anything technical appears only as a chapter
+title or is glossed in plain words, because its reader has not yet met
+chapter 1.
 
 **No narrative-theatre framing.** The text is not a play and does not refer to
 its own dramatic structure. Banned: "sets the scene", "opening act", "closing

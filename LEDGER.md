@@ -12,7 +12,7 @@ same commit. Anything that fails the sweep is a gap: teach it or move it.
 "Obvious" is not an exemption; the reactions-before-equilibrium gap this file
 exists to prevent was made of obvious things.
 
-## Part I map page (00-part1-map)
+## Part I roadmap page (00-roadmap)
 
 Teaches nothing, by design — the reader has not yet met chapter 1. Every
 technical word on it appears only inside a chapter title or is glossed in

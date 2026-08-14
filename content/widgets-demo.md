@@ -42,15 +42,16 @@ that show a molecule. The structure file is served locally with the site.
 :view: stick
 :::
 
-## Part map
+## Roadmap
 
-The Part I overview map: chapters grouped into question-framed acts, drawn as
-SVG inside a Svelte island. Hovering (or keyboard-focusing) a chapter
-highlights the dashed cross-act dependency links and explains them in the
-caption line; clicking a chapter opens it. The no-JS fallback is a plain
-nested list of the acts and chapters, emitted by the directive.
+The Part I roadmap: a syllabus spine with act headings and clickable chapter
+rows (question first, title right), rendered as plain HTML inside a Svelte
+island. Hovering or keyboard-focusing a row dims unrelated chapters and
+explains the cross-act dependencies in the caption line; clicking a row
+opens the chapter. The no-JS fallback is a plain nested list emitted by the
+directive.
 
-:::{chem-part-map}
+:::{chem-roadmap}
 :::
 
 If JavaScript is unavailable, the widgets above do not render; the equation and a

@@ -10,7 +10,7 @@ import './AtomViewer.svelte';
 import './BondExplorer.svelte';
 import './DilutionExplorer.svelte';
 import './LeChatelier.svelte';
-import './PartMap.svelte';
+import './Roadmap.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -36,7 +36,7 @@ const WIDGETS = {
   'chem-bond': ['pair'],
   'chem-dilution': [],
   'chem-lechatelier': [],
-  'chem-part-map': [],
+  'chem-roadmap': [],
 };
 
 const upgraded = new WeakSet();

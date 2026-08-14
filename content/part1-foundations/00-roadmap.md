@@ -1,8 +1,8 @@
-# A map of Part I
+# Roadmap of foundational chemistry
 
-Part I is nine chapters in four groups: what the body is made of, how it changes, what governs the change, and the two exchanges the body runs on.
+The chapters ahead build in four stages: what the body is made of, how it changes, what governs the change, and the two exchanges the body runs on.
 
-:::{chem-part-map}
+:::{chem-roadmap}
 :::
 
 **Structure.** Chapter 1 sets out the atoms the body is built from; their outermost electrons do everything that follows. Chapter 2 uses those electrons to join atoms into molecules, and shows that the joins share electrons unevenly. Chapter 3 turns the joins into three-dimensional shape, and uses the uneven sharing to explain which molecules attract one another and which do not — the difference between dissolving in water and dissolving in fat.
@@ -13,4 +13,4 @@ Part I is nine chapters in four groups: what the body is made of, how it changes
 
 **Two particles run the body.** Chapter 7 applies the resting-point rules to protons: acids, bases, and the buffering that steadies blood. Chapter 9 applies the bonding and energy rules to electrons: oxidation, reduction, and the carriers that move electrons from food to oxygen.
 
-A few links skip a band, and the dashed lines mark them. Chapter 9 keeps count of electrons with chapter 2's unequal pull, and its transfers run downhill by chapter 8's energy rules. Chapter 7's acid constants are chapter 6's resting ratios, and those ratios are measured in chapter 5's counting units.
+A few connections skip a stage. Chapter 9 keeps count of electrons with chapter 2's unequal pull, and its transfers run downhill by chapter 8's energy rules. Chapter 7's acid constants are chapter 6's resting ratios, and those ratios are measured in chapter 5's counting units.

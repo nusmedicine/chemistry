@@ -63,7 +63,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 7 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
-| `{chem-part-map}` | Part I act map: clickable chapters, hover-highlighted dependency links, plain-list fallback | Part map page |
+| `{chem-roadmap}` | Part I roadmap: syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap page |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
 divs → post-build script injects a self-removing loader → client bundle mounts
@@ -108,18 +108,21 @@ reused tabs restore old slider/form state, which can look like a bug.
   everyday examples first, medical depth deferred to Part III, interactive MCQs
   pitched to build confidence.
 - MCQ persistence: localStorage (not sessionStorage), payload-hashed keys.
-- **Part-opening map pages** (August 2026): each part opens with a map page
-  (`00-part1-map.md` is the template) — the `{chem-part-map}` widget (chapters
-  grouped into question-framed "acts"; hover highlights dashed cross-act
-  dependency links with a caption; click opens the chapter; no-JS fallback is
-  a plain list emitted by the directive), plus one plain-language paragraph
-  per act and a short paragraph naming the band-skipping links. Advance-
-  organizer style: sparse, teaches no terms (see the ledger note and the
-  sanctioned exception in WRITING.md). Part I's four acts: Structure /
-  Change / What governs change / Two particles run the body. Deferred by
-  explicit decision: per-chapter MCQ progress dots on the map; a Novak-style
-  concept web as an end-of-part look-back; a "threads" map of anchoring
-  ideas across all 18 chapters (revisit once Part II exists).
+- **Part-opening roadmap pages** (August 2026): each part opens with a
+  roadmap page (`00-roadmap.md` is the template) — the `{chem-roadmap}`
+  widget, a syllabus spine: act headings as dots on a vertical line,
+  chapters as clickable HTML rows (question first, title right). No visible
+  connectors; hover/focus dims unrelated rows and explains cross-act
+  dependencies in a caption line (the user rejected always-visible
+  dependency curves as clutter). No-JS fallback is a plain list emitted by
+  the directive. One plain-language paragraph per act plus a short paragraph
+  naming the stage-skipping links. Advance-organizer style: sparse, teaches
+  no terms (see the ledger note and the sanctioned exception in WRITING.md).
+  Part I's four acts: Structure / Change / What governs change / Two
+  particles run the body. Deferred by explicit decision: per-chapter MCQ
+  progress dots on the roadmap; a Novak-style concept web as an end-of-part
+  look-back; a "threads" map of anchoring ideas across all 18 chapters
+  (revisit once Part II exists).
 - **Bridge paragraphs** (August 2026): every chapter after the first follows
   its hook with a 2–3 sentence bridge connecting the previous chapter's
   chemistry to this one's (rule in WRITING.md). Chapters 2–9 have them.

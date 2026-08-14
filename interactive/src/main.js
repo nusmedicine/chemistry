@@ -7,6 +7,7 @@ import './TitrationCurve.svelte';
 import './McqQuiz.svelte';
 import './ChapterProgress.svelte';
 import './AtomViewer.svelte';
+import './BondExplorer.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -29,6 +30,7 @@ const WIDGETS = {
   'chem-mcq': ['data'],
   'chem-progress': [],
   'chem-atom': ['element'],
+  'chem-bond': ['pair'],
 };
 
 const upgraded = new WeakSet();

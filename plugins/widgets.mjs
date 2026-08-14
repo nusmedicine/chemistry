@@ -137,9 +137,19 @@ const atom = {
   },
 };
 
+const bond = {
+  name: 'chem-bond',
+  doc: 'Bond polarity explorer: electron-pair tug-of-war across the covalent-polar-ionic continuum.',
+  arg: { type: String, doc: 'Starting pair, e.g. "O-H" (plain hyphen).' },
+  run(data) {
+    const classes = ['chem-widget', 'chem-bond', token('pair', data.arg ?? 'O-H')];
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond],
 };
 
 export default plugin;

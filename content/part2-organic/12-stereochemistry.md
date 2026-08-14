@@ -1,17 +1,133 @@
 # Isomerism and stereochemistry
 
-:::{warning} Stub
-This chapter is a placeholder — content arrives in a later milestone. See the outline in [the PRD](../../PRD.md).
-:::
+Chapter 11 read molecules as a skeleton plus its groups. But two molecules can share a formula — even share every group — and still be different substances. This chapter is about the ways that happens, ending with the subtlest: two molecules identical in every list you could write about them, different only as a left hand differs from a right.
+
+Spearmint leaves and caraway seeds owe their smells to the same molecule, carvone. The two plants build mirror-image copies of it, and your nose tells the copies apart instantly. Nothing in a formula distinguishes them; your body does.
 
 ## Learning objectives
 
-*To be written.*
+By the end of this chapter you can:
+
+1. Distinguish structural isomers, cis/trans isomers, and enantiomers, and say what each pair shares.
+2. Spot a chiral centre: a carbon with four different attachments.
+3. Read wedge-and-dash drawings, and read D/L and R/S as naming labels for mirror twins.
+4. Explain why enzymes and receptors treat enantiomers as different molecules.
+
+## Same formula, different molecule
+
+**Isomers** are molecules that share a molecular formula. The loosest kind, **structural isomers**, share nothing else: the same atoms connected in different orders.
+
+:::{figure} figures/formula-twins.svg
+:alt: Two skeletal structures, both with the formula C2H6O: ethanol, drawn as a two-carbon chain ending in OH, and dimethyl ether, drawn as two carbons joined through an oxygen.
+One formula, two substances. Ethanol carries a hydroxyl; dimethyl ether carries an ether link. A formula alone does not name a molecule.
+:::
+
+C₂H₆O is both ethanol and dimethyl ether — a drink and a gas — because the oxygen can sit at the end of the chain or in the middle of it. Different connections make different groups, and chapter 11 says different groups mean different chemistry. Structural isomers are different substances in every ordinary sense; only the formula ties them together.
+
+## Same connections, locked in different positions: cis and trans
+
+Chapter 10's double bond cannot rotate, and a bond that cannot rotate can trap two arrangements of the same connections. When the chain continues on the same side of a C=C, the arrangement is called **cis**; on opposite sides, **trans**. Nothing can interconvert them short of breaking the double bond.
+
+:::{figure} figures/cis-trans-fats.svg
+:alt: Two eighteen-carbon fatty acid structures. Oleic acid has a cis double bond and bends sharply at it. Elaidic acid has a trans double bond and runs nearly straight despite having the same connections.
+The same eighteen-carbon acid, cis and trans. The cis form is chapter 10's kinked oil chain; the trans form packs nearly as well as a saturated chain.
+:::
+
+Chapter 10's kinked oil chain is the cis form of exactly this pair. Industrial partial hydrogenation, used for a century to harden vegetable oil into margarine, converts some cis bonds to trans — and the **trans fat** chains, nearly straight, pack like saturated ones. They also raise the risk of heart disease enough that they are now banned or restricted in much of the world, Singapore included. One geometric label on one bond, printed on the nutrition panel.
+
+## Mirror twins: chirality
+
+Hold your hands palm-up. Same parts, same connections — and no rotation will ever turn one into the other. Objects like this are **chiral**: different from their mirror image.
+
+A carbon becomes a **chiral centre** when its four attachments are all different. Swap any two and you get the mirror arrangement; with four different neighbours, no rotation can undo the swap. The two resulting molecules are **enantiomers**: mirror twins with the same formula, the same connections, the same groups — and no way to superimpose one on the other.
+
+Paper needs a convention to show this. In **wedge-and-dash** drawing, a solid wedge is a bond pointing out of the page towards you, and a dashed bond points back behind it:
+
+:::{figure} figures/alanine-mirror.svg
+:alt: L-alanine and D-alanine drawn with wedge and dash bonds. The two drawings are identical except that the wedge and dash are exchanged, showing the amino group in front of the page in one and behind it in the other.
+The amino acid alanine, twice. The drawings differ only in the wedge: the two molecules differ only in handedness.
+:::
+
+Drawings can only argue; rotation convinces. The two models below are the two alanines — turn them and try to make one match the other:
+
+:::{chem-mol3d} L-alanine
+:src: /structures/l-alanine.sdf
+:zoom: 1.6
+:::
+
+:::{chem-mol3d} D-alanine
+:src: /structures/d-alanine.sdf
+:zoom: 1.6
+:::
+
+However you turn them, the best you can manage is three groups matched and the fourth pair swapped. That stubborn mismatch is chirality.
+
+## Naming the twins
+
+Two labelling systems mark which twin is which, and this book only needs you to read them, not assign them. Chemists use **R** and **S**, assigned by a priority rulebook that belongs to chemistry degrees. Biology mostly keeps an older pair, **D** and **L**. The labels are arbitrary in the way street names are — what matters is that they are fixed, and that biology's choices are absolute: the amino acids your ribosomes use are all L; the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
+
+## One-handed biology
+
+An enzyme's pocket, built from L-amino acids, is itself a chiral object — a glove, not a mitten. A glove fits one hand. So enzymes and receptors distinguish enantiomers as easily as a handshake distinguishes left from right: one twin binds, the other fumbles. That is the whole explanation of the carvone smells — the receptors in your nose are chiral, so mirror-image molecules light up different receptors.
+
+It is also why pharmacology cares. Half of all drugs are chiral, and the twins can behave as differently as two unrelated compounds: one binds the target, the other may do nothing — or something else entirely.
+
+:::{figure} figures/thalidomide.svg
+:alt: The skeletal structure of thalidomide, two fused ring systems joined at a single highlighted carbon, which is the molecule's one chiral centre.
+Thalidomide. One chiral centre, two enantiomers — and the two had different biology.
+:::
+
+Thalidomide, sold in the late 1950s as a sedative for morning sickness, caused severe limb malformations in thousands of babies; evidence later suggested the two enantiomers differed, one sedative and one harmful to the fetus. The full story is harsher than the textbook version — in the body the two forms interconvert, so a single-enantiomer product would not have prevented the tragedy — but the episode rebuilt drug regulation, and testing each enantiomer separately is now standard. Chapter 18 returns to the modern practice of selling a single twin.
 
 ## Why this matters for medicine
 
-*To be written.*
+Three previews of later chapters:
+
+- **Biology's raw materials are single-handed.** L-amino acids and D-sugars are fixed choices, and chapter 16's structures inherit them everywhere.
+- **Enantiomer pairs are separate drugs.** Regulators treat mirror twins as distinct compounds; chapter 18 looks at single-enantiomer medicines and why they are made.
+- **Fit decides everything downstream.** Chapter 17's receptor–ligand recognition is chapter 3's forces plus this chapter's handedness.
 
 ## Check your understanding
 
-*To be written.*
+:::{chem-progress}
+:::
+
+:::{chem-mcq}
+Ethanol and dimethyl ether share the formula C₂H₆O. They are:
+* structural isomers — the same atoms connected in different orders || The oxygen sits at the end of one skeleton and inside the other, making different groups and different chemistry.
+- enantiomers — mirror images of each other || Enantiomers share their connections; these two differ in which atom bonds to which.
+- cis and trans forms of one molecule || Cis and trans need a locked double bond with the same connections; these differ in the connections themselves.
+- the same substance drawn two ways || A drink and a gas are not one substance; the formula hides a real difference.
+:::
+
+:::{chem-mcq}
+Cis and trans isomers exist only where a molecule has:
+* a bond that cannot rotate, such as C=C || Free rotation would interconvert the two arrangements instantly; the locked bond is what traps them.
+- a chiral centre || A chiral centre makes mirror twins, not cis/trans pairs.
+- an oxygen atom || Geometry, not any particular element, is what cis and trans describe.
+- more than ten carbons || Size is irrelevant — 2-butene, four carbons, has a cis and a trans form.
+:::
+
+:::{chem-mcq}
+Which carbon is a chiral centre?
+* one bonded to H, OH, CH₃, and COOH || Four different attachments — swapping any two makes the unmatchable mirror twin.
+- one bonded to two hydrogens, OH, and CH₃ || The two hydrogens are identical; swapping them changes nothing.
+- one bonded to four hydrogens || Methane's mirror image is methane; identical attachments cannot make handedness.
+- any carbon inside a benzene ring || Ring carbons are flat with three attachments; chirality needs four different ones.
+:::
+
+:::{chem-mcq}
+Enzymes distinguish between two enantiomers of a substrate because enzymes:
+* are themselves chiral, so their pockets fit one hand and not the other || Built from L-amino acids only, a protein pocket is a glove; the wrong twin cannot present its groups to the right places.
+- are much larger than their substrates || Size does not create handedness; a huge mitten still fits both hands.
+- recognise molecular formulas || Enantiomers share a formula exactly; formulas cannot tell them apart.
+- bind only charged molecules || Charge is shared identically by both twins; it offers no distinction.
+:::
+
+:::{chem-mcq}
+Two enantiomers of a drug molecule always share:
+* their formula, connections, and groups — differing in how they interact with chiral partners like receptors || Everything listable is identical; the difference appears only against another handed object.
+- nothing — they are unrelated compounds || They are as related as two molecules can be without being identical.
+- their effects in the body || The body is chiral, so effects are exactly where the twins can differ most.
+- their arrangement in space || The spatial arrangement is the one thing they do not share.
+:::

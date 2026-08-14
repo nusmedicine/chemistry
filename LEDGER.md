@@ -112,3 +112,12 @@ rigid, protein unit), thiol, sulfur–sulfur pairing (named, not yet
 behaviour".
 Notation: group highlighting in figures; SH; the P-in-oxygens phosphate
 drawing.
+
+## Chapter 12 — Isomerism and stereochemistry
+
+Terms: isomer, structural isomer, cis, trans, trans fat, partial
+hydrogenation (named), chiral/chirality, chiral centre, enantiomer,
+superimpose, D/L and R/S (read as fixed labels; assignment rules out of
+scope), single-enantiomer drug (named).
+Notation: wedge (bond towards the viewer) and dash (bond behind the
+page).

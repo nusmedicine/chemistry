@@ -63,21 +63,30 @@ By the end of the book a student can:
 - **Progressive build:** strict dependency ordering; later chapters may assume earlier ones but never forward-reference.
 - **Worked examples** for every quantitative skill (concentrations, pH, Henderson–Hasselbalch).
 - **Self-check questions** at the end of each chapter with hidden/collapsible answers.
-- **Visual-first:** structures, diagrams, and plots preferred over prose where possible. Interactive figures (e.g. titration curves, energy diagrams) via executable Python cells where they add value.
+- **Visual-first:** structures, diagrams, and plots preferred over prose where possible. Interactive figures (e.g. titration curves, energy diagrams, ionisation explorers) where manipulation genuinely aids understanding — see Interactivity strategy below.
 - **Molecular structures** rendered programmatically (RDKit from SMILES) for consistency, or as static images where simpler.
 - **Language:** British English, consistent with NUS conventions. Tone: direct, plain, and friendly; no condescension, no unnecessary jargon; every new term defined at first use.
 
 ## 7. Technical requirements
 
-- **Platform:** Jupyter Book, MyST Markdown content, Python for generated figures and interactive content.
+- **Platform:** Jupyter Book 2 — the MyST engine (`mystmd`). Content in MyST Markdown; `myst.yml` holds site config and table of contents. Chosen over classic Jupyter Book (Sphinx-based, maintenance mode) for its web-first output, plugin system, and active development.
+- **Toolchain:** Node.js (MyST engine, Svelte builds) and Python (generated figures via matplotlib/RDKit). Dependencies pinned (`package.json` lockfile, `requirements.txt`).
 - **Repository:** Git, local commits initially; structure compatible with later GitHub hosting and GitHub Pages / Netlify deployment.
-- **Build:** reproducible from a clean clone — pinned dependencies in `requirements.txt`, single build command.
-- **Notebooks/executable content:** must execute cleanly during build; no hidden state; execution errors fail the build.
-- **Accessibility:** alt text on all figures; colour-blind-safe palettes; readable on mobile.
+- **Build:** reproducible from a clean clone — single documented build path; static site output.
+- **Executable content:** any build-time-executed cells must run cleanly with no hidden state; execution errors fail the build.
+- **Accessibility:** alt text on all figures; colour-blind-safe palettes; readable on mobile; interactive widgets must degrade gracefully (a static fallback image or description when JS is unavailable).
+
+### Interactivity strategy (tiered)
+
+1. **Tier 0 — static generated figures (default):** matplotlib/RDKit output baked at build time. Used unless interaction demonstrably teaches something a static figure cannot.
+2. **Tier 1 — Svelte islands:** self-contained interactive widgets (e.g. titration-curve slider, pH/pKa ionisation explorer, energy-diagram explorer, 3D molecule viewer) written as Svelte components compiled to custom elements (web components), shipped as one small JS bundle and embedded in pages as plain HTML tags. No Jupyter kernel, no server; instant load. This is the primary interactivity mechanism.
+3. **Tier 2 — kernel-backed execution (escape hatch only):** Thebe/JupyterLite-style live code execution. Not planned; adopt only if a future need cannot be met by Tier 1.
+
+**Known risk:** mystmd does not yet expose a first-class config option for loading custom site-wide JS (open feature request, [myst-theme#437](https://github.com/jupyter-book/myst-theme/issues/437)); current paths are raw-HTML script embedding or the `{anywidget}` directive. M1 includes a spike to validate the Svelte custom-element loading path end to end before widgets are built at scale.
 
 ## 8. Milestones
 
-1. **M1 — Scaffold:** repo structure, Jupyter Book config, TOC stubs for all chapters, build pipeline working.
+1. **M1 — Scaffold:** repo structure, `myst.yml` config, TOC stubs for all chapters, build pipeline working, and an interactivity spike — one Svelte custom-element widget rendering correctly in the built site.
 2. **M2 — Part I draft:** chapters 1–8 with objectives, content, worked examples, self-checks.
 3. **M3 — Part II draft:** chapters 9–14.
 4. **M4 — Part III draft:** chapters 15–17.

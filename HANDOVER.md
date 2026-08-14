@@ -15,12 +15,15 @@ engine) plus interactive Svelte widgets. Local git only; no remote yet.
 
 1. [CLAUDE.md](CLAUDE.md) — commands, repo conventions, the widget pipeline's
    "do not regress" constraints, environment quirks. Operational truth.
-2. [PRD.md](PRD.md) — scope, 17-chapter outline in three parts, interactivity
+2. [PRD.md](PRD.md) — scope, 18-chapter outline in three parts, interactivity
    tiers, library policy, milestones M1–M6.
 3. [WRITING.md](WRITING.md) — the style law for all prose. Zero-tolerance
-   banned-word list, no editorial/meta commentary, examples policy
-   (everyday/homeostasis first, household-name drugs only, scaffold before
-   medicine), interactive MCQ format. Read before touching any chapter.
+   banned-word list, no editorial/meta commentary, no narrative-theatre
+   framing, examples policy (everyday/homeostasis first, household-name drugs
+   only, scaffold before medicine), interactive MCQ format. Read before
+   touching any chapter.
+4. [LEDGER.md](LEDGER.md) — the cumulative taught-vocabulary ledger and the
+   mandatory pre-commit sweep that goes with it.
 
 A personal skill `interactive-textbook-scaffold` (in `~/.claude/skills/`)
 captures the whole stack recipe for reuse in other projects.
@@ -70,6 +73,12 @@ hydration). Full constraints in CLAUDE.md — regressions here cost hours.
 ```bash
 npm run build          # widgets -> myst site -> injection (the only full build)
 ```
+
+The build runs through `scripts/build-site.mjs`, which verifies fresh myst
+output on disk rather than trusting myst's exit code — myst's dev-server
+teardown sometimes exits nonzero after a successful export, and a plain `&&`
+chain once silently skipped widget injection because of it. Trust the
+"injected into N page(s)" line, not exit codes.
 
 Preview with the `book-static` launch config (serves `_build/html` on :8123),
 or `npx http-server _build/html -p 8123 -c-1`. Widgets do NOT load under

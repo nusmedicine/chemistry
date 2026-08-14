@@ -63,6 +63,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 7 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
+| `{chem-part-map}` | Part I act map: clickable chapters, hover-highlighted dependency links, plain-list fallback | Part map page |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
 divs → post-build script injects a self-removing loader → client bundle mounts
@@ -108,16 +109,20 @@ reused tabs restore old slider/form state, which can look like a bug.
   pitched to build confidence.
 - MCQ persistence: localStorage (not sessionStorage), payload-hashed keys.
 - **Part-opening map pages** (August 2026): each part opens with a map page
-  (`00-part1-map.md` is the template) — a static figure of the part's
-  chapters grouped into question-framed "acts", plus one plain-language
-  paragraph per act. Advance-organizer style: deliberately sparse, teaches
-  no terms (see the ledger note and the sanctioned exception in
-  WRITING.md). Part I's four acts: Structure / Change / What governs
-  change / Two particles run the body. Deferred by explicit decision: a
-  Novak-style concept web as an end-of-part look-back; a "threads" map
-  showing anchoring ideas recurring across all 18 chapters (revisit once
-  Part II exists); upgrading the map to a clickable `chem-map` widget with
-  per-chapter MCQ progress read from localStorage.
+  (`00-part1-map.md` is the template) — the `{chem-part-map}` widget (chapters
+  grouped into question-framed "acts"; hover highlights dashed cross-act
+  dependency links with a caption; click opens the chapter; no-JS fallback is
+  a plain list emitted by the directive), plus one plain-language paragraph
+  per act and a short paragraph naming the band-skipping links. Advance-
+  organizer style: sparse, teaches no terms (see the ledger note and the
+  sanctioned exception in WRITING.md). Part I's four acts: Structure /
+  Change / What governs change / Two particles run the body. Deferred by
+  explicit decision: per-chapter MCQ progress dots on the map; a Novak-style
+  concept web as an end-of-part look-back; a "threads" map of anchoring
+  ideas across all 18 chapters (revisit once Part II exists).
+- **Bridge paragraphs** (August 2026): every chapter after the first follows
+  its hook with a 2–3 sentence bridge connecting the previous chapter's
+  chemistry to this one's (rule in WRITING.md). Chapters 2–9 have them.
 
 ## Open questions
 

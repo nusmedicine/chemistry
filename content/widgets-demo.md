@@ -42,5 +42,16 @@ that show a molecule. The structure file is served locally with the site.
 :view: stick
 :::
 
+## Part map
+
+The Part I overview map: chapters grouped into question-framed acts, drawn as
+SVG inside a Svelte island. Hovering (or keyboard-focusing) a chapter
+highlights the dashed cross-act dependency links and explains them in the
+caption line; clicking a chapter opens it. The no-JS fallback is a plain
+nested list of the acts and chapters, emitted by the directive.
+
+:::{chem-part-map}
+:::
+
 If JavaScript is unavailable, the widgets above do not render; the equation and a
 static titration figure will accompany real chapter uses of these widgets.

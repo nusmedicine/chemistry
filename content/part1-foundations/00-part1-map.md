@@ -1,18 +1,16 @@
 # A map of Part I
 
-Nine chapters of general chemistry stand between you and the organic chemistry of Part II. They are not nine separate subjects. They answer four questions, in order, and each answer is built from the ones before it.
+Part I is nine chapters in four groups: what the body is made of, how it changes, what governs the change, and the two exchanges the body runs on.
 
-:::{figure} figures/part1-map.svg
-:alt: Nine chapter boxes grouped into four labelled acts, connected by arrows. Act one, structure: what are you made of (chapter 1, atoms and elements), how do atoms join (chapter 2, chemical bonding), why do molecules stick (chapter 3, shape and forces). Act two, change: how does matter change (chapter 4, chemical reactions), how do we count molecules (chapter 5, moles and concentration). Act three, what governs change: where does change rest (chapter 6, equilibrium), which way and how fast (chapter 8, energy and rates). Act four, two particles run the body: when protons change hands (chapter 7 — acids, bases, buffers), when electrons change hands (chapter 9, oxidation and reduction). Arrows lead from each act to the next.
-Part I in four acts. The chapter numbers give the reading order; the bands group the ideas.
+:::{chem-part-map}
 :::
 
-**Structure.** What is a body made of, and what holds it together? Chapter 1 counts out the two dozen kinds of atom you are built from. Chapter 2 shows how atoms join to make molecules. Chapter 3 gives those molecules their three-dimensional shapes, and shows why shape decides which molecules cling together and which ignore each other — the difference between what dissolves in blood and what hides in fat.
+**Structure.** Chapter 1 sets out the atoms the body is built from; their outermost electrons do everything that follows. Chapter 2 uses those electrons to join atoms into molecules, and shows that the joins share electrons unevenly. Chapter 3 turns the joins into three-dimensional shape, and uses the uneven sharing to explain which molecules attract one another and which do not — the difference between dissolving in water and dissolving in fat.
 
-**Change.** Chapter 4 is about what a chemical reaction is: atoms regrouping into new molecules, nothing created, nothing lost. Chapter 5 is the counting that goes with it — how chemists measure amounts of things too small to see, in the same units your future lab reports will use.
+**Change.** Chapter 4 defines the chemical reaction: partnerships change, atoms are conserved, and some reactions run in both directions at once. Chapter 5 supplies the counting — how amounts of molecules are measured, in the units used on blood reports.
 
-**What governs change.** Reactions run in both directions at once, and chapter 6 is about the balance point where they come to rest. Chapter 8 asks the two questions the balance point does not answer: which direction happens on its own, and what sets the speed — including why food that could burn in air sits safely on the shelf, and how the body gets the burning done anyway.
+**What governs change.** Chapter 6 follows chapter 4's two-way reactions to their resting point: a fixed ratio of amounts, reached and then held. Chapter 8 adds energy: which direction runs by itself, and what sets the speed.
 
-**Two particles run the body.** A large share of the chemistry in medicine is one of two exchanges. Chapter 7 follows the proton: acids, bases, and the buffering that holds your blood's acidity inside a hair's-breadth band. Chapter 9 follows the electron: food is, chemically, a delivery of electrons, and the oxygen you breathe exists to collect them.
+**Two particles run the body.** Chapter 7 applies the resting-point rules to protons: acids, bases, and the buffering that steadies blood. Chapter 9 applies the bonding and energy rules to electrons: oxidation, reduction, and the carriers that move electrons from food to oxygen.
 
-Read in numbered order — chapter 7 uses chapter 6's balance point before chapter 8 arrives, so the numbers, not the bands, are the route. Each chapter ends with interactive questions that remember your progress, so you can leave and return without losing your place.
+A few links skip a band, and the dashed lines mark them. Chapter 9 keeps count of electrons with chapter 2's unequal pull, and its transfers run downhill by chapter 8's energy rules. Chapter 7's acid constants are chapter 6's resting ratios, and those ratios are measured in chapter 5's counting units.

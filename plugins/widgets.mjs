@@ -165,9 +165,26 @@ const lechatelier = {
   },
 };
 
+const partMap = {
+  name: 'chem-part-map',
+  doc: 'Interactive map of Part I: chapters in question-framed acts, clickable, with cross-act dependency links highlighted on hover.',
+  run() {
+    // Nested plain HTML doubles as the no-JS fallback; the shadow root
+    // hides it once the widget mounts.
+    const fallback =
+      '<p>Part I in four groups:</p><ol>' +
+      '<li>Structure — ch 1 atoms and elements; ch 2 chemical bonding; ch 3 shape and forces.</li>' +
+      '<li>Change — ch 4 chemical reactions; ch 5 moles and concentration.</li>' +
+      '<li>What governs change — ch 6 equilibrium; ch 8 energy and rates.</li>' +
+      '<li>Two particles run the body — ch 7 acids, bases, buffers; ch 9 oxidation and reduction.</li>' +
+      '</ol>';
+    return [{ type: 'html', value: `<div class="chem-widget chem-part-map">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, partMap],
 };
 
 export default plugin;

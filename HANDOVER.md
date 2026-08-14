@@ -137,10 +137,14 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. Part II (M3), chapter by chapter starting with chapter 10 (carbon
-   frameworks), to the chapter 7 standard: widgets where they earn their
-   place; static seaborn/RDKit figures otherwise (RDKit-from-SMILES becomes
-   relevant for the first time in Part II); five `{chem-mcq}` plus one
-   `{chem-progress}` per chapter; ledger sweep every time.
+1. Part II (M3), chapter by chapter, to the chapter 7 standard: widgets
+   where they earn their place; static seaborn/RDKit figures otherwise
+   (RDKit-from-SMILES pipeline proven in ch 10's figure script); five
+   `{chem-mcq}` plus one `{chem-progress}` per chapter; ledger sweep every
+   time. Chapter 10 (carbon frameworks) is drafted and verified; chapter 11
+   (functional groups) is next. Part II order after the August 2026 swap:
+   10 frameworks · 11 functional groups · 12 stereochemistry ·
+   13 acids/amines/ionisation · 14 carbonyl chemistry · 15 condensation/
+   hydrolysis.
 2. Consider a Part I read-through pass for cross-chapter consistency before
    Part II settles the vocabulary it inherits.

@@ -91,3 +91,14 @@ Same rule as the Part I roadmap: teaches nothing new. It may use any term
 Part I taught; anything from Part II appears only as a chapter title or is
 glossed in plain words (the C=O group, mirror-image pairs, clusters of
 atoms) — never as an unexplained term.
+
+## Chapter 10 — Carbon frameworks
+
+Terms: organic chemistry (name and its dead origin), hydrocarbon, skeleton/
+framework, skeletal formula (corners and ends are carbons, hydrogens on
+carbon implied, other atoms written out), chain, branch, ring, benzene
+ring (flat, electrons shared around the loop), free rotation of single
+bonds, double-bond rigidity, kink, saturated, unsaturated, molecular
+formula (as the name for C₃H₆O₃-style formulas).
+Notation: skeletal line drawings, the hexagon-with-circle benzene symbol,
+condensed formulas (CH₃CH₂OH).

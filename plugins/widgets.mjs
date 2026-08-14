@@ -127,9 +127,19 @@ const progress = {
   },
 };
 
+const atom = {
+  name: 'chem-atom',
+  doc: 'Electron shell viewer for the biologically relevant elements up to calcium.',
+  arg: { type: String, doc: 'Symbol of the element shown first (default C).' },
+  run(data) {
+    const classes = ['chem-widget', 'chem-atom', token('element', data.arg ?? 'C')];
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom],
 };
 
 export default plugin;

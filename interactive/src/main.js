@@ -6,6 +6,7 @@ import './Mol3D.svelte';
 import './TitrationCurve.svelte';
 import './McqQuiz.svelte';
 import './ChapterProgress.svelte';
+import './AtomViewer.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -27,6 +28,7 @@ const WIDGETS = {
   'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
   'chem-mcq': ['data'],
   'chem-progress': [],
+  'chem-atom': ['element'],
 };
 
 const upgraded = new WeakSet();

@@ -31,7 +31,9 @@ pass the checklist at the bottom before it is committed.
   paragraph is a legitimate emphasis tool.
 - Prose is the default. Bullet lists only for true enumerations (a set of named
   things), never to avoid writing connected paragraphs. No bolded lead-in phrases
-  on every bullet.
+  on every bullet — with one sanctioned exception: the "Why this matters for
+  medicine" list closes each chapter as a bold-labelled enumeration, one item per
+  clinical application.
 - Sentence-case headings ("Why buffers resist pH change"), no Title Case, no
   "Topic: Clever Subtitle" colon constructions.
 - Do not end sections by restating what the section said. End when the point is made.

@@ -2,6 +2,8 @@
 
 Your arterial blood holds its pH between 7.35 and 7.45 — through sleep, sprints, and every meal you have ever eaten. Pure water sits at 7.0, and if your blood ever matched it, you would be in intensive care. This chapter builds the chemistry behind that steadiness, using things you already know: vinegar, fizzy drinks, stomach acid, and what happens to your breathing when you run for a bus.
 
+Chapter 6 established that a reversible reaction settles at a ratio fixed by its equilibrium constant. This chapter applies that machinery to one reaction above all others: a proton leaving one molecule and joining another. The constants acquire special names along the way, but they are chapter 6's constants throughout.
+
 ## Learning objectives
 
 By the end of this chapter you can:

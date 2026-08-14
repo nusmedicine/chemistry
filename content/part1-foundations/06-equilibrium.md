@@ -2,6 +2,8 @@
 
 A capped bottle of sparkling water keeps its fizz for years. Open it, and the same drink is flat by tomorrow. The liquid did not change when the cap came off — what changed is which chemical balance it was allowed to reach. This chapter is about those balances: what they are, where they sit, and what happens when they are pushed.
 
+Chapter 4 introduced reversible reactions, running forwards and backwards at once; chapter 5 gave concentration as the measure of how much is present. This chapter combines the two: a reversible reaction left alone settles at a fixed ratio of concentrations, and defends that ratio when disturbed.
+
 ## Learning objectives
 
 By the end of this chapter you can:

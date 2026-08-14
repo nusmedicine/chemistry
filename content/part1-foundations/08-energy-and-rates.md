@@ -2,6 +2,8 @@
 
 A bowl of sugar keeps for years on the kitchen counter, sitting in the very oxygen it could burn in. Touch a flame to it and the same sugar burns fiercely, releasing everything it was holding back. Two questions hide in that bowl — which way does the reaction *want* to go, and what decides whether it actually *goes* — and they have different answers.
 
+Chapters 6 and 7 mapped where reactions come to rest. Two questions remain: why a reaction moves towards its resting point at all, and what decides how quickly it gets there. Both answers are about energy.
+
 ## Learning objectives
 
 By the end of this chapter you can:

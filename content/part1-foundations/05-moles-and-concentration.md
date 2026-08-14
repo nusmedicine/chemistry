@@ -2,6 +2,8 @@
 
 A glucose meter reads 5.5. The unit it never prints is **mmol/L** — and behind that unit is a count: about 3 × 10²¹ glucose molecules in every litre of blood. This chapter is about how chemists count molecules by weighing them, and why nearly every number on a blood report is a concentration.
 
+Chapter 4's equations count in molecules — two of these give one of those. Real samples hold far too many molecules to count one at a time, so this chapter introduces the unit that counts them in bulk, and the measure of how crowded they are in solution.
+
 ## Learning objectives
 
 By the end of this chapter you can:

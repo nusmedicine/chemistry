@@ -2,6 +2,8 @@
 
 Almost everything in your body is molecules — water, sugars, fats, proteins, all of them atoms joined by shared electrons. The exceptions travel alone: the sodium, potassium and chloride dissolved in your fluids never joined anything, and never will. This chapter covers both arrangements — the bond and the free ion — and the tug-of-war that decides which one forms.
 
+Chapter 1 ended at the outer shell: atoms with full outer shells are settled, and atoms without them are not. Bonding is what unsettled atoms do about it — every bond in this chapter is an arrangement, by transfer or by sharing, that leaves each atom's outer shell full.
+
 ## Learning objectives
 
 By the end of this chapter you can:

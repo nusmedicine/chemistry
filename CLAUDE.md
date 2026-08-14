@@ -23,21 +23,21 @@ A Jupyter Book teaching the general and organic chemistry needed for preclinical
 ## Commands
 
 ```bash
-# environment
+# environment (repo root, then widget toolchain)
 npm install
-pip install -r requirements.txt
+npm install --prefix interactive
 
-# dev server with live reload (from repo root)
-myst start
+# dev server with live reload (NOTE: interactive widgets do not load here)
+npm run start
 
-# production build (static HTML)
-myst build --html
-
-# build the interactive-widget bundle (from interactive/)
+# full production build: widget bundle -> myst site -> widget injection
 npm run build
+
+# preview the production build with widgets (serves _build/html on :8123)
+npx http-server _build/html -p 8123 -c-1
 ```
 
-Built site lands in `_build/`. A build with cell-execution errors or MyST warnings on touched files is a failed build — fix it, don't hide it. (Exact commands may be adjusted once the M1 scaffold lands; if they change, update this file in the same commit.)
+Built site lands in `_build/html/`. A build with cell-execution errors or MyST warnings on touched files is a failed build — fix it, don't hide it.
 
 ## Repository conventions
 
@@ -47,9 +47,24 @@ Built site lands in `_build/`. A build with cell-execution errors or MyST warnin
 - `_build/`, `node_modules/`, and compiled bundles are git-ignored; never commit build output.
 - Commit messages: imperative mood, scoped to one logical change (e.g. "Add worked examples to buffers chapter").
 
-## Known constraint (check before building widgets at scale)
+## How the widget pipeline works (settled by the M1 spike — do not regress)
 
-mystmd has no first-class config for site-wide custom JS yet (open issue: myst-theme#437, proposed `site.options.scripts`). The M1 spike must validate how the Svelte bundle gets loaded (raw-HTML script embed, plugin-emitted script tag, or the config option if it has since landed). Re-check the issue status when starting M1 and record the chosen mechanism here.
+mystmd (v1.10.1) has no config for site-wide custom JS (`site.options.scripts` is silently ignored; myst-theme#437 still open), it strips unknown raw HTML (custom element tags) and `data-*` attributes from the AST, and the book theme hydrates the whole document with React, which wipes or fights any foreign DOM. The working pipeline threads all three needles:
+
+1. **Authoring:** chapters use directives, e.g. `:::{chem-ionisation} aspirin` with `:pka:`/`:kind:` options. Never write raw custom-element HTML in markdown — the parser deletes it.
+2. **Plugin** ([plugins/widgets.mjs](plugins/widgets.mjs)): each directive emits `<div class="chem-widget <tag> key=value ...">` — a div's class list is the only attribute channel that survives the MyST transforms. Values are URL-encoded.
+3. **Post-build** ([scripts/postbuild-widgets.mjs](scripts/postbuild-widgets.mjs)): copies `interactive/dist/chem-widgets.js` into `_build/html/` and injects a **self-removing** inline loader into each page's `<head>` (`document.currentScript.remove()` then dynamic `import()` on window load). A plain `<script>` tag causes React hydration error #418 because the theme hydrates the full document.
+4. **Client** ([interactive/src/main.js](interactive/src/main.js)): decodes the class tokens and mounts each custom element **inside a shadow root attached to the placeholder div** — invisible to React reconciliation, so no hydration mismatch regardless of timing. Upgraded divs are tracked in a WeakSet (never data attributes — React sees those). A MutationObserver on `document` (not `body`, which React can replace) re-mounts after client-side navigation.
+
+**Adding a new widget:** create the Svelte component in `interactive/src/` with `<svelte:options customElement="chem-..." />`; import it in `interactive/src/main.js` and add its tag + allowed attributes to the `WIDGETS` map; add a matching directive in `plugins/widgets.mjs`; document it in the widgets-demo appendix page. Verify with a full `npm run build` and a browser check for React #418 errors on a fresh tab.
+
+**Limitations:** widgets do not load under `myst start` (dev server, no post-build step) — use `npm run build` plus the `book-static` launch config to preview them; every widget needs a static fallback for no-JS readers (PRD requirement).
+
+## Windows / Dropbox environment notes
+
+- This repo lives inside Dropbox. `_build` is a **junction** to `%LOCALAPPDATA%\book-chem\_build` so build output stays off Dropbox — recreate with `New-Item -ItemType Junction -Path _build -Target $env:LOCALAPPDATA\book-chem\_build` on a fresh clone. `node_modules` and `interactive/dist` carry the `com.dropbox.ignored` NTFS stream (`Set-Content -Path <dir> -Stream com.dropbox.ignored -Value 1`).
+- If a build fails with `EPERM`/`UNKNOWN` errors on files under `_build`, Dropbox or Defender is holding a lock — verify the junction exists and retry.
+- No Python on this machine yet (needed from M2 for matplotlib/RDKit figures); Node 24 is installed.
 
 ## Verification checklist for content changes
 

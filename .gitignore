@@ -3,6 +3,7 @@ _build/
 
 # Node
 node_modules/
+interactive/dist/
 
 # Python
 __pycache__/

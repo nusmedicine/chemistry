@@ -1,0 +1,5 @@
+# Python dependencies for generated figures (matplotlib plots, RDKit structures).
+# Python is not yet installed on the authoring machine — install it at M2 and
+# pin exact versions here (PRD requires a reproducible build).
+matplotlib
+rdkit

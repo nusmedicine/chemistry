@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "book-static",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["http-server", "_build/html", "-p", "8123", "-c-1"],
+      "port": 8123
+    }
+  ]
+}

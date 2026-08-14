@@ -15,16 +15,62 @@
     return null;
   });
 
+  // Progress persists per question across visits; the key hashes the full
+  // payload, so editing a question invalidates its stored answers.
+  function hash(s) {
+    let h = 5381;
+    for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
+    return h.toString(36);
+  }
+  let storageKey = $derived(
+    parsed ? `chem-mcq:${location.pathname}:${hash(data)}` : null
+  );
+
   // Feedback state per option index: 'right' | 'wrong' | undefined.
   let tried = $state({});
   let solved = $state(false);
+
+  $effect(() => {
+    if (!storageKey) return;
+    try {
+      const raw = localStorage.getItem(storageKey);
+      if (raw) {
+        const saved = JSON.parse(raw);
+        tried = saved.tried ?? {};
+        solved = !!saved.solved;
+      }
+    } catch {
+      /* storage unavailable (private mode etc.) — quiz still works, unsaved */
+    }
+  });
+
+  function save() {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify({ tried, solved }));
+    } catch {
+      /* ignore */
+    }
+  }
 
   function choose(i) {
     if (solved) return;
     const opt = parsed.options[i];
     tried = { ...tried, [i]: opt.correct ? 'right' : 'wrong' };
     if (opt.correct) solved = true;
+    save();
   }
+
+  function reset() {
+    tried = {};
+    solved = false;
+    try {
+      localStorage.removeItem(storageKey);
+    } catch {
+      /* ignore */
+    }
+  }
+
+  let anyTried = $derived(Object.keys(tried).length > 0);
 </script>
 
 {#if parsed}
@@ -52,11 +98,18 @@
         </button>
       {/each}
     </div>
-    {#if solved}
-      <div class="done">Correct.</div>
-    {:else if Object.keys(tried).length > 0}
-      <div class="hint">Not yet — try another option.</div>
-    {/if}
+    <div class="footer">
+      <span class="status">
+        {#if solved}
+          <span class="done">Correct.</span>
+        {:else if anyTried}
+          <span class="hint">Not yet — try another option.</span>
+        {/if}
+      </span>
+      {#if anyTried}
+        <button class="reset" onclick={reset}>Reset</button>
+      {/if}
+    </div>
   </div>
 {/if}
 
@@ -148,14 +201,33 @@
     font-weight: 400;
     color: var(--muted);
   }
-  .done {
+  .footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     margin-top: 0.6rem;
+    min-height: 1.2rem;
+  }
+  .done {
     color: var(--ok);
     font-weight: 600;
   }
   .hint {
-    margin-top: 0.6rem;
     color: var(--faint);
     font-size: 0.88rem;
+  }
+  .reset {
+    font: inherit;
+    font-size: 0.85rem;
+    color: var(--faint);
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 0.15rem 0.6rem;
+    cursor: pointer;
+  }
+  .reset:hover {
+    color: var(--fg);
+    border-color: var(--faint);
   }
 </style>

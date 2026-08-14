@@ -63,12 +63,13 @@ equivalence point, titration.
 Notation: pH = −log₁₀[H⁺], pKa, Henderson–Hasselbalch equation, HA / A⁻ / B /
 BH⁺ shorthand.
 
-## Chapter 8 — Reaction energy and rates (partial)
+## Chapter 8 — Reaction energy and rates
 
-Terms so far: ΔG (Gibbs energy change), spontaneous (energetically allowed),
-activation energy (named, not yet taught), coupled reactions, ATP/ADP.
-Terms pending the writing pass: reaction rate, catalyst, enzyme.
-Notation: ΔG sign convention.
+Terms: ΔG (Gibbs energy change), spontaneous (energetically allowed),
+activation energy, rate (of reaction), catalyst, catalase, enzyme,
+coupled reactions, ATP/ADP.
+Notation: ΔG sign convention, reaction profile (energy against progress of
+reaction, with the barrier as a hump between reactant and product levels).
 
 ## Chapter 9 — Oxidation and reduction (stub)
 

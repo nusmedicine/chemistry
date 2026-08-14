@@ -1,6 +1,8 @@
 <svelte:options customElement="chem-mcq" />
 
 <script>
+  import { storageKey, loadState, saveState, clearState, CHANGE_EVENT } from './lib/mcqStorage.js';
+
   // `data` is URL-decoded by the upgrader in main.js and holds JSON:
   //   { q: string, options: [{ text, why, correct }] }
   let { data = '' } = $props();
@@ -15,59 +17,42 @@
     return null;
   });
 
-  // Progress persists per question across visits; the key hashes the full
-  // payload, so editing a question invalidates its stored answers.
-  function hash(s) {
-    let h = 5381;
-    for (let i = 0; i < s.length; i++) h = ((h * 33) ^ s.charCodeAt(i)) >>> 0;
-    return h.toString(36);
-  }
-  let storageKey = $derived(
-    parsed ? `chem-mcq:${location.pathname}:${hash(data)}` : null
-  );
+  let key = $derived(parsed ? storageKey(data) : null);
 
   // Feedback state per option index: 'right' | 'wrong' | undefined.
   let tried = $state({});
   let solved = $state(false);
 
   $effect(() => {
-    if (!storageKey) return;
-    try {
-      const raw = localStorage.getItem(storageKey);
-      if (raw) {
-        const saved = JSON.parse(raw);
-        tried = saved.tried ?? {};
-        solved = !!saved.solved;
+    if (!key) return;
+    const saved = loadState(key);
+    if (saved) {
+      tried = saved.tried ?? {};
+      solved = !!saved.solved;
+    }
+    // A "Reset all" from chem-progress clears storage out from under us.
+    const onChange = () => {
+      if (!loadState(key) && (solved || Object.keys(tried).length)) {
+        tried = {};
+        solved = false;
       }
-    } catch {
-      /* storage unavailable (private mode etc.) — quiz still works, unsaved */
-    }
+    };
+    window.addEventListener(CHANGE_EVENT, onChange);
+    return () => window.removeEventListener(CHANGE_EVENT, onChange);
   });
-
-  function save() {
-    try {
-      localStorage.setItem(storageKey, JSON.stringify({ tried, solved }));
-    } catch {
-      /* ignore */
-    }
-  }
 
   function choose(i) {
     if (solved) return;
     const opt = parsed.options[i];
     tried = { ...tried, [i]: opt.correct ? 'right' : 'wrong' };
     if (opt.correct) solved = true;
-    save();
+    saveState(key, { tried, solved });
   }
 
   function reset() {
     tried = {};
     solved = false;
-    try {
-      localStorage.removeItem(storageKey);
-    } catch {
-      /* ignore */
-    }
+    clearState(key);
   }
 
   let anyTried = $derived(Object.keys(tried).length > 0);

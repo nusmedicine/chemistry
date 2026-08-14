@@ -119,9 +119,17 @@ const mcq = {
   },
 };
 
+const progress = {
+  name: 'chem-progress',
+  doc: 'Per-chapter MCQ progress summary (n of m correct, with reset-all). Place once under the Check-your-understanding heading.',
+  run() {
+    return [{ type: 'html', value: '<div class="chem-widget chem-progress"></div>' }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq],
+  directives: [ionisation, mol3d, titration, mcq, progress],
 };
 
 export default plugin;

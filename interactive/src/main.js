@@ -5,6 +5,7 @@ import './IonisationExplorer.svelte';
 import './Mol3D.svelte';
 import './TitrationCurve.svelte';
 import './McqQuiz.svelte';
+import './ChapterProgress.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -25,6 +26,7 @@ const WIDGETS = {
   'chem-mol3d': ['src', 'format', 'view', 'label', 'height'],
   'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
   'chem-mcq': ['data'],
+  'chem-progress': [],
 };
 
 const upgraded = new WeakSet();

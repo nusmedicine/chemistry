@@ -143,6 +143,9 @@ Three previews of later chapters:
 
 ## Check your understanding
 
+:::{chem-progress}
+:::
+
 :::{chem-mcq}
 A pH fall from 7.40 to 7.10 means the hydrogen ion concentration has:
 - roughly halved || The scale runs backwards: a lower pH means more acid, not less.

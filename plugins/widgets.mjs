@@ -195,9 +195,22 @@ const roadmap = {
   },
 };
 
+const groupspot = {
+  name: 'chem-groupspot',
+  doc: 'Find-the-group quiz on a real molecule (assets from interactive/public/groups/). Arg: molecule key, e.g. "aspirin".',
+  arg: { type: String, doc: 'Molecule key: aspirin, paracetamol, adrenaline, alanine, glucose.', required: true },
+  run(data) {
+    const key = String(data.arg ?? '').trim();
+    const classes = ['chem-widget', 'chem-groupspot', token('name', key)];
+    // No-JS fallback: point at the labelled gallery figures in the chapter.
+    const fallback = `<p>Group-spotting exercise (${key}) — with JavaScript off, use the labelled group figures in this chapter instead.</p>`;
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot],
 };
 
 export default plugin;

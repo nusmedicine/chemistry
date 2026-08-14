@@ -11,6 +11,7 @@ import './BondExplorer.svelte';
 import './DilutionExplorer.svelte';
 import './LeChatelier.svelte';
 import './Roadmap.svelte';
+import './GroupSpot.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -37,6 +38,7 @@ const WIDGETS = {
   'chem-dilution': [],
   'chem-lechatelier': [],
   'chem-roadmap': ['part'],
+  'chem-groupspot': ['name'],
 };
 
 const upgraded = new WeakSet();

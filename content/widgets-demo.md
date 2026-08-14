@@ -54,5 +54,15 @@ directive.
 :::{chem-roadmap}
 :::
 
+## Group spotting
+
+Find-the-group quiz: the prompt names a functional group, and clicking the
+structure answers — the right region locks in green, a wrong one names what
+was actually found. Structure and click-region data are generated at build
+time by the chapter 11 figure script into `interactive/public/groups/`.
+
+:::{chem-groupspot} aspirin
+:::
+
 If JavaScript is unavailable, the widgets above do not render; the equation and a
 static titration figure will accompany real chapter uses of these widgets.

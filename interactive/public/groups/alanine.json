@@ -1,0 +1,1 @@
+{"label": "alanine (an amino acid)", "w": 380, "h": 300, "groups": [{"name": "amine", "blurb": "a nitrogen with a spare electron pair: the base group, which picks up protons.", "points": [[274.4, 223.1]]}, {"name": "carboxyl", "blurb": "C=O and OH sharing one carbon: the acid group, which gives up its proton.", "points": [[136.7, 143.6], [90.8, 64.1], [90.8, 223.1]]}]}

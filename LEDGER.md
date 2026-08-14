@@ -71,6 +71,10 @@ coupled reactions, ATP/ADP.
 Notation: ΔG sign convention, reaction profile (energy against progress of
 reaction, with the barrier as a hump between reactant and product levels).
 
-## Chapter 9 — Oxidation and reduction (stub)
+## Chapter 9 — Oxidation and reduction
 
-Pending.
+Terms: oxidation, reduction, redox, oxidising agent, reducing agent,
+oxidation state, the carbon oxidation ladder (H-loss/O-gain shortcut),
+kilojoule, electron carrier, NAD⁺/NADH, FAD (named), redox couple,
+electron transport chain (named), final electron acceptor.
+Notation: e⁻ (a bare electron in a half-equation), kJ.

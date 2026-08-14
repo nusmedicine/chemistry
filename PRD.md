@@ -82,7 +82,18 @@ By the end of the book a student can:
 2. **Tier 1 — Svelte islands:** self-contained interactive widgets (e.g. titration-curve slider, pH/pKa ionisation explorer, energy-diagram explorer, 3D molecule viewer) written as Svelte components compiled to custom elements (web components), shipped as one small JS bundle and embedded in pages as plain HTML tags. No Jupyter kernel, no server; instant load. This is the primary interactivity mechanism.
 3. **Tier 2 — kernel-backed execution (escape hatch only):** Thebe/JupyterLite-style live code execution. Not planned; adopt only if a future need cannot be met by Tier 1.
 
-**Known risk:** mystmd does not yet expose a first-class config option for loading custom site-wide JS (open feature request, [myst-theme#437](https://github.com/jupyter-book/myst-theme/issues/437)); current paths are raw-HTML script embedding or the `{anywidget}` directive. M1 includes a spike to validate the Svelte custom-element loading path end to end before widgets are built at scale.
+**Known risk:** mystmd does not yet expose a first-class config option for loading custom site-wide JS (open feature request, [myst-theme#437](https://github.com/jupyter-book/myst-theme/issues/437)); current paths are raw-HTML script embedding or the `{anywidget}` directive. M1 includes a spike to validate the Svelte custom-element loading path end to end before widgets are built at scale. *(Resolved in M1 — see CLAUDE.md, "How the widget pipeline works".)*
+
+### Library policy
+
+Adopt existing JavaScript libraries only where building the capability ourselves is unrealistic; keep everything simple as hand-written Svelte. Decisions:
+
+- **3D molecular visualization: 3Dmol.js** (BSD-3), wrapped as the `chem-mol3d` custom element. Used for molecular shape (Ch. 3), biomolecules, and receptor–ligand content. Mol*/NGL rejected as overkill for teaching figures.
+- **2D structures: build-time RDKit (Python) → static SVG.** No 2D-drawing JS shipped by default. If a chapter needs interactive 2D (atom/group highlighting), adopt SmilesDrawer (MIT, ~150 kB); RDKit-JS (WASM) is rejected for reader-facing use — multi-MB payload and its npm maintenance is in transition (April 2026).
+- **Structure-drawing exercises (M5): JSME first, Ketcher fallback.** Both free; verify JSME's bespoke licence terms before shipping. Not needed before the question-bank milestone.
+- **Plots and simple interactives: custom Svelte only.** No Plotly/D3 for titration curves, energy diagrams, or the periodic table — bespoke widgets are smaller and pedagogically targeted.
+
+Rules for any future adoption: permissive licence (BSD/MIT/Apache); heavy libraries must be lazy-loaded per page via dynamic import (the base widget bundle stays tens of kB); molecule/structure data ships as local static files, never fetched from third-party services at read time.
 
 ## 8. Milestones
 

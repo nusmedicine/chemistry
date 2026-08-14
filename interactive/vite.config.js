@@ -13,6 +13,13 @@ export default defineConfig({
       formats: ['es'],
       fileName: () => 'chem-widgets.js',
     },
+    rollupOptions: {
+      output: {
+        // Lazy-loaded library chunks (e.g. 3Dmol.js) land beside the bundle;
+        // postbuild copies the whole dist/ tree so relative imports resolve.
+        chunkFileNames: 'chem-chunks/[name]-[hash].js',
+      },
+    },
     outDir: 'dist',
     emptyOutDir: true,
   },

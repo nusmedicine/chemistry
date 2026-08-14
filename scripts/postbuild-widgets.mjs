@@ -9,11 +9,13 @@
  * (jupyter-book/myst-theme#437). Note: this only runs for `myst build --html`;
  * the `myst start` dev server does not load widgets.
  */
-import { copyFileSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const OUT = '_build/html';
-const BUNDLE_SRC = 'interactive/dist/chem-widgets.js';
+const DIST = 'interactive/dist';
+const STATIC = 'interactive/public';
+const BUNDLE_SRC = `${DIST}/chem-widgets.js`;
 const BUNDLE_NAME = 'chem-widgets.js';
 // BASE_URL is set when deploying under a subpath (e.g. GitHub Pages project site).
 const base = (process.env.BASE_URL ?? '').replace(/\/$/, '');
@@ -34,7 +36,11 @@ if (!existsSync(OUT)) {
   process.exit(1);
 }
 
-copyFileSync(BUNDLE_SRC, join(OUT, BUNDLE_NAME));
+// Whole dist tree: base bundle plus lazy-loaded chunks (chem-chunks/), whose
+// relative imports resolve against the bundle's URL. Then static assets
+// (molecule structure files) from interactive/public.
+cpSync(DIST, OUT, { recursive: true });
+if (existsSync(STATIC)) cpSync(STATIC, OUT, { recursive: true });
 
 let injected = 0;
 function walk(dir) {

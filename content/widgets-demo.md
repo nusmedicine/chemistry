@@ -22,5 +22,15 @@ Amphetamine, a weak base (primary amine):
 :kind: base
 :::
 
+## 3D molecule viewer
+
+A rotatable 3D model rendered with 3Dmol.js, which is lazy-loaded only on pages
+that show a molecule. The structure file is served locally with the site.
+
+:::{chem-mol3d} caffeine
+:src: /structures/caffeine.sdf
+:view: stick
+:::
+
 If JavaScript is unavailable, the widgets above do not render; the equation and a
-static titration figure will accompany real chapter uses of this widget.
+static titration figure will accompany real chapter uses of these widgets.

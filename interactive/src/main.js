@@ -1,5 +1,8 @@
 // Importing a component compiled with customElement: true registers its tag.
+// (Heavy libraries like 3Dmol.js are dynamically imported inside components,
+// so the base bundle stays small — see Mol3D.svelte.)
 import './IonisationExplorer.svelte';
+import './Mol3D.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -17,6 +20,7 @@ import './IonisationExplorer.svelte';
  */
 const WIDGETS = {
   'chem-ionisation': ['pka', 'kind', 'label'],
+  'chem-mol3d': ['src', 'format', 'view', 'label', 'height'],
 };
 
 const upgraded = new WeakSet();

@@ -35,9 +35,33 @@ const ionisation = {
   },
 };
 
+const mol3d = {
+  name: 'chem-mol3d',
+  doc: 'Interactive 3D molecular model (3Dmol.js), loaded from a local structure file.',
+  arg: { type: String, doc: 'Label for the molecule, e.g. "caffeine".' },
+  options: {
+    src: { type: String, doc: 'Path to the structure file (e.g. /structures/caffeine.sdf).', required: true },
+    format: { type: String, doc: 'File format: sdf (default), pdb, mol2, xyz.' },
+    view: { type: String, doc: 'Render style: stick (default), sphere, line, cartoon.' },
+    height: { type: String, doc: 'Viewport height in px (default 320).' },
+  },
+  run(data) {
+    const classes = [
+      'chem-widget',
+      'chem-mol3d',
+      token('src', data.options?.src ?? ''),
+      token('format', data.options?.format ?? 'sdf'),
+      token('view', data.options?.view ?? 'stick'),
+      token('label', data.arg ?? ''),
+      token('height', data.options?.height ?? '320'),
+    ];
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation],
+  directives: [ionisation, mol3d],
 };
 
 export default plugin;

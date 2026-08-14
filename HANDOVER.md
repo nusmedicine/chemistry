@@ -64,6 +64,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 | `{chem-roadmap}` | Part roadmap (arg = part number): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
+| `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
 divs → post-build script injects a self-removing loader → client bundle mounts
@@ -141,8 +142,9 @@ reused tabs restore old slider/form state, which can look like a bug.
    where they earn their place; static seaborn/RDKit figures otherwise
    (RDKit-from-SMILES pipeline proven in ch 10's figure script); five
    `{chem-mcq}` plus one `{chem-progress}` per chapter; ledger sweep every
-   time. Chapter 10 (carbon frameworks) is drafted and verified; chapter 11
-   (functional groups) is next. Part II order after the August 2026 swap:
+   time. Chapters 10 (carbon frameworks) and 11 (functional groups, with
+   the chem-groupspot widget) are drafted and verified; chapter 12
+   (stereochemistry) is next. Part II order after the August 2026 swap:
    10 frameworks · 11 functional groups · 12 stereochemistry ·
    13 acids/amines/ionisation · 14 carbonyl chemistry · 15 condensation/
    hydrolysis.

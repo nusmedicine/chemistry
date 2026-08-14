@@ -43,11 +43,12 @@ captures the whole stack recipe for reuse in other projects.
 - **[LEDGER.md](LEDGER.md) is the defence against recurrence**: every term and
   notation each chapter introduces, with a mandatory pre-commit sweep (rule in
   WRITING.md). Keep it current in the same commit as any chapter change.
-- **Drafted and verified: chapters 1–7.** Chapter 7 (acids) is the original
-  style-calibration sample; match its voice, widget usage, and MCQ style.
-- **Chapter 8 is a partial draft**: the ΔG/spontaneity/coupling/ATP sections
-  are final; the rate/activation/enzyme sections are stubs awaiting the
-  writing pass. Chapter 9 (redox) and Parts II–III are stubs.
+- **Drafted and verified: chapters 1–9 — Part I is complete (M2 done).**
+  Chapter 7 (acids) is the original style-calibration sample; match its
+  voice, widget usage, and MCQ style. Chapters 8 (energy/rates) and 9
+  (redox) were finished in August 2026 with static matplotlib figures
+  (reaction profiles, carbon oxidation ladder, NAD shuttle) — no new
+  widgets were needed. Parts II–III are stubs.
 
 ## The widget toolkit (all proven, all theme-aware)
 
@@ -116,10 +117,10 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. Finish chapter 8 (rate/activation-energy/enzyme sections plus three more
-   MCQs — the ΔG half is already final).
-2. Draft chapter 9 (redox), completing Part I.
-3. Then Part II, chapter by chapter, to the chapter 7 standard (widgets where
-   they earn their place; static seaborn/RDKit figures otherwise; five
-   `{chem-mcq}` plus one `{chem-progress}` per chapter; ledger sweep every
-   time).
+1. Part II (M3), chapter by chapter starting with chapter 10 (carbon
+   frameworks), to the chapter 7 standard: widgets where they earn their
+   place; static seaborn/RDKit figures otherwise (RDKit-from-SMILES becomes
+   relevant for the first time in Part II); five `{chem-mcq}` plus one
+   `{chem-progress}` per chapter; ledger sweep every time.
+2. Consider a Part I read-through pass for cross-chapter consistency before
+   Part II settles the vocabulary it inherits.

@@ -23,7 +23,7 @@ Carbon in methane (CH₄) has four bonding pairs: four H corners, a perfect tetr
 Swap bonding pairs for lone pairs and the visible shape changes: tetrahedron, pyramid, bent. Lone pairs push slightly harder than bonding pairs, so the angle tightens down the series. Carbon dioxide has no lone pairs on carbon, and its two double bonds sit as far apart as possible: a straight line.
 :::
 
-This is the promise from chapter 2 kept: water is bent because two of oxygen's four electron pairs are lone pairs. Flat drawings distort these shapes — rotate the real things:
+Water is bent — as chapter 2 stated without explanation — because two of oxygen's four electron pairs are lone pairs. Flat drawings distort these shapes — rotate the real things:
 
 :::{chem-mol3d} methane — a regular tetrahedron
 :src: /structures/methane.sdf
@@ -62,7 +62,7 @@ Molecules with no polar bonds still attract each other weakly. Electrons are alw
 
 Whether two substances mix comes down to whether their molecules can attract each other as well as they attract themselves.
 
-Sugar vanishes into tea because glucose is studded with O–H groups: water hydrogen-bonds to them as happily as to itself. Salt dissolves because water's charged faces grip ions — chapter 2's closing scene. Alcohol mixes with water for the same O–H reason.
+Sugar vanishes into tea because glucose is studded with O–H groups: water hydrogen-bonds to them as happily as to itself. Salt dissolves because water's charged faces grip ions, as chapter 2 described. Alcohol mixes with water for the same O–H reason.
 
 Cooking oil refuses. An oil molecule is almost entirely C–H bonds — nonpolar, chargeless, nothing for water to grip. The rule that summarises all of this: **like dissolves like**. Polar dissolves polar and ions; nonpolar dissolves nonpolar.
 
@@ -121,7 +121,7 @@ When water boils, what breaks?
 * the hydrogen bonds between molecules — each H₂O leaves intact || Boiling is molecules escaping the network; steam is still water.
 - the O–H bonds inside each molecule || That would turn water into hydrogen and oxygen gas — a chemical decomposition, not boiling.
 - both kinds of bond at once || The covalent bonds are about twenty times stronger and untouched at 100 °C.
-- neither — heat just speeds the molecules up || Speeding up is most of the story, but escaping the liquid means paying the hydrogen-bond bill.
+- neither — heat just speeds the molecules up || Speeding up is most of it, but escaping the liquid still means paying the hydrogen-bond cost.
 :::
 
 :::{chem-mcq}

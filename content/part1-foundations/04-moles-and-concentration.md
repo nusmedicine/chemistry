@@ -45,7 +45,7 @@ Body chemistry runs on small numbers, so three prefixes carry this book:
 | micro (µ) | one millionth | 10⁻⁶ |
 | nano (n) | one billionth | 10⁻⁹ |
 
-Each step down is a thousand-fold: 1 mol = 1000 mmol = 1 000 000 µmol. And 10²¹ from the hook is read directly: a 1 followed by 21 zeros.
+Each step down is a thousand-fold: 1 mol = 1000 mmol = 1 000 000 µmol. Large powers read the same way: 10²¹ is a 1 followed by 21 zeros.
 :::
 
 ## Concentration: amount per volume
@@ -108,7 +108,7 @@ $$
 The same healthy fasting value, in the unit your meter uses.
 :::
 
-Run the hook's arithmetic in reverse and blood becomes strangely tangible: 5.5 mmol/L × 180 mg/mmol ≈ 1 g of glucose per litre — about a fifth of a teaspoon of sugar dissolved in each litre of your blood.
+The same conversion makes a glucose meter reading tangible: 5.5 mmol/L × 180 mg/mmol ≈ 1 g of glucose per litre — about a fifth of a teaspoon of sugar dissolved in each litre of your blood.
 
 ## Why this matters for medicine
 

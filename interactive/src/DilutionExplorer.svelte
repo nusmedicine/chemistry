@@ -1,6 +1,8 @@
 <svelte:options customElement="chem-dilution" />
 
 <script>
+  import { onMount } from 'svelte';
+
   // Fixed amount of solute: 2.0 mmol, drawn as 24 particles.
   const N = 24;
   const AMOUNT_MMOL = 2.0;
@@ -14,22 +16,49 @@
   const BW = 150;
   const BY = 12;
   const BH = 150;
+  const PAD = 8;
   let waterH = $derived((volume / 500) * (BH - 6));
 
-  // Fixed relative positions (deterministic scatter) mapped into the water
-  // region, so extra water visibly spreads the same particles apart.
-  const seeds = Array.from({ length: N }, (_, i) => {
-    const u = (Math.sin(i * 127.1) * 43758.5453) % 1;
-    const v = (Math.sin(i * 311.7) * 12543.8571) % 1;
-    return [Math.abs(u), Math.abs(v)];
-  });
+  // Particles jitter about like real solutes: straight runs, wall bounces.
+  // Deterministic pseudo-random start (no reliance on load order).
+  function noise(i, k) {
+    return Math.abs((Math.sin(i * k) * 43758.5453) % 1);
+  }
 
-  let dots = $derived(
-    seeds.map(([u, v]) => [
-      BX + 10 + u * (BW - 20),
-      BY + BH - 8 - v * (waterH - 14),
-    ])
+  let dots = $state(
+    Array.from({ length: N }, (_, i) => ({
+      x: BX + PAD + noise(i, 127.1) * (BW - 2 * PAD),
+      y: BY + BH - PAD - noise(i, 311.7) * 60,
+      vx: (noise(i, 74.7) - 0.5) * 36,
+      vy: (noise(i, 53.3) - 0.5) * 36,
+    }))
   );
+
+  onMount(() => {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+    let raf;
+    let last = performance.now();
+    const tick = (now) => {
+      const dt = Math.min((now - last) / 1000, 0.05);
+      last = now;
+      const minX = BX + PAD;
+      const maxX = BX + BW - PAD;
+      const minY = BY + BH - waterH + PAD; // water surface
+      const maxY = BY + BH - PAD;
+      for (const d of dots) {
+        d.x += d.vx * dt;
+        d.y += d.vy * dt;
+        if (d.x < minX) { d.x = minX; d.vx = Math.abs(d.vx); }
+        if (d.x > maxX) { d.x = maxX; d.vx = -Math.abs(d.vx); }
+        if (d.y < minY) { d.y = minY; d.vy = Math.abs(d.vy); }
+        if (d.y > maxY) { d.y = maxY; d.vy = -Math.abs(d.vy); }
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  });
 </script>
 
 <div class="widget" role="group" aria-label="Dilution explorer">
@@ -45,7 +74,7 @@
     <svg
       viewBox="0 0 190 175"
       role="img"
-      aria-label="A beaker holding {volume} millilitres of water with the same {N} solute particles spread through it; concentration {conc.toFixed(1)} millimoles per litre"
+      aria-label="A beaker holding {volume} millilitres of water with the same {N} solute particles moving through it; concentration {conc.toFixed(1)} millimoles per litre"
     >
       <!-- water -->
       <rect x={BX} y={BY + BH - waterH} width={BW} height={waterH} class="water" rx="3" />
@@ -54,8 +83,8 @@
         d="M {BX} {BY} L {BX} {BY + BH} L {BX + BW} {BY + BH} L {BX + BW} {BY}"
         class="beaker"
       />
-      {#each dots as [x, y]}
-        <circle cx={x} cy={y} r="4" class="solute" />
+      {#each dots as d}
+        <circle cx={d.x} cy={d.y} r="4" class="solute" />
       {/each}
     </svg>
 
@@ -144,7 +173,6 @@
     fill: var(--accent);
     stroke: var(--accent-strong);
     stroke-width: 1;
-    transition: cy 150ms ease-out;
   }
   .readouts {
     display: flex;

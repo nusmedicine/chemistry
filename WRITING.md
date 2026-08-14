@@ -120,6 +120,14 @@ equilibrium.") — never a promise about what the reader will gain there. Before
 committing, delete any sentence whose subject is the book, the chapter, the
 section, or the reader's learning process rather than the chemistry.
 
+**No narrative-theatre framing.** The text is not a play and does not refer to
+its own dramatic structure. Banned: "sets the scene", "opening act", "closing
+scene", "the stage is set", "the story so far", "the plot", "builds towards",
+"the promise kept", "where this chapter began", and referring back to the
+chapter opener as "the hook" (the hook is an authoring term from this guide,
+never a word in the book). Replace with the fact itself or a plain
+cross-reference ("as chapter 2 described").
+
 **Habits:**
 - The rule of three ("fast, efficient, and reliable") — if three parallel items keep
   appearing, cut one or say more about each.

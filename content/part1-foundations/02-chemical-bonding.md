@@ -38,7 +38,7 @@ Each Mg²⁺ needs two units of negative charge, and each Cl⁻ supplies one. Tw
 A common error is writing MgCl, one of each, by analogy with NaCl. The formula follows the charges, not the habit — check that the plus and minus totals cancel.
 :::
 
-Water undoes what the lattice built. Drop the grain into a glass and the ions drift apart, each one travelling alone — the dissolved, mobile state that a drink label calls electrolytes. Why water can pull a 801 °C lattice apart at room temperature is this chapter's last section, and the next chapter's opening act.
+Water undoes what the lattice built. Drop the grain into a glass and the ions drift apart, each one travelling alone — the dissolved, mobile state that a drink label calls electrolytes. How water pulls an 801 °C lattice apart at room temperature needs one more idea: molecular polarity, below.
 
 ## Covalent bonding: sharing
 
@@ -77,7 +77,7 @@ Two patterns in that chart run through everything ahead. The metals — sodium, 
 
 When two atoms of different electronegativity share a pair, the pair sits closer to the stronger puller. That end of the bond becomes slightly negative — written **δ−** ("delta minus") — and the abandoned end slightly positive, **δ+**. A bond with a δ+ and a δ− end is a **polar bond**, and the two-ended charge arrangement is called a **dipole**.
 
-Push the electronegativity gap wider and the pair stops being shared at all: the electron changes hands completely, and the "bond" is two ions attracting — ionic, where this chapter began. Covalent and ionic are not two kinds of chemistry; they are two ends of one slide.
+Push the electronegativity gap wider and the pair stops being shared at all: the electron changes hands completely, and the "bond" is two ions attracting — ionic bonding again. Covalent and ionic are not two kinds of chemistry; they are two ends of one slide.
 
 :::{chem-bond} O-H
 :::
@@ -88,7 +88,7 @@ Compare C–H with O–H. The gap in C–H (0.35) is small enough to call the bo
 
 Each O–H bond in water is polar, and the molecule is bent (the next chapter explains why), so the two δ+ hydrogens sit on one side and the δ− oxygen on the other. The whole molecule is a dipole: a tiny object with a positive face and a negative face.
 
-That is the fact this chapter has been building towards. A charged face can grip an ion — which is how water dismantles a salt lattice, positive faces crowding the Cl⁻, negative faces the Na⁺, escorting each ion away. What else those charged faces can grip, and what happens to molecules that have none, is chapter 3.
+A charged face can grip an ion — which is how water dismantles a salt lattice: positive faces crowd the Cl⁻, negative faces the Na⁺, and each ion is escorted away. What else those charged faces can grip, and what happens to molecules that have none, is chapter 3.
 
 ## Why this matters for medicine
 

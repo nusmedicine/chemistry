@@ -83,9 +83,43 @@ const titration = {
   },
 };
 
+const mcq = {
+  name: 'chem-mcq',
+  doc: 'Interactive multiple-choice question with per-option feedback. Body: question text, then one option per line — "- wrong option || feedback" or "* correct option || feedback".',
+  body: { type: String, required: true },
+  run(data) {
+    const lines = String(data.body ?? '')
+      .split('\n')
+      .map((l) => l.trim())
+      .filter(Boolean);
+    const qLines = [];
+    const options = [];
+    for (const line of lines) {
+      if (line.startsWith('- ') || line.startsWith('* ')) {
+        const [text, why = ''] = line.slice(2).split('||');
+        options.push({
+          text: text.trim(),
+          why: why.trim(),
+          correct: line.startsWith('* '),
+        });
+      } else {
+        qLines.push(line);
+      }
+    }
+    const payload = { q: qLines.join(' '), options };
+    const classes = ['chem-widget', 'chem-mcq', token('data', JSON.stringify(payload))];
+    // Nested plain HTML doubles as the no-JS fallback; the shadow root hides
+    // it once the widget mounts.
+    const fallback =
+      `<p>${payload.q}</p>` +
+      `<ul>${options.map((o) => `<li>${o.text}</li>`).join('')}</ul>`;
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration],
+  directives: [ionisation, mol3d, titration, mcq],
 };
 
 export default plugin;

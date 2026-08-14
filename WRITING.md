@@ -64,16 +64,25 @@ pass the checklist at the bottom before it is committed.
 - A clinical setting may anchor a point in a sentence ("a pH of 7.0 means
   intensive care"), but the worked example itself should be an everyday process
   whenever one exists.
+- **Scaffold before medicine.** Parts I–II teach the chemistry itself; medical
+  applications appear only as brief forward pointers ("chapter 17 turns this into
+  pharmacology"), with the full treatment deferred to Part III. Resist reaching
+  for clinical material early just because the audience is medical students —
+  one new idea at a time.
 
-## Self-checks: multiple-choice
+## Self-checks: interactive multiple-choice
 
-- Single best answer from four options (A–D). One step of reasoning per question —
-  these exist to build confidence, so a student who followed the chapter should
-  get most of them right. No trick questions, no "all of the above".
-- Each question still demands prediction or application, never recall of the
-  previous paragraph's wording.
-- Every distractor embodies a real mistake. The collapsible answer explains why
-  the correct option is right *and* what error each tempting distractor represents.
+- Use the `{chem-mcq}` directive: four plain options (no A/B/C/D letters, no
+  dropdowns), single best answer, clickable with instant feedback and retry.
+- One step of reasoning per question — these exist to build confidence, so a
+  student who followed the chapter should get most of them right. No trick
+  questions, no "all of the above".
+- Each question demands prediction or application, never recall of the previous
+  paragraph's wording.
+- Every option carries feedback: the correct one explains why, and every
+  distractor names the mistake it embodies.
+- Widget text is plain text — express maths as words or plain notation
+  (10^0.3 ≈ 2), not LaTeX.
 
 ## Banned words and constructions
 

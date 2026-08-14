@@ -4,6 +4,7 @@
 import './IonisationExplorer.svelte';
 import './Mol3D.svelte';
 import './TitrationCurve.svelte';
+import './McqQuiz.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -23,6 +24,7 @@ const WIDGETS = {
   'chem-ionisation': ['pka', 'kind', 'label'],
   'chem-mol3d': ['src', 'format', 'view', 'label', 'height'],
   'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
+  'chem-mcq': ['data'],
 };
 
 const upgraded = new WeakSet();

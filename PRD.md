@@ -62,7 +62,7 @@ By the end of the book a student can:
 - **Learning objectives:** listed at the top of each chapter; content maps to them.
 - **Progressive build:** strict dependency ordering; later chapters may assume earlier ones but never forward-reference.
 - **Worked examples** for every quantitative skill (concentrations, pH, Henderson–Hasselbalch).
-- **Self-check MCQs** at the end of each chapter: four options, single best answer, one-step reasoning pitched to build confidence; collapsible answers explain the correct choice and the mistake behind each distractor.
+- **Self-check MCQs** at the end of each chapter: an interactive widget with four options, single best answer, instant per-option feedback and retry; one-step reasoning pitched to build confidence, with each distractor's feedback naming the mistake it embodies.
 - **Visual-first:** structures, diagrams, and plots preferred over prose where possible. Interactive figures (e.g. titration curves, energy diagrams, ionisation explorers) where manipulation genuinely aids understanding — see Interactivity strategy below.
 - **Molecular structures** rendered programmatically (RDKit from SMILES) for consistency, or as static images where simpler.
 - **Language:** British English, consistent with NUS conventions. Tone: direct, plain, and friendly; no condescension, no unnecessary jargon; every new term defined at first use.

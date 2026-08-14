@@ -165,20 +165,33 @@ const lechatelier = {
   },
 };
 
+const ROADMAP_FALLBACKS = {
+  1:
+    '<p>The stages of foundational chemistry:</p><ol>' +
+    '<li>Structure — ch 1 atoms and elements; ch 2 chemical bonding; ch 3 shape and forces.</li>' +
+    '<li>Change — ch 4 chemical reactions; ch 5 moles and concentration.</li>' +
+    '<li>What governs change — ch 6 equilibrium; ch 8 energy and rates.</li>' +
+    '<li>Two particles run the body — ch 7 acids, bases, buffers; ch 9 oxidation and reduction.</li>' +
+    '</ol>',
+  2:
+    '<p>The stages of organic chemistry:</p><ol>' +
+    '<li>The carbon skeleton — ch 10 carbon frameworks.</li>' +
+    '<li>What makes molecules distinct — ch 11 functional groups; ch 12 stereochemistry.</li>' +
+    '<li>The reactions of biology — ch 13 carbonyl chemistry; ch 14 acids, amines, ionisation; ch 15 condensation and hydrolysis.</li>' +
+    '</ol>',
+};
+
 const roadmap = {
   name: 'chem-roadmap',
-  doc: 'Part I roadmap: chapters as question-framed rows under act headings; clickable, with cross-act dependencies explained on hover.',
-  run() {
+  doc: 'Part roadmap: chapters as question-framed rows under act headings; clickable, with cross-act dependencies explained on hover. Arg: part number (1 or 2, default 1).',
+  arg: { type: String, doc: 'Part number: 1 (default) or 2.' },
+  run(data) {
+    const part = Number(String(data.arg ?? '1').trim()) || 1;
     // Nested plain HTML doubles as the no-JS fallback; the shadow root
     // hides it once the widget mounts.
-    const fallback =
-      '<p>The stages of foundational chemistry:</p><ol>' +
-      '<li>Structure — ch 1 atoms and elements; ch 2 chemical bonding; ch 3 shape and forces.</li>' +
-      '<li>Change — ch 4 chemical reactions; ch 5 moles and concentration.</li>' +
-      '<li>What governs change — ch 6 equilibrium; ch 8 energy and rates.</li>' +
-      '<li>Two particles run the body — ch 7 acids, bases, buffers; ch 9 oxidation and reduction.</li>' +
-      '</ol>';
-    return [{ type: 'html', value: `<div class="chem-widget chem-roadmap">${fallback}</div>` }];
+    const fallback = ROADMAP_FALLBACKS[part] ?? ROADMAP_FALLBACKS[1];
+    const classes = ['chem-widget', 'chem-roadmap', token('part', part)];
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
   },
 };
 

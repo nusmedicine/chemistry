@@ -1,64 +1,103 @@
 <svelte:options customElement="chem-roadmap" />
 
 <script>
-  // Part I roadmap: a syllabus spine. Acts as dots on a vertical line,
+  // Part roadmap: a syllabus spine. Acts as dots on a vertical line,
   // chapters as full-width rows (question first, title right). No visible
   // connectors — hovering or focusing a row dims unrelated chapters and
   // explains the cross-act dependencies in the caption line. Click opens
-  // the chapter.
+  // the chapter. The `part` attribute selects the data set.
 
-  const acts = [
-    {
-      label: 'Structure',
-      cls: 'a1',
-      chapters: [
-        { n: 1, q: 'What are you made of?', t: 'Atoms and elements', slug: 'atoms-and-elements', note: "Its outer electrons become chapter 2's bonds." },
-        { n: 2, q: 'How do atoms join?', t: 'Chemical bonding', slug: 'chemical-bonding' },
-        { n: 3, q: 'Why do molecules stick?', t: 'Shape and forces', slug: 'shape-and-intermolecular-forces', note: 'Its shapes and attractions decide what dissolves in what — used everywhere after.' },
+  const PARTS = {
+    1: {
+      acts: [
+        {
+          label: 'Structure',
+          cls: 'a1',
+          chapters: [
+            { n: 1, q: 'What are you made of?', t: 'Atoms and elements', slug: 'atoms-and-elements', note: "Its outer electrons become chapter 2's bonds." },
+            { n: 2, q: 'How do atoms join?', t: 'Chemical bonding', slug: 'chemical-bonding' },
+            { n: 3, q: 'Why do molecules stick?', t: 'Shape and forces', slug: 'shape-and-intermolecular-forces', note: 'Its shapes and attractions decide what dissolves in what — used everywhere after.' },
+          ],
+        },
+        {
+          label: 'Change',
+          cls: 'a2',
+          chapters: [
+            { n: 4, q: 'How does matter change?', t: 'Chemical reactions', slug: 'chemical-reactions', note: 'Its reactions are what chapters 6–9 govern.' },
+            { n: 5, q: 'How do we count molecules?', t: 'Moles and concentration', slug: 'moles-and-concentration', cls: 'neutral' },
+          ],
+        },
+        {
+          label: 'What governs change',
+          cls: 'a3',
+          chapters: [
+            { n: 6, q: 'Where does change rest?', t: 'Equilibrium', slug: 'equilibrium' },
+            { n: 8, q: 'Which way, and how fast?', t: 'Energy and rates', slug: 'energy-and-rates' },
+          ],
+        },
+        {
+          label: 'Two particles run the body',
+          cls: 'a4',
+          chapters: [
+            { n: 7, q: 'When protons change hands', t: 'Acids, bases, buffers', slug: 'acids-bases-buffers' },
+            { n: 9, q: 'When electrons change hands', t: 'Oxidation and reduction', slug: 'redox' },
+          ],
+        },
+      ],
+      deps: [
+        { from: 2, to: 9, note: "Chapter 9 keeps count of electrons using chapter 2's unequal pull." },
+        { from: 5, to: 6, note: "Chapter 6's resting ratio is measured in chapter 5's counting units." },
+        { from: 6, to: 7, note: "Chapter 7's acid constants are chapter 6's resting ratios, applied to protons." },
+        { from: 8, to: 9, note: "Chapter 9's electron transfers run downhill by chapter 8's energy rules." },
       ],
     },
-    {
-      label: 'Change',
-      cls: 'a2',
-      chapters: [
-        { n: 4, q: 'How does matter change?', t: 'Chemical reactions', slug: 'chemical-reactions', note: 'Its reactions are what chapters 6–9 govern.' },
-        { n: 5, q: 'How do we count molecules?', t: 'Moles and concentration', slug: 'moles-and-concentration', cls: 'neutral' },
+    2: {
+      acts: [
+        {
+          label: 'The carbon skeleton',
+          cls: 'a1',
+          chapters: [
+            { n: 10, q: 'Why is life built on carbon?', t: 'Carbon frameworks', slug: 'carbon-frameworks' },
+          ],
+        },
+        {
+          label: 'What makes molecules distinct',
+          cls: 'a2',
+          chapters: [
+            { n: 11, q: 'Where does the chemistry happen?', t: 'Functional groups', slug: 'functional-groups' },
+            { n: 12, q: 'When are two molecules the same?', t: 'Stereochemistry', slug: 'stereochemistry' },
+          ],
+        },
+        {
+          label: 'The reactions of biology',
+          cls: 'a3',
+          chapters: [
+            { n: 13, q: 'What makes C=O reactive?', t: 'Carbonyl chemistry', slug: 'carbonyl-chemistry' },
+            { n: 14, q: 'What is charged at body pH?', t: 'Acids, amines, ionisation', slug: 'acids-amines-ionisation' },
+            { n: 15, q: 'How are molecules joined and split?', t: 'Condensation and hydrolysis', slug: 'condensation-hydrolysis' },
+          ],
+        },
+      ],
+      deps: [
+        { from: 10, to: 12, note: "Chapter 12's mirror-image pairs stand on chapter 10's four-bonded carbons." },
+        { from: 11, to: 13, note: "Chapter 13 works through the most reactive of chapter 11's groups." },
+        { from: 11, to: 14, note: "Chapter 14 gives chapter 11's acidic and basic groups their charge at body pH." },
+        { from: 13, to: 15, note: "Chapter 15's joining and splitting reactions are chapter 13's C=O chemistry at work." },
       ],
     },
-    {
-      label: 'What governs change',
-      cls: 'a3',
-      chapters: [
-        { n: 6, q: 'Where does change rest?', t: 'Equilibrium', slug: 'equilibrium' },
-        { n: 8, q: 'Which way, and how fast?', t: 'Energy and rates', slug: 'energy-and-rates' },
-      ],
-    },
-    {
-      label: 'Two particles run the body',
-      cls: 'a4',
-      chapters: [
-        { n: 7, q: 'When protons change hands', t: 'Acids, bases, buffers', slug: 'acids-bases-buffers' },
-        { n: 9, q: 'When electrons change hands', t: 'Oxidation and reduction', slug: 'redox' },
-      ],
-    },
-  ];
+  };
 
-  const chapters = acts.flatMap((a) => a.chapters);
+  let { part = '1' } = $props();
 
-  // Dependencies that skip a stage; surfaced on hover/focus only.
-  const deps = [
-    { from: 2, to: 9, note: "Chapter 9 keeps count of electrons using chapter 2's unequal pull." },
-    { from: 5, to: 6, note: "Chapter 6's resting ratio is measured in chapter 5's counting units." },
-    { from: 6, to: 7, note: "Chapter 7's acid constants are chapter 6's resting ratios, applied to protons." },
-    { from: 8, to: 9, note: "Chapter 9's electron transfers run downhill by chapter 8's energy rules." },
-  ];
+  const data = $derived(PARTS[Number(part)] ?? PARTS[1]);
+  const chapters = $derived(data.acts.flatMap((a) => a.chapters));
 
   let active = $state(null);
 
   const related = $derived.by(() => {
     if (active == null) return null;
     const set = new Set([active]);
-    for (const d of deps) {
+    for (const d of data.deps) {
       if (d.from === active) set.add(d.to);
       if (d.to === active) set.add(d.from);
     }
@@ -67,7 +106,7 @@
 
   const caption = $derived.by(() => {
     if (active == null) return 'Hover a chapter to see what it builds on; click a chapter to open it.';
-    const hits = deps.filter((d) => d.from === active || d.to === active);
+    const hits = data.deps.filter((d) => d.from === active || d.to === active);
     if (hits.length) return hits.map((d) => d.note).join(' ');
     const c = chapters.find((ch) => ch.n === active);
     return c?.note ?? `Chapter ${active} · ${c?.t ?? ''}`;
@@ -83,7 +122,7 @@
 
 <div class="widget">
   <div class="spine">
-    {#each acts as act}
+    {#each data.acts as act}
       <div class="act {act.cls}"><span class="dot"></span>{act.label}</div>
       {#each act.chapters as c}
         <a

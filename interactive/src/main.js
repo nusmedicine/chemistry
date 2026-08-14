@@ -36,7 +36,7 @@ const WIDGETS = {
   'chem-bond': ['pair'],
   'chem-dilution': [],
   'chem-lechatelier': [],
-  'chem-roadmap': [],
+  'chem-roadmap': ['part'],
 };
 
 const upgraded = new WeakSet();

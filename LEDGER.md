@@ -12,7 +12,7 @@ same commit. Anything that fails the sweep is a gap: teach it or move it.
 "Obvious" is not an exemption; the reactions-before-equilibrium gap this file
 exists to prevent was made of obvious things.
 
-## Part I roadmap page (00-roadmap)
+## Part I roadmap page (00-foundations-roadmap)
 
 Teaches nothing, by design — the reader has not yet met chapter 1. Every
 technical word on it appears only inside a chapter title or is glossed in
@@ -84,3 +84,10 @@ oxidation state, the carbon oxidation ladder (H-loss/O-gain shortcut),
 kilojoule, electron carrier, NAD⁺/NADH, FAD (named), redox couple,
 electron transport chain (named), final electron acceptor.
 Notation: e⁻ (a bare electron in a half-equation), kJ.
+
+## Part II roadmap page (00-organic-roadmap)
+
+Same rule as the Part I roadmap: teaches nothing new. It may use any term
+Part I taught; anything from Part II appears only as a chapter title or is
+glossed in plain words (the C=O group, mirror-image pairs, clusters of
+atoms) — never as an unexplained term.

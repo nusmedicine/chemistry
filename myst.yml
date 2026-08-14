@@ -12,7 +12,7 @@ project:
     - file: index.md
     - title: Part I — Foundations of general chemistry
       children:
-        - file: content/part1-foundations/00-roadmap.md
+        - file: content/part1-foundations/00-foundations-roadmap.md
         - file: content/part1-foundations/01-atoms-and-elements.md
         - file: content/part1-foundations/02-chemical-bonding.md
         - file: content/part1-foundations/03-shape-and-intermolecular-forces.md
@@ -24,6 +24,7 @@ project:
         - file: content/part1-foundations/09-redox.md
     - title: Part II — Organic chemistry for the life sciences
       children:
+        - file: content/part2-organic/00-organic-roadmap.md
         - file: content/part2-organic/10-carbon-frameworks.md
         - file: content/part2-organic/11-functional-groups.md
         - file: content/part2-organic/12-stereochemistry.md

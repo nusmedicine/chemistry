@@ -63,7 +63,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 7 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
-| `{chem-roadmap}` | Part I roadmap: syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap page |
+| `{chem-roadmap}` | Part roadmap (arg = part number): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
 divs → post-build script injects a self-removing loader → client bundle mounts
@@ -109,8 +109,9 @@ reused tabs restore old slider/form state, which can look like a bug.
   pitched to build confidence.
 - MCQ persistence: localStorage (not sessionStorage), payload-hashed keys.
 - **Part-opening roadmap pages** (August 2026): each part opens with a
-  roadmap page (`00-roadmap.md` is the template) — the `{chem-roadmap}`
-  widget, a syllabus spine: act headings as dots on a vertical line,
+  roadmap page (Part I: `00-foundations-roadmap.md`; Part II:
+  `00-organic-roadmap.md`; the `{chem-roadmap}` directive takes the part
+  number as its argument, data lives in Roadmap.svelte) — a syllabus spine: act headings as dots on a vertical line,
   chapters as clickable HTML rows (question first, title right). No visible
   connectors; hover/focus dims unrelated rows and explains cross-act
   dependencies in a caption line (the user rejected always-visible

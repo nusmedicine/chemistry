@@ -22,6 +22,7 @@ const ionisation = {
   options: {
     pka: { type: String, doc: 'pKa of the ionisable group.', required: true },
     kind: { type: String, doc: '"acid" (default) or "base".' },
+    ph: { type: String, doc: 'Starting pH of the slider (defaults to the pKa).' },
   },
   run(data) {
     const classes = [
@@ -31,6 +32,7 @@ const ionisation = {
       token('kind', data.options?.kind === 'base' ? 'base' : 'acid'),
       token('label', data.arg ?? 'a weak acid'),
     ];
+    if (data.options?.ph) classes.push(token('start', data.options.ph));
     return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
   },
 };

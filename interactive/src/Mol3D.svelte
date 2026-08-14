@@ -4,12 +4,29 @@
   import { onMount } from 'svelte';
 
   // `view` not `style`: a prop named "style" would collide with the host
-  // element's HTML style attribute.
-  let { src = '', format = 'sdf', view = 'stick', label = '', height = '320' } = $props();
+  // element's HTML style attribute. `theme` is stamped by the upgrader.
+  let {
+    src = '',
+    format = 'sdf',
+    view = 'stick',
+    label = '',
+    height = '320',
+    theme = 'light',
+  } = $props();
 
   let container;
   let status = $state('loading');
   let error = $state('');
+  let viewer = $state(null);
+
+  const BG = { light: '#f8fafc', dark: '#1c1917' };
+
+  $effect(() => {
+    if (viewer) {
+      viewer.setBackgroundColor(BG[theme] ?? BG.light);
+      viewer.render();
+    }
+  });
 
   const STYLES = {
     stick: { stick: { radius: 0.15 }, sphere: { scale: 0.22 } },
@@ -26,11 +43,12 @@
       const resp = await fetch(src);
       if (!resp.ok) throw new Error(`Could not load structure (${resp.status}) from ${src}`);
       const data = await resp.text();
-      const viewer = mol3dLib.createViewer(container, { backgroundColor: '#f8fafc' });
-      viewer.addModel(data, format);
-      viewer.setStyle({}, STYLES[view] ?? STYLES.stick);
-      viewer.zoomTo();
-      viewer.render();
+      const v = mol3dLib.createViewer(container, { backgroundColor: BG[theme] ?? BG.light });
+      v.addModel(data, format);
+      v.setStyle({}, STYLES[view] ?? STYLES.stick);
+      v.zoomTo();
+      v.render();
+      viewer = v;
       status = 'ready';
     } catch (e) {
       status = 'error';
@@ -56,15 +74,29 @@
 </div>
 
 <style>
+  :host {
+    --bg: #f8fafc;
+    --border: #cbd5e1;
+    --fg: #0f172a;
+    --faint: #64748b;
+    --bad: #b91c1c;
+  }
+  :host([theme='dark']) {
+    --bg: #292524;
+    --border: #57534e;
+    --fg: #e7e5e4;
+    --faint: #a8a29e;
+    --bad: #f87171;
+  }
   .widget {
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--border);
     border-radius: 8px;
     padding: 1rem;
     margin: 1rem 0;
     font-family: system-ui, sans-serif;
     font-size: 0.95rem;
-    background: #f8fafc;
-    color: #0f172a;
+    background: var(--bg);
+    color: var(--fg);
     max-width: 32rem;
   }
   .header {
@@ -82,14 +114,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    color: #64748b;
+    color: var(--faint);
   }
   .overlay.error {
-    color: #b91c1c;
+    color: var(--bad);
   }
   .hint {
     margin-top: 0.5rem;
-    color: #64748b;
+    color: var(--faint);
     font-size: 0.85rem;
   }
 </style>

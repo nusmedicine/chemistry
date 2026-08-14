@@ -21,13 +21,24 @@ import './McqQuiz.svelte';
  * client-side navigation re-renders a page.
  */
 const WIDGETS = {
-  'chem-ionisation': ['pka', 'kind', 'label'],
+  'chem-ionisation': ['pka', 'kind', 'label', 'start'],
   'chem-mol3d': ['src', 'format', 'view', 'label', 'height'],
   'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
   'chem-mcq': ['data'],
 };
 
 const upgraded = new WeakSet();
+// Live widget elements that need their `theme` attribute kept in sync with the
+// site theme (the book theme toggles a `dark` class on <html>).
+const themed = new Set();
+
+function isDark() {
+  return document.documentElement.classList.contains('dark');
+}
+
+function applyTheme(el) {
+  el.setAttribute('theme', isDark() ? 'dark' : 'light');
+}
 
 function upgrade(root) {
   for (const div of root.querySelectorAll('div.chem-widget')) {
@@ -46,6 +57,8 @@ function upgrade(root) {
         }
       }
     }
+    applyTheme(el);
+    themed.add(el);
     const shadow = div.shadowRoot ?? div.attachShadow({ mode: 'open' });
     shadow.replaceChildren(el);
   }
@@ -56,3 +69,9 @@ new MutationObserver(() => upgrade(document)).observe(document, {
   childList: true,
   subtree: true,
 });
+new MutationObserver(() => {
+  for (const el of themed) {
+    if (el.isConnected) applyTheme(el);
+    else themed.delete(el);
+  }
+}).observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });

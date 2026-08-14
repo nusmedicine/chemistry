@@ -27,7 +27,7 @@ Two consequences follow. First, small pH differences are large concentration dif
 The pH of body fluids. Arterial blood occupies the amber strip — a band spanning just 0.1 pH units.
 :::
 
-Water itself supplies the baseline. A tiny fraction of water molecules is always dissociated ($\mathrm{H_2O \rightleftharpoons H^+ + OH^-}$), and in pure water that leaves $[\mathrm{H^+}]$ near $10^{-7}$ mol/L — pH 7, the neutral point. Every acid–base event in this chapter happens against that dilute background.
+Water itself supplies the baseline. A tiny fraction of water molecules is always dissociated ($\mathrm{H_2O \rightleftharpoons H^+ + OH^-}$), and in pure water that leaves $[\mathrm{H^+}]$ near $10^{-7}$ mol/L — pH 7, the neutral point. Every acid–base event in the body happens against that dilute background.
 
 ## Acids donate protons; bases accept them
 
@@ -39,7 +39,7 @@ $$
 \mathrm{HA \rightleftharpoons H^+ + A^-}
 $$
 
-settling into a dynamic balance in which the forward and reverse rates are equal. Chapter 6 treats this idea — equilibrium — properly; here you need only the fact that the balance point is a fixed, measurable property of each acid. It is written as an equilibrium constant:
+settling into a dynamic balance in which the forward and reverse rates are equal. This two-way balance is an equilibrium — chapter 6's subject. The balance point is a fixed, measurable property of each acid, written as an equilibrium constant:
 
 $$
 K_\mathrm{a} = \frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}
@@ -61,9 +61,9 @@ $K_\mathrm{a}$ values are as unwieldy as $[\mathrm{H^+}]$ values, so they get th
 
 Bases appear in this table too: for a base like ammonia, the p*K*{sub}`a` quoted is that of its conjugate acid, the protonated form ($\mathrm{NH_4^+}$). One scale covers both.
 
-## Henderson–Hasselbalch: one equation, most of this chapter
+## The Henderson–Hasselbalch equation
 
-Take the $K_\mathrm{a}$ expression, take logarithms of both sides, and rearrange. Nothing deeper is involved:
+Take the $K_\mathrm{a}$ expression, take logarithms of both sides, and rearrange:
 
 $$
 \mathrm{pH} = \mathrm{p}K_\mathrm{a} + \log_{10}\frac{[\mathrm{A^-}]}{[\mathrm{HA}]}
@@ -71,14 +71,14 @@ $$
 
 The equation is a see-saw with the p*K*{sub}`a` at its pivot. When pH equals p*K*{sub}`a`, the log term is zero and the two forms are balanced. Each pH unit above the p*K*{sub}`a` multiplies the deprotonated share tenfold; each unit below multiplies the protonated share tenfold.
 
-The explorer below shows the see-saw as a population of 100 molecules. Drag the pH and watch the balance of the equilibrium shift between the two forms:
+In the explorer below, every circle is one molecule and the two pools are the two forms. Drag the pH and molecules migrate between the pools. Then hold still: the trading continues, one molecule dissociating while another re-associates, in equal numbers each way. That endless equal exchange is what the word *equilibrium* means:
 
 :::{chem-ionisation} acetic acid (vinegar)
 :pka: 4.76
 :kind: acid
 :::
 
-In vinegar itself (pH about 2.5), nearly every molecule holds its proton — undissociated acetic acid, two units below the p*K*{sub}`a`. Slide up to pH 7 and the population flips: acetate outnumbers acetic acid by more than 100 to 1. The molecules have not changed; only the proton supply around them has.
+The slider opens at the p*K*{sub}`a`, where the pools are level. Slide down to vinegar's own pH, about 2.5, and nearly every molecule takes its proton back. Slide up to pH 7 and the population flips: acetate outnumbers acetic acid by more than 100 to 1. The molecules have not changed; only the proton supply around them has.
 
 The same explorer set up for a base — the ammonia in household cleaner:
 
@@ -87,7 +87,7 @@ The same explorer set up for a base — the ammonia in household cleaner:
 :kind: base
 :::
 
-In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave very differently — charged molecules cannot cross oily barriers such as cell membranes — and that single fact will carry a lot of weight when Part III turns to how medicines move through the body.
+In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross oily barriers such as cell membranes. Part III follows that difference into how medicines move through the body.
 
 :::{note} Worked example: bicarbonate in blood
 **Blood has pH 7.4, and the carbonic acid–bicarbonate pair has an apparent p*K*{sub}`a` of 6.1. How much bicarbonate is there per dissolved CO₂?**
@@ -107,7 +107,7 @@ A common error is writing the ratio upside down, $10^{6.1-7.4}$, which concludes
 
 Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet blood pH barely moves. The reason is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
 
-The mechanism needs no new chemistry. Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). Either way, the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
+Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). Either way, the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
 
 A buffer only works while both partners are present in quantity. Once the ratio passes about 10:1 in either direction — one pH unit either side of the p*K*{sub}`a` — the minority partner is nearly exhausted and resistance collapses:
 
@@ -125,7 +125,7 @@ $10^{7.0 - 6.8} = 10^{0.2} \approx 1.6$. The two forms are nearly balanced — p
 
 ## The bicarbonate system: a mediocre buffer with excellent connections
 
-By the p*K*{sub}`a` ± 1 rule, bicarbonate should be a poor buffer for blood: its apparent p*K*{sub}`a` of 6.1 lies 1.3 units below pH 7.4, and the 20:1 ratio you computed above is lopsided. It is nonetheless the body's principal extracellular buffer, because neither partner is trapped in the solution:
+By the p*K*{sub}`a` ± 1 rule, bicarbonate should be a poor buffer for blood: its apparent p*K*{sub}`a` of 6.1 lies 1.3 units below pH 7.4, and the 20:1 ratio from the worked example is lopsided. It is nonetheless the body's principal extracellular buffer, because neither partner is trapped in the solution:
 
 $$
 \mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}
@@ -135,7 +135,7 @@ This is the same reaction that gives soda water its sharp taste; in blood it run
 
 ## Why this matters for medicine
 
-Three previews, each taken up properly in later chapters:
+Three previews of later chapters:
 
 - **Holding blood pH steady.** Lungs and kidneys manage the two ends of the bicarbonate equation; the clinical reading of that balance waits for your physiology course and Part III.
 - **Antacids.** A tablet that settles an acid stomach is a weak base meeting a strong acid — conjugate-pair chemistry in chewable form.

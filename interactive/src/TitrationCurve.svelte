@@ -117,15 +117,41 @@
 </div>
 
 <style>
+  :host {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --border: #cbd5e1;
+    --fg: #0f172a;
+    --muted: #334155;
+    --faint: #64748b;
+    --accent: #2563eb;
+    --grid: #e2e8f0;
+    --band: #fde68a;
+    --band-opacity: 0.45;
+    --dot: #dc2626;
+  }
+  :host([theme='dark']) {
+    --bg: #292524;
+    --surface: #1c1917;
+    --border: #57534e;
+    --fg: #e7e5e4;
+    --muted: #d6d3d1;
+    --faint: #a8a29e;
+    --accent: #60a5fa;
+    --grid: #44403c;
+    --band: #b45309;
+    --band-opacity: 0.35;
+    --dot: #f87171;
+  }
   .widget {
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--border);
     border-radius: 8px;
     padding: 1rem;
     margin: 1rem 0;
     font-family: system-ui, sans-serif;
     font-size: 0.95rem;
-    background: #f8fafc;
-    color: #0f172a;
+    background: var(--bg);
+    color: var(--fg);
     max-width: 34rem;
   }
   .header {
@@ -149,31 +175,31 @@
     width: 100%;
     height: auto;
     display: block;
-    background: #ffffff;
+    background: var(--surface);
     border-radius: 4px;
   }
   .grid {
-    stroke: #e2e8f0;
+    stroke: var(--grid);
     stroke-width: 1;
   }
   .curve {
     fill: none;
-    stroke: #2563eb;
+    stroke: var(--accent);
     stroke-width: 2.5;
   }
   .buffer {
-    fill: #fde68a;
-    opacity: 0.45;
+    fill: var(--band);
+    opacity: var(--band-opacity);
   }
   .eq {
-    stroke: #94a3b8;
+    stroke: var(--faint);
     stroke-dasharray: 4 3;
   }
   .dot {
-    fill: #dc2626;
+    fill: var(--dot);
   }
   .tick {
-    fill: #64748b;
+    fill: var(--faint);
     font-size: 11px;
   }
   .ytick {
@@ -184,17 +210,17 @@
     text-anchor: middle;
   }
   .note {
-    fill: #475569;
+    fill: var(--faint);
     font-size: 11px;
   }
   .axis-label {
-    fill: #334155;
+    fill: var(--muted);
     font-size: 12px;
     text-anchor: middle;
   }
   .readout {
     margin-top: 0.5rem;
-    color: #334155;
+    color: var(--muted);
     font-size: 0.88rem;
   }
 </style>

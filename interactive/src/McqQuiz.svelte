@@ -61,15 +61,39 @@
 {/if}
 
 <style>
+  :host {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --border: #cbd5e1;
+    --fg: #0f172a;
+    --muted: #475569;
+    --faint: #64748b;
+    --ok: #16a34a;
+    --ok-bg: rgba(22, 163, 74, 0.1);
+    --bad: #dc2626;
+    --bad-bg: rgba(220, 38, 38, 0.08);
+  }
+  :host([theme='dark']) {
+    --bg: #292524;
+    --surface: #1c1917;
+    --border: #57534e;
+    --fg: #e7e5e4;
+    --muted: #d6d3d1;
+    --faint: #a8a29e;
+    --ok: #4ade80;
+    --ok-bg: rgba(74, 222, 128, 0.12);
+    --bad: #f87171;
+    --bad-bg: rgba(248, 113, 113, 0.12);
+  }
   .widget {
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--border);
     border-radius: 8px;
     padding: 1rem;
     margin: 1rem 0;
     font-family: system-ui, sans-serif;
     font-size: 0.95rem;
-    background: #f8fafc;
-    color: #0f172a;
+    background: var(--bg);
+    color: var(--fg);
   }
   .q {
     font-weight: 600;
@@ -88,23 +112,23 @@
     text-align: left;
     font: inherit;
     color: inherit;
-    background: #ffffff;
-    border: 1px solid #cbd5e1;
+    background: var(--surface);
+    border: 1px solid var(--border);
     border-radius: 6px;
     padding: 0.55rem 0.75rem;
     cursor: pointer;
     transition: border-color 120ms, background 120ms;
   }
   .option:hover:not(:disabled) {
-    border-color: #64748b;
+    border-color: var(--faint);
   }
   .option.right {
-    border-color: #16a34a;
-    background: #f0fdf4;
+    border-color: var(--ok);
+    background: var(--ok-bg);
   }
   .option.wrong {
-    border-color: #dc2626;
-    background: #fef2f2;
+    border-color: var(--bad);
+    background: var(--bad-bg);
   }
   .option.muted {
     opacity: 0.55;
@@ -114,24 +138,24 @@
     min-width: 1rem;
     font-weight: 700;
   }
-  .option.right .mark { color: #16a34a; }
-  .option.wrong .mark { color: #dc2626; }
+  .option.right .mark { color: var(--ok); }
+  .option.wrong .mark { color: var(--bad); }
   .text { flex: 1; }
   .why {
     display: block;
     margin-top: 0.3rem;
     font-size: 0.88rem;
     font-weight: 400;
-    color: #475569;
+    color: var(--muted);
   }
   .done {
     margin-top: 0.6rem;
-    color: #16a34a;
+    color: var(--ok);
     font-weight: 600;
   }
   .hint {
     margin-top: 0.6rem;
-    color: #64748b;
+    color: var(--faint);
     font-size: 0.88rem;
   }
 </style>

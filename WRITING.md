@@ -109,6 +109,17 @@ elegant (about content). No stage-whisper parentheticals that step outside the
 explanation to address the reader about the explanation. If a fact is surprising,
 give the numbers and let it surprise.
 
+**No meta-commentary about the text itself.** Headings and prose never describe
+the chapter's structure, scope, importance, or demands on the reader. Banned in
+any form: "most of this chapter", "the heart of this section", "nothing deeper
+is involved", "needs no new chemistry", "here you need only", "as we will see",
+"as mentioned earlier", "the key takeaway". Headings name the content ("The
+Henderson–Hasselbalch equation"), never its billing ("one equation, most of this
+chapter"). A cross-reference is one short factual sentence ("Chapter 6 treats
+equilibrium.") — never a promise about what the reader will gain there. Before
+committing, delete any sentence whose subject is the book, the chapter, the
+section, or the reader's learning process rather than the chemistry.
+
 **Habits:**
 - The rule of three ("fast, efficient, and reliable") — if three parallel items keep
   appearing, cut one or say more about each.

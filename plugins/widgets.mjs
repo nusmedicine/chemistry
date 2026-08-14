@@ -59,9 +59,33 @@ const mol3d = {
   },
 };
 
+const titration = {
+  name: 'chem-titration',
+  doc: 'Interactive weak acid–strong base titration curve with adjustable pKa (d3-scale/d3-shape).',
+  arg: { type: String, doc: 'Label for the acid, e.g. "acetic acid".' },
+  options: {
+    pka: { type: String, doc: 'Initial pKa (slider adjustable, default 4.76).' },
+    ca: { type: String, doc: 'Acid concentration in M (default 0.1).' },
+    cb: { type: String, doc: 'Base concentration in M (default 0.1).' },
+    va: { type: String, doc: 'Acid volume in mL (default 25).' },
+  },
+  run(data) {
+    const classes = [
+      'chem-widget',
+      'chem-titration',
+      token('pka', data.options?.pka ?? '4.76'),
+      token('ca', data.options?.ca ?? '0.1'),
+      token('cb', data.options?.cb ?? '0.1'),
+      token('va', data.options?.va ?? '25'),
+      token('label', data.arg ?? 'a weak acid'),
+    ];
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d],
+  directives: [ionisation, mol3d, titration],
 };
 
 export default plugin;

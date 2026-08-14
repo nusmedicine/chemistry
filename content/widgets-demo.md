@@ -22,6 +22,16 @@ Amphetamine, a weak base (primary amine):
 :kind: base
 :::
 
+## Titration curve explorer
+
+A weak acid–strong base titration curve computed exactly from the charge balance,
+drawn with d3-scale/d3-shape inside a Svelte island. Drag the pKa slider and watch
+the buffer region and equivalence point respond.
+
+:::{chem-titration} acetic acid
+:pka: 4.76
+:::
+
 ## 3D molecule viewer
 
 A rotatable 3D model rendered with 3Dmol.js, which is lazy-loaded only on pages

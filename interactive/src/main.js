@@ -3,6 +3,7 @@
 // so the base bundle stays small — see Mol3D.svelte.)
 import './IonisationExplorer.svelte';
 import './Mol3D.svelte';
+import './TitrationCurve.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -21,6 +22,7 @@ import './Mol3D.svelte';
 const WIDGETS = {
   'chem-ionisation': ['pka', 'kind', 'label'],
   'chem-mol3d': ['src', 'format', 'view', 'label', 'height'],
+  'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
 };
 
 const upgraded = new WeakSet();

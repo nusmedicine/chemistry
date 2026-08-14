@@ -7,17 +7,19 @@ Figures committed to content/part2-organic/figures/:
   alanine-mirror.svg    L- and D-alanine with wedge bonds
   thalidomide.svg       thalidomide with its chiral centre highlighted
 
-3D models for chem-mol3d, embedded and optimised locally with RDKit
+3D models for chem-superpose, embedded and optimised locally with RDKit
 (no external downloads), written to interactive/public/structures/:
-  l-alanine.sdf
-  d-alanine.sdf
+  alanine-pair.sdf  L-alanine, then D-alanine pre-aligned onto it at the
+                    chiral centre and three substituent anchors, so the
+                    superimposed view shows three groups coinciding and
+                    the fourth pair pointing opposite ways.
 """
 
 import math
 from pathlib import Path
 
 from rdkit import Chem
-from rdkit.Chem import AllChem, rdDepictor
+from rdkit.Chem import AllChem, rdDepictor, rdMolAlign
 from rdkit.Chem.Draw import rdMolDraw2D
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -107,10 +109,8 @@ print("wrote thalidomide.svg")
 
 # ------------------------------------------------- 3D models (local embedding)
 
-for name, smi in [
-    ("l-alanine", "C[C@@H](C(=O)O)N"),
-    ("d-alanine", "C[C@H](C(=O)O)N"),
-]:
+
+def embedded(smi, name):
     mol = Chem.MolFromSmiles(smi)
     mol = Chem.AddHs(mol)
     params = AllChem.ETKDGv3()
@@ -118,7 +118,39 @@ for name, smi in [
     AllChem.EmbedMolecule(mol, params)
     AllChem.MMFFOptimizeMolecule(mol)
     mol.SetProp("_Name", name)
-    writer = Chem.SDWriter(str(STRUCT / f"{name}.sdf"))
-    writer.write(mol)
-    writer.close()
-    print(f"wrote structures/{name}.sdf")
+    return mol
+
+
+l_ala = embedded("C[C@@H](C(=O)O)N", "L-alanine")
+d_ala = embedded("C[C@H](C(=O)O)N", "D-alanine")
+
+# Atom order is identical in both (same SMILES layout): 0 methyl C,
+# 1 chiral C, 2 carboxyl C, 3/4 O, 5 N; hydrogens appended after.
+CHIRAL_C = 1
+ANCHORS = [0, 1, 2, 5]  # methyl, centre, carboxyl, amino — the matched three legs
+
+# Align D onto L using only the centre and three substituent anchors: those
+# then coincide, and the mismatch concentrates in the fourth substituent
+# (the chiral centre's hydrogen) instead of smearing over all atoms.
+rmsd = rdMolAlign.AlignMol(d_ala, l_ala, atomMap=[(a, a) for a in ANCHORS])
+
+
+def centre_hydrogen(mol):
+    for nbr in mol.GetAtomWithIdx(CHIRAL_C).GetNeighbors():
+        if nbr.GetAtomicNum() == 1:
+            return nbr.GetIdx()
+    raise ValueError("no hydrogen on the chiral centre")
+
+
+h_l = centre_hydrogen(l_ala)
+h_d = centre_hydrogen(d_ala)
+assert h_l == h_d, "atom ordering diverged between the enantiomers"
+
+writer = Chem.SDWriter(str(STRUCT / "alanine-pair.sdf"))
+writer.write(l_ala)
+writer.write(d_ala)
+writer.close()
+print(
+    f"wrote structures/alanine-pair.sdf "
+    f"(anchor RMSD {rmsd:.3f} Å; chiral C index {CHIRAL_C}, centre H index {h_l})"
+)

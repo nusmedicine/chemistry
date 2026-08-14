@@ -48,19 +48,16 @@ Paper needs a convention to show this. In **wedge-and-dash** drawing, a solid we
 The amino acid alanine, twice. The drawings differ only in the wedge: the two molecules differ only in handedness.
 :::
 
-Drawings can only argue; rotation convinces. The two models below are the two alanines — turn them and try to make one match the other:
+Drawings can only argue; rotation convinces. The viewer below holds both alanines. Look at each twin alone, rotating about its chiral centre — then superimpose them. The superimposed view is the best match possible: three of the four groups lie together, and the last pair, highlighted, points opposite ways.
 
-:::{chem-mol3d} L-alanine
-:src: /structures/l-alanine.sdf
-:zoom: 1.6
+:::{chem-superpose} L-alanine|D-alanine
+:src: /structures/alanine-pair.sdf
+:center: 1
+:hl: 9
+:zoom: 1.4
 :::
 
-:::{chem-mol3d} D-alanine
-:src: /structures/d-alanine.sdf
-:zoom: 1.6
-:::
-
-However you turn them, the best you can manage is three groups matched and the fourth pair swapped. That stubborn mismatch is chirality.
+However the pair is turned, that highlighted mismatch survives. It cannot be rotated away — that is what chirality means.
 
 ## Naming the twins
 

@@ -65,6 +65,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 | `{chem-roadmap}` | Part roadmap (arg = part number): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
+| `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs; second SDF record pre-aligned at build time onto three substituent anchors so the mismatched pair (highlighted) is the only divergence; camera pivots on the chiral centre | Ch 12 |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
 divs → post-build script injects a self-removing loader → client bundle mounts

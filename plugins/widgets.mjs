@@ -208,9 +208,37 @@ const groupspot = {
   },
 };
 
+const superpose = {
+  name: 'chem-superpose',
+  doc: 'Enantiomer superposition viewer: two pre-aligned models in one SDF, shown singly or superimposed with the mismatched pair highlighted.',
+  arg: { type: String, doc: 'Pipe-separated labels, e.g. "L-alanine|D-alanine".' },
+  options: {
+    src: { type: String, doc: 'Path to the two-record SDF (second record pre-aligned onto the first).', required: true },
+    center: { type: String, doc: 'Atom index of the chiral centre (rotation pivot).' },
+    hl: { type: String, doc: 'Atom index of the mismatched substituent to highlight in the superimposed view.' },
+    height: { type: String, doc: 'Viewport height in px (default 340).' },
+    zoom: { type: String, doc: 'Extra zoom after fitting (default 1).' },
+  },
+  run(data) {
+    const classes = [
+      'chem-widget',
+      'chem-superpose',
+      token('src', data.options?.src ?? ''),
+      token('labels', data.arg ?? 'A|B'),
+      token('center', data.options?.center ?? '0'),
+      token('hl', data.options?.hl ?? ''),
+      token('height', data.options?.height ?? '340'),
+      token('zoom', data.options?.zoom ?? '1'),
+    ];
+    const fallback =
+      '<p>Interactive 3D comparison of the two mirror twins — with JavaScript off, the wedge-and-dash figure above carries the same argument.</p>';
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot],
+  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose],
 };
 
 export default plugin;

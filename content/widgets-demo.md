@@ -64,5 +64,20 @@ time by the chapter 11 figure script into `interactive/public/groups/`.
 :::{chem-groupspot} aspirin
 :::
 
+## Enantiomer superposition
+
+Two pre-aligned models in one SDF (the chapter 12 figure script aligns
+D-alanine onto L-alanine at the chiral centre and three substituent anchors,
+locally with RDKit). Tabs show each twin alone or both superimposed, with
+the mismatched pair highlighted; the camera is centred on the chiral centre
+so rotation pivots there.
+
+:::{chem-superpose} L-alanine|D-alanine
+:src: /structures/alanine-pair.sdf
+:center: 1
+:hl: 9
+:zoom: 1.4
+:::
+
 If JavaScript is unavailable, the widgets above do not render; the equation and a
 static titration figure will accompany real chapter uses of these widgets.

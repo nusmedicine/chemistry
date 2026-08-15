@@ -33,12 +33,12 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1–M3 complete; M4 nearly done.** Parts I–II are drafted and
-  verified. In Part III, the roadmap page and chapters 16 (biomolecules
-  reading course), 17 (chemical moves of metabolism) and 18 (molecular
-  recognition — folding, base pairing with a 3D 1BNA duplex, bilayer
-  machinery, Kd and the occupancy curve) are done; chapter 19 (the
-  chemistry of drugs) is the last stub in the book.
+- **M1–M4 complete. Every chapter in the book is drafted.** Part III's
+  roadmap page and chapters 16 (biomolecules reading course), 17 (chemical
+  moves of metabolism), 18 (molecular recognition — folding, base pairing
+  with a 3D 1BNA duplex, bilayer machinery, Kd and the occupancy curve)
+  and 19 (the chemistry of drugs) are all written and browser-verified.
+  **M5, the review pass, is what remains** — see the next-steps section.
 - **All three parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
   Part III's acts are Assembly (16) / Transformation (17) / Recognition
@@ -131,9 +131,23 @@ captures the whole stack recipe for reuse in other projects.
   1BNA duplex — RCSB PDB, waters stripped, committed to
   `interactive/public/structures/dna-duplex.pdb` — bilayer machinery, Kd
   and the occupancy curve drawn as the titration sigmoid's twin, pH-shift
-  worked example; four figures). All three drafted to the current standard
-  and browser-verified. Chapter 7's energy-coupling figure was audited
-  during ch 17 and is correct (reaction-level energies).
+  worked example; four figures); 19 the chemistry of drugs (four worked
+  medicines as the spine table, structure-first ionisation then the ratio
+  arithmetic, logP and the blood–brain barrier, the pH partition rule
+  taught with its failure stated, ion trapping with the new
+  `{chem-partition}` widget on aspirin in alkalinised urine, phase I/II as
+  ch 17's moves with paracetamol and NAPQI worked through, prodrugs,
+  penicillin's β-lactam as the covalent exception, single-enantiomer
+  medicines; five figures). All four drafted to the current standard and
+  browser-verified. Chapter 7's energy-coupling figure was audited
+  during ch 17 and is correct (reaction-level energies). Ch 19 is the
+  longest chapter in the book (about 2,230 words of prose against ch 16's
+  1,705) because it cashes eleven forward pointers from Parts I–III.
+- **RDKit legends must be plain ASCII.** RDKit draws legends in its own
+  built-in font and silently drops glyphs it lacks: an em dash renders as
+  a blank gap and a Greek letter vanishes. Seven ch 16 legends had shipped
+  with missing dashes; fixed and regenerated in August 2026. Matplotlib is
+  unaffected. The constraint is documented in both figure scripts.
 
 ## The widget toolkit (all proven, all theme-aware)
 
@@ -248,18 +262,9 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 19, The chemistry of drugs** — the book's last chapter;
-   brief in PART3.md. Structure-first ionisation before any
-   Henderson–Hasselbalch arithmetic; pH partition and ion trapping as
-   approximations with stated limits (intestinal surface area beats
-   ionisation; trapping is real where gradients are steep — urine
-   alkalinisation for aspirin cashes the last of ch 8's deferred
-   acid–base promise); logP; phase I/II metabolism as ch 17's moves
-   reused; prodrugs; penicillin's strained amide; single-enantiomer
-   medicines; worked drugs aspirin, paracetamol, penicillin, omeprazole.
-   Write to the current standard; after it lands, PART3.md's remaining
-   actions close and the file can be deleted, and the M5 review pass
-   (question bank, clinical verification, external review) begins.
+1. **PART3.md's actions are all closed** and the file has served its
+   purpose — delete it whenever convenient; the PRD carries the condensed
+   Part III outline and this file carries the status.
 2. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets
@@ -269,15 +274,15 @@ reused tabs restore old slider/form state, which can look like a bug.
    plus fresh-tab browser check before committing. Note the browser
    console buffer is cumulative per tab — an error may date from an
    earlier page load, so check against the load sequence before debugging.
-3. **After chapter 19 (M5 agenda, in rough priority):** a whole-book
-   read-through for cross-chapter consistency and vocabulary drift, now
-   that Part III has settled what it inherits; a decision on whether to
-   enforce the strict punctuation budget book-wide (see the Part I pass
-   note above); ch 8's "clinical reading … waits for … Part III" pointer
-   re-read once ch 19's ion-trapping section exists; the ledger's Part III
-   entries checked against every earlier chapter's pointers to confirm all
-   promises were cashed; then the PRD's M5 items — question bank, clinical
-   verification of every anchor number, figure polish, external review.
+3. **M5 agenda, in rough priority:** a whole-book read-through for
+   cross-chapter consistency and vocabulary drift, now that Part III has
+   settled what it inherits; a decision on whether to enforce the strict
+   punctuation budget book-wide (see the Part I pass note above); a check
+   that ch 19's length (the longest in the book) is acceptable or wants
+   trimming; the ledger's Part III entries checked against every earlier
+   chapter's pointers to confirm all promises were cashed; then the PRD's
+   M5 items — question bank, clinical verification of every anchor number,
+   figure polish, external review.
    The deferred roadmap ideas (per-chapter MCQ progress on roadmaps, an
    end-of-part concept web, a book-wide "threads" map) become live once
    the text is stable.

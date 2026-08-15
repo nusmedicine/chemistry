@@ -137,7 +137,7 @@ This is the same reaction that gives soda water its sharp taste; in blood, both 
 
 ## Where this leads
 
-- **Holding blood pH steady.** Lungs and kidneys manage the two ends of the bicarbonate equation; the clinical reading of that balance waits for your physiology course and Part III.
+- **Holding blood pH steady.** Lungs and kidneys manage the two ends of the bicarbonate equation; the clinical reading of that balance waits for your physiology course.
 - **Antacids.** A tablet that settles an acid stomach is a weak base meeting a strong acid — conjugate-pair chemistry in chewable form.
 - **Where medicines are absorbed.** Charged molecules cross membranes poorly, and this chapter's see-saw sets the charge. Chapter 19 turns that into pharmacology.
 

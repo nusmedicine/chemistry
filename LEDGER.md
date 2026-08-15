@@ -215,6 +215,31 @@ specificity. Dose–response, competition and enzyme saturation are named
 only in Where-this-leads pointers.
 Notation: Kd; the occupancy fraction written in words and plain arithmetic.
 
+## Chapter 19 — The chemistry of drugs
+
+Terms: phenol (hydroxyl on a benzene ring; weak acid, p*K*{sub}`a` ≈ 10),
+logP (octanol/water partition, logarithmic, measured on the uncharged
+form), blood–brain barrier (tight junctions, so entry means crossing
+membranes), pH partition rule (uncharged form crosses; stated with its
+limit, that surface area and time decide where absorption happens), ion
+trapping, urine alkalinisation with sodium bicarbonate (aspirin overdose,
+cashing ch 8's deferred pointer), phase I and phase II metabolism, P450
+enzymes (one O atom into the drug, the other to water), NADPH (NADH's
+near-twin, for building work), conjugation, glucuronic acid / glucuronide,
+sulfate conjugate, NAPQI (named as paracetamol's reactive oxidation
+product), glutathione (three-unit peptide, cysteine thiol), acetylcysteine
+(named as the antidote), prodrug, esterase, proton pump and the stomach's
+acid-secreting cells (named in plain words), β-lactam (ch 15's strained
+amide, now named), tight junction (named in the barrier definition).
+Notation: 10^(pH − pKa) as the charged/uncharged ratio (the Henderson–
+Hasselbalch rearrangement, written out); logP values on a signed scale.
+
+Deliberately not taught: anion and cation (Parts I–II say "negatively
+charged" and "the ionised form", and this chapter keeps to that),
+bioavailability, half-life, clearance, volume of distribution, racemate,
+enzyme-inhibition constants. Pharmacokinetics, prescribing interactions and
+dose–response appear only in Where this leads.
+
 ## Part III roadmap page (00-bridge-roadmap)
 
 Same rule as the earlier roadmap pages: teaches nothing new. It may use

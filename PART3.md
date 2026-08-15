@@ -120,12 +120,16 @@ Every "Where this leads" promise from chapters 1–15 now has a home.
   inconsistency — verified during ch 17 drafting: the figure draws ATP and
   ADP as whole-species energy levels with the drop as the reaction. Correct
   as it stands.
-- [ ] Ch 8's "clinical reading … waits for your physiology course and
-  Part III" pointer: ch 19's ion-trapping/urine-alkalinisation cashes the
-  Part III half; check the sentence still reads true once ch 19 is drafted.
-- [ ] Ledger discipline: ch 16 will introduce a large vocabulary batch
-  (anomer, Haworth-style ring drawing, side-chain classes, fatty-acid
-  shorthand, nucleotide, phosphodiester…) — sweep especially carefully.
+- [x] Ch 8's "clinical reading … waits for your physiology course and
+  Part III" pointer — checked once ch 19 was drafted. Ch 19 cashes ch 8's
+  *other* pointer (charge decides where medicines are absorbed) in full,
+  but it never gives a clinical reading of the bicarbonate balance, which
+  belongs to physiology. "and Part III" was therefore dropped from that
+  bullet rather than left as an unkept promise.
+- [x] Ledger discipline: ch 16's large vocabulary batch swept; ch 19's own
+  batch (phenol, logP, ion trapping, phase I/II, P450, conjugation,
+  glutathione, prodrug, β-lactam) is recorded in LEDGER.md, including the
+  terms deliberately withheld (anion/cation, half-life, clearance).
 
 ## Key sources (from the August 2026 evidence scan)
 

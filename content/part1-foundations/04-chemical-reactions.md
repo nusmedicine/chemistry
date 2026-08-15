@@ -1,8 +1,8 @@
 # Chemical reactions
 
-Chapter 3 ended with physical change: boiling, melting and dissolving rearrange molecules but leave every one of them intact. The other kind of change is the subject of this chapter.
+Chapter 3's changes were all physical: boiling, melting, dissolving, even the assembly of a membrane — every molecule came through intact. The other kind of change breaks the molecules themselves.
 
-Light a gas stove and methane vanishes — yet nothing is destroyed. Every carbon, hydrogen and oxygen atom that went into the flame comes out the other side, rearranged into carbon dioxide and water. A chemical reaction is exactly that: a rearrangement, with the atoms conserved and only the partnerships changed. This chapter is about the event itself, and about the compact notation chemists use to keep the books on it.
+Light a gas stove and methane vanishes — yet nothing is destroyed. Every carbon, hydrogen and oxygen atom that went into the flame comes out the other side, rearranged into carbon dioxide and water. That is a **chemical reaction**: a rearrangement, with the atoms conserved and only the partnerships changed.
 
 ## Learning objectives
 
@@ -18,11 +18,11 @@ By the end of this chapter you can:
 
 In the stove flame, methane and oxygen molecules collide hard enough for bonds to break — the C–H bonds of methane, the O=O bonds of oxygen — and the freed atoms form new bonds in new combinations: C=O bonds making carbon dioxide, O–H bonds making water. The substances going in are the **reactants**; the substances coming out are the **products**. Products are genuinely different materials — CO₂ and steam share nothing but atoms with the gas that entered the flame.
 
-Two things never happen. Atoms are never created, and never destroyed. A reaction is a change of partners, not of participants — the same atoms, rebonded. This is the **conservation of atoms**, and it is the accounting rule behind everything in this chapter.
+Atoms are never created in a reaction, and never destroyed. A reaction is a change of partners, not of participants — the same atoms, rebonded. This is the **conservation of atoms**.
 
-Boiling water breaks the hydrogen bonds *between* molecules, and steam is still H₂O — a physical change. A reaction breaks bonds *within* molecules and makes new substances. Melting, dissolving and boiling rearrange nothing inside a molecule; a flame does.
+Boiling water breaks only the hydrogen bonds between molecules; steam is still H₂O, a physical change. A reaction breaks bonds *within* molecules and makes new substances.
 
-## Reading the sentence
+## Reading the equation
 
 Chemists write a reaction as an equation:
 
@@ -30,13 +30,13 @@ $$
 \mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O}
 $$
 
-The grammar has three parts. **Formulas** name each substance. The **arrow** means "become" — reactants on the left, products on the right. The large numbers in front — **coefficients** — count molecules: one methane meets *two* oxygen molecules and becomes one CO₂ and *two* waters.
+An equation has three parts. **Formulas** name each substance. The **arrow** means "become" — reactants on the left, products on the right. The large numbers in front — **coefficients** — count molecules: one methane meets *two* oxygen molecules and becomes one CO₂ and *two* waters.
 
-Coefficients and subscripts do different jobs, and mixing them up is the commonest error in the topic. The subscript in H₂O is part of the molecule's identity — water *is* two H and one O, always. The coefficient in 2 H₂O just says "two of them". Change a coefficient and you change how many; change a subscript and you have named a different substance.
+Coefficients and subscripts do different jobs. The subscript in H₂O is part of the molecule's identity — water *is* two H and one O, always. The coefficient in 2 H₂O says "two of them". Change a coefficient and you change how many; change a subscript and you have named a different substance.
 
 :::{figure} figures/reaction-audit.svg
 :alt: The reaction of one methane molecule with two oxygen molecules to give one carbon dioxide and two waters, drawn atom by atom. Below each side a tally reads one carbon, four hydrogens, four oxygens — the same on both sides of the arrow.
-The stove's equation, audited atom by atom. One carbon, four hydrogens and four oxygens enter; the same atoms leave, re-partnered.
+The stove's equation, audited atom by atom: the same tally on both sides of the arrow.
 :::
 
 ## Balancing: the atom audit
@@ -54,16 +54,16 @@ $$
 
 Re-audit: 4 H and 2 O on each side. Balanced.
 
-A common error is to "fix" the oxygen by writing H₂O₂ — but that is hydrogen peroxide, a different substance, and the equation would now describe a different reaction. Subscripts are never touched in balancing; only coefficients move.
+The wrong fix is the subscript: H₂O₂ balances the oxygen count but names hydrogen peroxide, a different substance, and the equation would then describe a different reaction. Subscripts are never touched in balancing; only coefficients move.
 :::
 
-The coefficients are a recipe: two hydrogen molecules *per* oxygen molecule, in exactly that ratio, however much you burn. What a recipe in molecule counts is worth at the scale of grams and litres is the next chapter's question.
+The coefficients are a recipe: two hydrogen molecules *per* oxygen molecule, in exactly that ratio, however much you burn. What a recipe in molecule counts means at the scale of grams and litres is the next chapter's question.
 
-## Reactions carry energy with them
+## Exothermic and endothermic
 
-Breaking bonds costs energy; forming bonds releases it. The balance between the two decides whether a reaction gives energy out or takes it in.
+Breaking a bond takes energy; forming one releases it. The balance between the two decides whether a reaction gives energy out or takes it in.
 
-The stove flame is the giving kind — **exothermic**: the new bonds in CO₂ and water are stronger than the old ones broken, and the surplus leaves as heat and light. Your body runs on the same arithmetic: the glucose you burn releases its surplus in controlled steps rather than a flame, but the equation balances the same way. The taking kind — **endothermic** — absorbs energy from the surroundings: the instant cold pack in a first-aid kit turns cold because the reaction inside it drinks heat from its surroundings, and photosynthesis stores sunlight by pushing CO₂ and water back uphill into sugar. How far uphill or downhill a reaction sits, and what that permits, gets a chapter of its own.
+The stove flame is the giving kind — **exothermic**: the new bonds in CO₂ and water are stronger than the old ones broken, and the surplus leaves as heat and light. Your body burns glucose by the same arithmetic, releasing the surplus in controlled steps rather than a flame. The taking kind — **endothermic** — absorbs energy from the surroundings: an instant cold pack turns cold because the reaction inside it pulls heat from the pack's own contents, and photosynthesis stores sunlight by pushing CO₂ and water back uphill into sugar.
 
 ## Some reactions run in both directions
 
@@ -75,14 +75,12 @@ $$
 \mathrm{CO_2 + H_2O \rightleftharpoons\ dissolved\ CO_2}
 $$
 
-⇌ is a statement that *both* directions happen. What the mixture does when both directions run — where it settles, and what pushes it around — gets a chapter of its own, and the ⇌ arrow appears in nearly everything after it.
+⇌ is a statement that *both* directions happen. Where such a mixture settles, and what pushes it around, is the subject of the equilibrium chapter — and the ⇌ arrow appears in nearly everything after it.
 
-## Why this matters for medicine
+## Where this leads
 
-Three previews of later chapters:
-
-- **Respiration is the stove's equation, managed.** Glucose plus oxygen to CO₂ and water is the reaction your metabolism runs, stepwise and cool — Part III's centrepiece.
-- **Digestion is bond accounting.** Breaking food's large molecules into absorbable pieces is a set of reactions Part II writes out, functional group by functional group.
+- **Respiration.** Glucose plus oxygen to CO₂ and water is the stove's reaction run stepwise and cool — Part III's centrepiece.
+- **Digestion.** Breaking food's large molecules into absorbable pieces is a set of reactions Part II writes out, functional group by functional group.
 - **Recipes become doses.** The fixed molecule-count ratios in equations are why amounts in medicine are counted, not just weighed — chapter 5 builds the counting system.
 
 ## Check your understanding
@@ -93,7 +91,7 @@ Three previews of later chapters:
 :::{chem-mcq}
 In every chemical reaction, the atoms involved are:
 * rearranged into new partnerships, with none created or destroyed || The particles are conserved; only the bonds between them change.
-- partly destroyed to release the energy || The energy comes from bond changes, not from destroying matter; every atom is still there in the products.
+- partly destroyed to release the energy || The energy comes from bond changes, not from destroying matter. Every atom is still there in the products.
 - created in the products as the reactants disappear || Reactants vanish as substances, but their atoms are all present in the products.
 - changed into atoms of different elements || Changing one element into another needs nuclear reactions — chemistry only rearranges.
 :::
@@ -109,9 +107,9 @@ In "2 H₂O", what do the 2s mean?
 :::{chem-mcq}
 Is $\mathrm{CH_4 + O_2 \rightarrow CO_2 + 2\,H_2O}$ balanced?
 * no — the left has 2 oxygens but the right has 4; it needs 2 O₂ || Audit each element: carbon and hydrogen match, oxygen does not. Two O₂ molecules supply the four oxygens the products contain.
-- yes — there is one of each formula on both sides || Balance is counted in atoms, not in formulas; the oxygen audit fails.
+- yes — there is one of each formula on both sides || Balance is counted in atoms, not formulas. The oxygen audit fails.
 - no — it should make 4 H₂O to use up the oxygen || Four waters would need eight hydrogens; methane only brings four.
-- yes — because it is the equation for a real reaction || Real reactions are always balanced in nature; equations only describe them correctly when the audit passes.
+- yes — because it is the equation for a real reaction || Nature always balances; a written equation describes the reaction correctly only when the audit passes.
 :::
 
 :::{chem-mcq}
@@ -125,7 +123,7 @@ Which of these is a chemical reaction?
 :::{chem-mcq}
 The double arrow in $\mathrm{CO_2 + H_2O \rightleftharpoons dissolved\ CO_2}$ means:
 * both the forward and reverse reactions happen, in the same container at once || Two-way traffic: dissolving and escaping run simultaneously, in the same glass.
-- the reaction can go either way, but only one direction at a time || Both directions run together, continuously; the mixture does not take turns.
+- the reaction can go either way, but only one direction at a time || Both directions run together, continuously. The mixture does not take turns.
 - chemists are unsure which direction is correct || The double arrow is a statement of fact about the reaction, not of doubt.
 - the reaction has finished || Finished would mean nothing happening; ⇌ means plenty is happening in both directions.
 :::

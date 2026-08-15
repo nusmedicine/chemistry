@@ -37,9 +37,9 @@ The reaction they all perform is **nucleophilic addition**, and it always has th
 
 Nothing has left the molecule: the newcomer added *across* the double bond. And the reaction is reversible, since the newcomer can detach and the C=O re-form.
 
-Water's own addition gives the **hydrate**. Dissolve formaldehyde, the simplest aldehyde, in water, and more than 99.9% of it adds a water across its C=O to become CH₂(OH)₂, and no other functional group reacts with plain water at all. Hydrates lead nowhere in biology, but they show the pattern at its barest, and the attackers that matter follow it step for step.
+Water's own addition gives the **hydrate**. Dissolve formaldehyde, the simplest aldehyde, in water, and more than 99.9% of it adds a water across its C=O to become CH₂(OH)₂, water simply adding across the C=O with nothing lost. Hydrates lead nowhere in biology, but they show the pattern at its barest, and the attackers that matter follow it step for step.
 
-## One reaction, three products
+## One reaction, four products
 
 | Attacker | Product | What the carbon then holds | Undone by water alone? |
 | --- | --- | --- | --- |

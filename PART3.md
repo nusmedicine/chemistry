@@ -116,11 +116,10 @@ Every "Where this leads" promise from chapters 1–15 now has a home.
 
 ## Actions and audits
 
-- [ ] Audit `content/part1-foundations/figures/energy-coupling.svg` (ch 7)
-  against the documented textbook inconsistency in ATP energy diagrams: the
-  figure must read as *reaction-level* energies (reactants vs products),
-  never as a bond whose breaking releases energy. (Likely already correct;
-  verify while drafting ch 17.)
+- [x] Audit `energy-coupling.svg` (ch 7) against the documented ATP-diagram
+  inconsistency — verified during ch 17 drafting: the figure draws ATP and
+  ADP as whole-species energy levels with the drop as the reaction. Correct
+  as it stands.
 - [ ] Ch 8's "clinical reading … waits for your physiology course and
   Part III" pointer: ch 19's ion-trapping/urine-alkalinisation cashes the
   Part III half; check the sentence still reads true once ch 19 is drafted.

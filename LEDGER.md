@@ -185,6 +185,21 @@ examples only, structures not required).
 Notation: prime numbering 1′–5′, strand direction 5′ → 3′, α-1,4 /
 β-1,4 / α-1,6 link names.
 
+## Chapter 17 — The chemical moves of metabolism
+
+Terms: move (plain-English organiser), hydride (H⁻, hydrogen with both
+bonding electrons), dehydrogenase, FADH₂ (FAD's loaded form), kinase,
+glucose 6-phosphate (the chapter's single named intermediate),
+"high-energy bond" decoded (a reaction property, never a spring in the
+bond), acyl, acetyl, thioester, coenzyme A / CoA (thiol-tipped handle,
+structure not drawn), acetyl-CoA, decarboxylation, hydration/
+isomerisation (as adjustments, named), transamination, pyridoxal
+phosphate as vitamin B6's working form (cashing ch 14's pointer),
+steady state (constant amounts, matched flows; vs equilibrium), ATP
+turnover (~50 g pool, ~65 kg/day flow). Glycolysis, TCA cycle and fat
+oxidation are named only in Where-this-leads pointers.
+Notation: the ~P squiggle, read as shorthand.
+
 ## Part III roadmap page (00-bridge-roadmap)
 
 Same rule as the earlier roadmap pages: teaches nothing new. It may use

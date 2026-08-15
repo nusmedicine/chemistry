@@ -18,13 +18,13 @@ By the end of this chapter you can:
 
 Reactions happen molecule to molecule. When glucose is burned for energy, each glucose molecule meets six oxygen molecules, a fixed count written into the reaction itself. So the useful measure of "how much" is *how many*.
 
-But molecules differ in mass, so equal masses hide unequal counts. A gram of water contains ten times as many molecules as a gram of glucose, because a glucose molecule (C₆H₁₂O₆, twenty-four atoms) weighs ten times as much as a water molecule (three atoms). The mole connects the two.
+But molecules differ in mass, so equal masses hide unequal counts. A gram of water contains ten times as many molecules as a gram of glucose, because a glucose molecule, C₆H₁₂O₆, weighs ten times as much as a water molecule, H₂O. The mole connects the two.
 
 ## The mole
 
-A **mole** is a count, the way a dozen is a count: a dozen is 12 of anything, and a mole is 6.022 × 10²³ of anything: molecules, ions, atoms. The number is chosen to make mass numbers do double duty: one atom of carbon-12 has mass number 12, and one mole of carbon-12 weighs exactly 12 g. The mass numbers on the periodic table, read in grams, each contain one mole of atoms.
+A **mole** is a count, the way a dozen is a count: a dozen is 12 of anything, and a mole is 6.022 × 10²³ of anything: molecules, ions, atoms. The number is chosen to make mass numbers do double duty: one atom of carbon-12 has mass number 12, and one mole of carbon-12 weighs exactly 12 g. The number printed under each symbol on the periodic table is the element's **relative atomic mass**, its mass number averaged over the isotopes found in nature (which is why chlorine's reads 35.5 rather than a whole number), and that number read in grams contains one mole of atoms.
 
-The **molar mass** of a molecule follows by addition. Water, H₂O: 1 + 1 + 16 = 18 g per mole. Glucose, C₆H₁₂O₆: (6 × 12) + (12 × 1) + (6 × 16) = 180 g per mole. Sodium chloride: 23 + 35.5 = 58.5 g per mole of NaCl pairs.
+The **molar mass** of a molecule follows by addition. Water, H₂O: 1 + 1 + 16 = 18 g per mole. Glucose, C₆H₁₂O₆: (6 × 12) + (12 × 1) + (6 × 16) = 180 g per mole. Sodium chloride: 23 + 35.5 = 58.5 g per mole of NaCl, one Na⁺ counted with one Cl⁻.
 
 :::{note} Worked example: from grams to moles
 **How many moles of water are in 9 g?**
@@ -87,12 +87,12 @@ Blood is a solution, and its solutes sit at very different concentrations, spann
 
 :::{figure} figures/blood-scale.svg
 :alt: A logarithmic number line of concentrations in blood from one nanomole per litre to one mole per litre. Marked points: hydrogen ions at 40 nanomoles per litre, iron at 18 micromoles per litre, calcium at 2.4 millimoles per litre, glucose at 5 millimoles per litre, and sodium at 140 millimoles per litre.
-A litre of blood, counted. Most working solutes sit in the mmol/L band, which is why laboratories report in it, while hydrogen ions sit five orders below sodium.
+A litre of blood, counted. Most working solutes sit in the mmol/L band, which is why laboratories report in it, while hydrogen ions sit more than six orders below sodium.
 :::
 
 Sodium at 140 mmol/L, glucose around 5, calcium 2.4: the mmol/L band is where most of the body's solutes live, so **mmol/L is the working unit of every blood report in Singapore**. A glucose meter that reads 5.5 is reporting 5.5 mmol/L without printing the unit, a count of about 3 × 10²¹ molecules in every litre of blood. Converting is a factor of a thousand each way: 0.005 mol/L = 5 mmol/L = 5000 µmol/L.
 
-Hydrogen ions sit at a lonely 40 *nano*moles per litre, five orders below sodium. A concentration that small gets a scale of its own later in the part.
+Hydrogen ions sit at a lonely 40 *nano*moles per litre, more than six orders below sodium. A concentration that small gets a scale of its own later in the part.
 
 ## Counting hiding inside mass units
 

@@ -53,7 +53,7 @@ Notation: the reaction arrow →, coefficients (2 H₂O), the double arrow ⇌.
 
 ## Chapter 5 — Amount of substance and concentration
 
-Terms: mole, molar mass, concentration, solute, solvent, dilution.
+Terms: mole, relative atomic mass (the periodic-table number, isotope-averaged), molar mass, concentration, solute, solvent, dilution.
 Notation: mol, g/mol, mol/L, mmol/L, µmol/L, nmol/L, prefixes milli/micro/nano,
 scientific notation refresher (10⁻³ etc.), C₁V₁ = C₂V₂, mg/dL.
 

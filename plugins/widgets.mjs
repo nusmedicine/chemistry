@@ -328,9 +328,35 @@ const partition = {
   },
 };
 
+const profile = {
+  name: 'chem-profile',
+  doc: 'Energy-profile explorer: reaction ΔG and the activation barrier on independent sliders, with a catalyst toggle that lowers the barrier and leaves ΔG untouched. Reports the share of collisions carrying enough energy, never a rate or a timescale.',
+  arg: { type: String, doc: 'Optional label for the reaction.' },
+  options: {
+    dg: { type: String, doc: 'Starting ΔG in kJ/mol (default −100).' },
+    ea: { type: String, doc: 'Starting barrier in kJ/mol (default 75).' },
+    min: { type: String, doc: 'Lowest barrier on the slider (default 5).' },
+    max: { type: String, doc: 'Highest barrier on the slider (default 160).' },
+  },
+  run(data) {
+    const classes = [
+      'chem-widget',
+      'chem-profile',
+      token('label', data.arg ?? ''),
+      token('dg', data.options?.dg ?? '-100'),
+      token('ea', data.options?.ea ?? '75'),
+      token('min', data.options?.min ?? '5'),
+      token('max', data.options?.max ?? '160'),
+    ];
+    const fallback =
+      '<p>Interactive energy-profile explorer — with JavaScript off, the two profile figures above carry the same argument: the barrier sets how many collisions get over, and a catalyst lowers it without moving ΔG.</p>';
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile],
 };
 
 export default plugin;

@@ -168,6 +168,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-roadmap}` | Part roadmap (arg = part number, 1–3): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 | `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs plus a spin toggle; the fourth substituent stays highlighted in every tab; second SDF record pre-aligned at build time onto three substituent anchors; camera pivots on the chiral centre | Ch 12 |
+| `{chem-profile}` | Energy-profile explorer: ΔG and the activation barrier on independent sliders, catalyst toggle lowering the barrier with ΔG untouched (uncatalysed curve kept as a dashed ghost). Reports the Maxwell–Boltzmann share of collisions carrying enough energy, exp(−Ea/RT); quotes no rate, timescale or speed-up factor, because a profile does not fix one | Ch 7 |
 | `{chem-partition}` | Ion-trapping explorer: one population of molecules across a membrane between two equal-volume compartments, only the uncharged form crossing; one compartment's pH on the slider, per-side uncharged share ("1 in 7900 uncharged") and the steady-state concentration ratio | Ch 19 |
 | `{chem-zwitterion}` | Two-group ionisation explorer in the ionisation-explorer idiom: three pools (cation ⇌ zwitterion ⇌ anion) with molecules migrating as pH slides, group badges with per-group percentages, average net charge; the doubly-neutral form (~1 in 10⁷) is deliberately omitted | Ch 13 |
 
@@ -282,14 +283,22 @@ reused tabs restore old slider/form state, which can look like a bug.
    promises were cashed; the three widget candidates below; then the PRD's
    M5 items — question bank, clinical verification of every anchor number,
    figure polish, external review.
-3. **Widget candidates identified in the August 2026 review**, ranked:
-   an energy-profile explorer for ch 7 (independent ΔG and barrier sliders
-   plus a catalyst toggle, targeting the downhill-means-fast misconception;
-   a working mockup was built and approved in that session); a steady-state
-   vs equilibrium tank for ch 17; a click-a-vertex implicit-hydrogen drill
-   for ch 10, reusing the `chem-groupspot` machinery. Rejected as
-   duplicative: a Kd slider for ch 18, a 3D before-and-after for ch 14, an
-   equation balancer for ch 4.
+3. **Widget candidates from the August 2026 review.** The ch 7
+   energy-profile explorer is **built** (`{chem-profile}`). Still open, in
+   order: a steady-state vs equilibrium tank for ch 17; a click-a-vertex
+   implicit-hydrogen drill for ch 10, reusing the `chem-groupspot`
+   machinery. Rejected as duplicative: a Kd slider for ch 18, a 3D
+   before-and-after for ch 14, an equation balancer for ch 4.
+- **A profile cannot give a rate, and no widget may imply otherwise.**
+  Building `{chem-profile}` turned up a real hazard: the first draft
+  labelled barrier heights with timescales ("years at body temperature"),
+  which fails an Arrhenius check by orders of magnitude, and the proposed
+  repair (a speed-up factor from exp(ΔEa/RT)) was also wrong, since that
+  cancellation needs matched pre-exponential factors and a catalyst opens a
+  different route. Only exp(−Ea/RT), the share of collisions carrying
+  enough energy, follows from a profile alone. Ch 7 now teaches that share
+  and the kJ/mol unit (moved forward from ch 9); the widget states its own
+  limit on its face. Keep both rules if the widget is ever extended.
    The deferred roadmap ideas (per-chapter MCQ progress on roadmaps, an
    end-of-part concept web, a book-wide "threads" map) become live once
    the text is stable.

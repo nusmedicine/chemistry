@@ -42,7 +42,9 @@ The spark is needed because no reaction goes straight downhill. Partway between 
 The route from glucose to CO₂ climbs before it drops. ΔG measures start against finish, while the activation energy is the hump in between, and ΔG does not see it.
 :::
 
-Collisions supply that energy. Molecules are in constant motion, and they collide constantly, but most collisions are too gentle to change anything. Only a collision carrying at least the activation energy pushes the colliding molecules over the hump, and the rest bounce apart unchanged. How often such crossings happen is the reaction's **rate**: the amount of reactant becoming product per second.
+Collisions supply that energy. Molecules are in constant motion, and they collide constantly, but most collisions are too gentle to change anything. Only a collision carrying at least the activation energy pushes the colliding molecules over the hump, and the rest bounce apart unchanged.
+
+Energies of this size are quoted in **kilojoules per mole** (kJ/mol), and the share of collisions able to clear a barrier collapses as the barrier grows. At body temperature about one collision in two thousand carries 20 kJ/mol, while a barrier of 75 kJ/mol is cleared by roughly one in 4 × 10¹². How often such crossings happen is the reaction's **rate**, the amount of reactant becoming product per second, and it depends on that share as well as on how often the molecules meet and how they are turned when they do.
 
 Burning sugar has a high activation energy, and at room temperature almost no collision in the bowl covers it, so a steeply downhill reaction runs at no measurable rate. A flame changes the arithmetic locally: it heats one patch of sugar until collisions there do clear the barrier, and the energy those first reactions release heats the next patch. After ignition the burning supplies its own activation energy, which is why fires spread.
 
@@ -60,6 +62,13 @@ A catalyst offers the same drop over a lower pass. Start and finish are untouche
 :::
 
 A catalyst changes the route, never the destination. Reactants and products sit at the same energies as before, so ΔG is untouched, and so is the equilibrium, because *K* is a property of start and finish, not of the path between. The lowered barrier is lower from both sides: forward and reverse reactions speed up by the same factor, so equilibrium arrives sooner and sits where it always did.
+
+The two quantities move independently, and the explorer below separates them. Drag the drop and the collision share holds still. Drag the barrier and the drop holds still. Tick the catalyst and the barrier falls while the ΔG measure stays exactly where it was:
+
+:::{chem-profile}
+:dg: -100
+:ea: 75
+:::
 
 The body's catalysts are **enzymes**: proteins, each shaped to catalyse one particular reaction and little else. The speed-ups are enormous, turning years into milliseconds, and the selectivity is what turns speed into control. A cell holds hundreds of possible downhill reactions, nearly all of them stalled behind their barriers. Which ones run, and how fast, is decided by which enzymes are present and active: glucose keeps for years in a jar, while the same glucose entering a cell is dismantled within seconds, one enzyme-guided step at a time. The dismantling was energetically allowed all along, and enzymes settle when it happens.
 

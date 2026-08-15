@@ -66,9 +66,15 @@ Notation: K, square brackets [A] for concentration in expressions.
 
 Terms: ΔG (Gibbs energy change), spontaneous (energetically allowed),
 activation energy, rate (of reaction), catalyst, catalase, enzyme,
-coupled reactions, ATP/ADP.
-Notation: ΔG sign convention, reaction profile (energy against progress of
-reaction, with the barrier as a hump between reactant and product levels).
+coupled reactions, ATP/ADP, kilojoule per mole as the unit of reaction
+energies and barriers (moved forward from ch 9, which used to introduce kJ
+first), the share of collisions carrying at least the activation energy
+(quoted at body temperature, collapsing as the barrier grows; rate depends
+on that share as well as on how often molecules meet and how they are
+oriented, so a profile fixes the share and not the speed).
+Notation: ΔG sign convention, kJ/mol, reaction profile (energy against
+progress of reaction, with the barrier as a hump between reactant and
+product levels).
 
 ## Chapter 8 — Acids, bases, and buffers
 
@@ -82,7 +88,7 @@ BH⁺ shorthand.
 
 Terms: oxidation, reduction, redox, oxidising agent, reducing agent,
 the carbon oxidation ladder (H-loss/O-gain shortcut),
-kilojoule, electron carrier, NAD⁺/NADH, FAD (named), redox couple,
+electron carrier, NAD⁺/NADH, FAD (named), redox couple,
 electron transport chain (named), final electron acceptor.
 Notation: e⁻ (a bare electron in a half-equation), kJ.
 

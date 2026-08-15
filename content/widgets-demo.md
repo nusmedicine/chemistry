@@ -45,6 +45,21 @@ charge.
 :base: 9.7
 :::
 
+## Energy profile explorer
+
+Reaction ΔG and the activation barrier on independent sliders: move one and the
+other readout holds still. The catalyst tick lowers the barrier and keeps the
+uncatalysed curve as a dashed ghost, so the unchanged start and end levels stay
+visible. The barrier readout gives the Maxwell–Boltzmann share of collisions
+carrying enough energy, which the barrier and temperature fix on their own; no
+rate, timescale or speed-up factor is quoted, because a profile does not fix
+one.
+
+:::{chem-profile}
+:dg: -100
+:ea: 75
+:::
+
 ## Ion trapping explorer
 
 One population of molecules shared between two compartments of equal volume,

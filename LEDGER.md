@@ -39,7 +39,8 @@ identity), bond lines (O=O, N≡N), δ+ / δ−, ΔEN.
 Terms: lone pair, tetrahedron/tetrahedral, bent, pyramid, bond angle, polar
 molecule, hydrogen bond, dispersion forces, van der Waals forces, like
 dissolves like, hydrophobic, hydrophilic, hydrophobic effect, amphipathic,
-micelle, physical change (boiling/melting/dissolving leave molecules intact).
+micelle, bilayer (two back-to-back amphipathic sheets; oily interior),
+physical change (boiling/melting/dissolving leave molecules intact).
 Notation: degree angles (109.5°), dashed H-bond lines in figures.
 
 ## Chapter 4 — Chemical reactions

@@ -40,11 +40,22 @@ if (-not (Test-Path (Join-Path $root '_build\html\index.html'))) {
 if ($Subpath) {
   # Serve a folder whose 'chemistry' entry is a junction to the build, so the
   # site answers at /chemistry/ exactly as on GitHub Pages.
-  $serveDir = Join-Path $env:LOCALAPPDATA 'book-chem\subpath'
+  # _build is itself a junction on this machine (Dropbox), so link to the
+  # physical build directory. The link lives under %TEMP%: junctions created
+  # directly under %LOCALAPPDATA%\book-chem* did not resolve here (Node and
+  # cmd both saw ENOENT through them), while %TEMP% works. Created with
+  # mklink and removed with rmdir, which never recurses into the target.
+  $buildItem = Get-Item (Join-Path $root '_build')
+  $buildDir = if ($buildItem.LinkType -eq 'Junction') { [string]$buildItem.Target } else { $buildItem.FullName }
+  $htmlDir = Join-Path $buildDir 'html'
+  $serveDir = Join-Path $env:TEMP 'book-chem-subpath'
   New-Item -ItemType Directory -Force $serveDir | Out-Null
   $link = Join-Path $serveDir 'chemistry'
-  if (-not (Test-Path $link)) {
-    New-Item -ItemType Junction -Path $link -Target (Resolve-Path (Join-Path $root '_build\html')) | Out-Null
+  if (Test-Path $link) { cmd /c rmdir "$link" }
+  cmd /c mklink /J "$link" "$htmlDir" | Out-Null
+  if (-not (Test-Path (Join-Path $link 'index.html'))) {
+    Write-Host "Could not link $link to $htmlDir." -ForegroundColor Red
+    exit 1
   }
   $url = "http://localhost:$Port/chemistry/"
 } else {

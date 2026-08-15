@@ -1,14 +1,7 @@
 # Functional groups
 
 :::{chem-bridge} chapter 10
-Skeletal drawings made the hydrogens silent, so what stays visible — an OH here, a C=O there, a nitrogen in the chain — is exactly where the chemistry happens. Those visible parts have names, about ten of them, and each name comes with behaviour attached.
-:::
-
-A single two-carbon skeleton can be a fuel, a drink, a poison or a food flavouring. As bare ethane it heats homes. Add one oxygen and it is ethanol, the alcohol in every drink. Take two hydrogens back and it is acetaldehyde, the molecule behind the hangover. Add one more oxygen and it is acetic acid, the sharpness of vinegar. The skeleton never changed; the small cluster of atoms bolted to it did, and that cluster decides what the molecule is.
-
-:::{figure} figures/two-carbon-family.svg
-:alt: Four skeletal structures on the same two-carbon skeleton: ethane with no group, ethanol with a highlighted OH, acetaldehyde with a highlighted C double bond O at the chain end, and acetic acid with a highlighted carboxyl group.
-One skeleton, four substances. The highlighted atoms are the functional group; everything else is scaffold.
+Skeletal drawings made the hydrogens silent, so what stays visible — an OH here, a C=O there, a nitrogen in the chain — is exactly where the chemistry happens. Those visible clusters are the functional groups: about ten names, each with behaviour attached, and they are the subject of this chapter.
 :::
 
 ## Learning objectives
@@ -21,6 +14,13 @@ By the end of this chapter you can:
 4. Read the groups in real drugs and biomolecules.
 
 ## Same group, same behaviour
+
+A single two-carbon skeleton can be a fuel, a drink, a poison or a food flavouring. As bare ethane it heats homes. Add one oxygen and it is ethanol, the alcohol in every drink. Take two hydrogens back and it is acetaldehyde, the molecule behind the hangover. Add one more oxygen and it is acetic acid, the sharpness of vinegar. The skeleton never changed; the small cluster of atoms bolted to it did, and that cluster decides what the molecule is.
+
+:::{figure} figures/two-carbon-family.svg
+:alt: Four skeletal structures on the same two-carbon skeleton: ethane with no group, ethanol with a highlighted OH, acetaldehyde with a highlighted C double bond O at the chain end, and acetic acid with a highlighted carboxyl group.
+One skeleton, four substances. The highlighted atoms are the functional group; everything else is scaffold.
+:::
 
 A **functional group** is a small cluster of atoms, attached to a carbon skeleton, that does the molecule's chemistry. The skeleton sets size and shape; the groups set behaviour.
 
@@ -51,6 +51,21 @@ Nitrogen bonded into a skeleton with its spare electron pair showing is an **ami
 An SH in place of the OH makes a **thiol**, hydroxyl's sulfur cousin — a modest group with a strong smell. Ethanethiol is the stench deliberately added to LPG so that a leak can be smelt at once. Two thiols can also bond sulfur-to-sulfur, and Part III uses that bond to staple proteins into shape.
 
 Phosphorus in a cage of oxygens is the **phosphate** group. It is negatively charged at body pH, and the charge does the work: it keeps molecules locked inside cells and makes backbones repel each other. Phosphate links the units of DNA, and it is the group transferred from ATP when energy coupling is done chemically.
+
+## The ten groups at a glance
+
+| Group | On paper | One-line behaviour |
+| --- | --- | --- |
+| hydroxyl | OH on carbon | hydrogen-bonds; pulls a molecule towards water |
+| ether | C–O–C | quiet link; no proton to donate |
+| aldehyde | C=O at a chain end | reactive centre |
+| ketone | C=O mid-chain | reactive centre |
+| carboxyl | C=O and OH on one carbon | the acid: donates its proton |
+| ester | C=O beside O–C | a link water can split; small ones smell of fruit |
+| amine | N with its spare pair showing | the base: collects protons |
+| amide | N beside an intact C=O | no base; rigid, stable link |
+| thiol | SH on carbon | can pair sulfur-to-sulfur |
+| phosphate | P in a cage of oxygens | charged at body pH; links backbones |
 
 ## Water or fat
 

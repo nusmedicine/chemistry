@@ -69,15 +69,15 @@ The taking kind, **endothermic**, absorbs energy from the surroundings. An insta
 
 ## Some reactions run in both directions
 
-The stove's burn is one-way for all practical purposes, since nothing on Earth reassembles exhaust into cooking gas. But many reactions are genuinely two-way: their products can react to re-form the reactants, in the same container, at the same time. CO₂ dissolving into water is one, because dissolved CO₂ also escapes back out of solution, both directions running at once in every fizzy drink.
+The stove's burn is one-way for all practical purposes, since nothing on Earth reassembles exhaust into cooking gas. But many reactions are genuinely two-way, or **reversible**: their products can react to re-form the reactants, in the same container, at the same time. In a fizzy drink, some of the dissolved CO₂ reacts with water to make carbonic acid, H₂CO₃, and carbonic acid falls apart again into CO₂ and water, both directions running at once in the same glass.
 
-Chemists mark a two-way reaction with a double arrow:
+Chemists mark a reversible reaction with a double arrow:
 
 $$
-\mathrm{CO_2 + H_2O \rightleftharpoons\ dissolved\ CO_2}
+\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3}
 $$
 
-⇌ is a statement that *both* directions happen. Where such a mixture settles, and what pushes it around, is the subject of the equilibrium chapter, and the ⇌ arrow appears in nearly everything after it.
+⇌ is a statement that *both* directions happen, and it serves for two-way physical changes too, such as the same CO₂ dissolving into the drink and escaping from it. Where such a mixture settles, and what pushes it around, is the subject of the equilibrium chapter, and the ⇌ arrow appears in nearly everything after it.
 
 ## Where this leads
 
@@ -123,9 +123,9 @@ Which of these is a chemical reaction?
 :::
 
 :::{chem-mcq}
-The double arrow in "CO₂ + H₂O ⇌ dissolved CO₂" means:
+The double arrow in "CO₂ + H₂O ⇌ H₂CO₃" means:
 - the reaction goes either way, one direction at a time || Both directions run together, continuously. The mixture does not take turns.
-* both directions happen in the same container at once || Two-way traffic: dissolving and escaping run simultaneously, in the same glass.
+* both directions happen in the same container at once || Two-way traffic: carbonic acid forms and falls apart simultaneously, in the same glass.
 - chemists are unsure which direction is correct || The double arrow is a statement of fact about the reaction, not of doubt.
 - the reaction has finished and nothing more happens || Finished would mean nothing happening, and ⇌ means plenty is happening in both directions.
 :::

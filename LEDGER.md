@@ -47,7 +47,8 @@ Notation: degree angles (109.5°), dashed H-bond lines in figures.
 
 Terms: chemical reaction, reactant, product, conservation of atoms, chemical
 equation, coefficient (vs subscript), balanced equation, exothermic,
-endothermic, reversible reaction.
+endothermic, reversible reaction (also "two-way"), carbonic acid (H₂CO₃,
+named as the reversible example; its acid chemistry waits for ch 8).
 Notation: the reaction arrow →, coefficients (2 H₂O), the double arrow ⇌.
 
 ## Chapter 5 — Amount of substance and concentration

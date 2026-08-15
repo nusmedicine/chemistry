@@ -48,4 +48,5 @@ project:
 site:
   template: book-theme
   options:
+    style: ./styles/custom.css
     logo_text: Chemistry Foundations for Medicine

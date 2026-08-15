@@ -1,0 +1,205 @@
+/* Chemistry Foundations for Medicine — site styling.
+ *
+ * Wired in via `site.options.style` in myst.yml; mystmd compiles this and
+ * serves it as /myst-theme.css (correctly prefixed under the /chemistry
+ * subpath on GitHub Pages), linked from every page.
+ *
+ * WHY THIS EXISTS: MyST's book-theme is deliberately minimal Tailwind. The
+ * widgets in interactive/src/ already carry a considered palette, so without
+ * this the interactive parts look more designed than the prose around them.
+ * The palette below deliberately mirrors the widgets' own custom properties
+ * (slate ink, blue accent, amber warm) so page and widget read as one system.
+ *
+ * TARGETING NOTES (learned the hard way — do not "simplify" these):
+ *   - There is NO .prose wrapper. Body content is `article.content`, and its
+ *     children (p, h2, table…) carry no classes of their own.
+ *   - The theme's structural hooks are the `myst-*` classes; they are stable.
+ *   - In the sidebar, a PART header is `div.myst-toc-item` and a CHAPTER link
+ *     is `a.myst-toc-item`. That is the only thing separating them.
+ *   - Tailwind utilities are single-class specificity, so `article.content h2`
+ *     (0,1,2) wins for most properties; !important is used only where the
+ *     theme sets a colour utility directly on the element.
+ *   - Widgets live in shadow DOM and are immune to all of this, by design.
+ *   - The page layout is already centred by the theme's `article-grid`
+ *     (measured: body column 364–997 in a 1440 viewport). Deliberately not
+ *     overridden.
+ */
+
+:root {
+  --ink: #0f172a;
+  --ink-soft: #475569;
+  --ink-faint: #64748b;
+  --surface: #ffffff;
+  --raised: #f8fafc;
+  --rule: #e2e8f0;
+  --accent: #2563eb;
+  --accent-ink: #1d4ed8;
+  --accent-wash: #eff6ff;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+html.dark {
+  --ink: #e7e5e4;
+  --ink-soft: #d6d3d1;
+  --ink-faint: #a8a29e;
+  --surface: #1c1917;
+  --raised: #292524;
+  --rule: #44403c;
+  --accent: #60a5fa;
+  --accent-ink: #93c5fd;
+  --accent-wash: #1e293b;
+}
+
+/* ---------------------------------------------------------------- body type */
+
+article.content {
+  font-family: var(--sans);
+  font-size: 1.06rem;
+  line-height: 1.68;
+  color: var(--ink);
+  letter-spacing: -0.003em;
+}
+article.content p { margin-block: 1.05em; }
+
+/* Headings separate by weight and space, not size alone, so a chapter does
+   not read as one flat column. */
+article.content h1, h1.myst-fm-block-title {
+  font-weight: 800;
+  letter-spacing: -0.028em;
+  line-height: 1.12;
+}
+article.content h2 {
+  font-size: 1.5em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-top: 2.5em;
+  padding-top: 1.2em;
+  border-top: 1px solid var(--rule);
+}
+article.content h3 {
+  font-size: 1.14em;
+  font-weight: 650;
+  margin-top: 1.9em;
+  color: var(--ink);
+}
+/* Member sections of a run (the ### under a family heading) get a quiet
+   accent tick, so the hierarchy is visible while scrolling. */
+article.content h3::before {
+  content: "";
+  display: inline-block;
+  width: 3px;
+  height: 0.85em;
+  margin-right: 0.5em;
+  vertical-align: -0.08em;
+  background: var(--accent);
+  border-radius: 2px;
+}
+article.content h2 + p, article.content h3 + p { margin-top: 0.55em; }
+
+article.content a:not(.myst-toc-item) {
+  color: var(--accent) !important;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+}
+article.content a:not(.myst-toc-item):hover {
+  border-bottom-color: var(--accent);
+  background: var(--accent-wash);
+}
+
+/* Bold carries every term definition in this book, so give it real weight. */
+article.content strong { font-weight: 650; color: var(--ink); }
+
+article.content ul, article.content ol { margin-block: 1em; }
+article.content li { margin-block: 0.35em; }
+article.content li::marker { color: var(--accent); }
+
+/* ------------------------------------------------------------------ tables */
+/* Tables are load-bearing here (the organiser tables), so they read as cards
+   rather than as loose text. */
+
+article.content table {
+  font-size: 0.92rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  overflow: hidden;
+}
+article.content thead th {
+  background: var(--raised);
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.86rem;
+  letter-spacing: 0.01em;
+  color: var(--ink-soft);
+  padding: 0.6em 0.8em;
+}
+article.content tbody td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.55em 0.8em;
+  vertical-align: top;
+}
+article.content tbody tr:last-child td { border-bottom: 0; }
+article.content tbody tr:hover td { background: var(--accent-wash); }
+
+/* ------------------------------------------------------- admonitions, figures */
+/* Matched to the widget cards: same radius, same border treatment. */
+
+.myst-admonition {
+  border-radius: 8px !important;
+  border: 1px solid var(--rule) !important;
+  border-left: 3px solid var(--accent) !important;
+  box-shadow: none !important;
+  background: var(--raised) !important;
+}
+.myst-admonition-header {
+  background: transparent !important;
+  color: var(--accent-ink) !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+}
+.myst-admonition-header-icon { color: var(--accent) !important; }
+
+figcaption, article.content figcaption {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ink-faint);
+  border-left: 2px solid var(--rule);
+  padding-left: 0.75em;
+}
+
+/* ------------------------------------------------------------------- chrome */
+
+.myst-top-nav {
+  background: color-mix(in srgb, var(--surface) 85%, transparent) !important;
+  border-bottom: 1px solid var(--rule);
+  box-shadow: none !important;
+}
+
+/* Sidebar: parts as quiet labels, chapters as the scannable list. */
+div.myst-toc-item {
+  font-size: 0.72rem !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-faint) !important;
+  margin-top: 1.15rem;
+}
+a.myst-toc-item {
+  font-size: 0.875rem;
+  line-height: 1.45;
+  border-radius: 6px;
+  color: var(--ink-soft) !important;
+  transition: background 120ms, color 120ms;
+}
+a.myst-toc-item:hover {
+  background: var(--accent-wash);
+  color: var(--accent-ink) !important;
+}
+a.myst-toc-item-exact {
+  background: var(--accent) !important;
+  color: #fff !important;
+  font-weight: 600;
+}
+html.dark a.myst-toc-item-exact { color: #0f172a !important; }

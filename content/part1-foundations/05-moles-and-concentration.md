@@ -1,10 +1,8 @@
 # Amount of substance and concentration
 
 :::{chem-bridge} chapter 4
-Chemical equations count in molecules — two of these give one of those. A real flask holds far too many to count one at a time; chemistry needs a unit that counts in bulk.
+Chemical equations count in molecules — two of these give one of those. A real flask holds far too many to count one at a time; chemistry needs a unit that counts in bulk. That unit is the mole, and this chapter builds it into the concentrations on every blood report.
 :::
-
-A glucose meter reads 5.5. The unit it never prints is **mmol/L**, and behind the unit is a count: about 3 × 10²¹ glucose molecules in every litre of blood. Counting molecules by weighing them is what the mole does, and nearly every number on a blood report is such a count per litre.
 
 ## Learning objectives
 
@@ -92,7 +90,7 @@ Blood is a solution, and its solutes sit at very different concentrations — sp
 A litre of blood, counted. Most working solutes sit in the mmol/L band — which is why laboratories report in it — while hydrogen ions sit five orders below sodium.
 :::
 
-Sodium at 140 mmol/L, glucose around 5, calcium 2.4: the mmol/L band is where most of the body's solutes live, so **mmol/L is the working unit of every blood report in Singapore**. Converting is a factor of a thousand each way: 0.005 mol/L = 5 mmol/L = 5000 µmol/L.
+Sodium at 140 mmol/L, glucose around 5, calcium 2.4: the mmol/L band is where most of the body's solutes live, so **mmol/L is the working unit of every blood report in Singapore**. A glucose meter that reads 5.5 is reporting 5.5 mmol/L without printing the unit — a count of about 3 × 10²¹ molecules in every litre of blood. Converting is a factor of a thousand each way: 0.005 mol/L = 5 mmol/L = 5000 µmol/L.
 
 Hydrogen ions sit at a lonely 40 *nano*moles per litre, five orders below sodium. A concentration that small gets a scale of its own later in the part.
 
@@ -127,17 +125,17 @@ The same conversion makes a glucose meter reading tangible: 5.5 mmol/L × 180 mg
 
 :::{chem-mcq}
 18 g of water and 18 g of glucose sit side by side. Which contains more molecules?
-* the water — its molecules are lighter, so 18 g holds more of them || 18 g is a full mole of water (6 × 10²³ molecules) but only a tenth of a mole of glucose.
 - the glucose — bigger molecules mean more substance || Bigger molecules mean *fewer* per gram; size and count pull in opposite directions.
+* the water — lighter molecules, so more of them || 18 g is a full mole of water (6 × 10²³ molecules) but only a tenth of a mole of glucose.
 - equal numbers, since the masses are equal || Equal mass only means equal count when the molecules weigh the same — these differ ten-fold.
-- it cannot be determined without knowing the volumes || Counting molecules in a solid or liquid needs mass and molar mass, not volume.
+- undecidable without knowing the two volumes || Counting molecules in a solid or liquid needs mass and molar mass, not volume.
 :::
 
 :::{chem-mcq}
 Glucose's molar mass is 180 g/mol. How many moles are in 45 g of glucose?
-* 0.25 mol || 45 g is a quarter of one mole's worth: 45 ÷ 180 = 0.25.
 - 4 mol || That divides the numbers upside down (180 ÷ 45). 45 g cannot hold four moles when one mole weighs 180 g.
 - 8100 mol || Multiplying instead of dividing — the units come out as g²/mol, which is not a count.
+* 0.25 mol || 45 g is a quarter of one mole's worth: 45 ÷ 180 = 0.25.
 - 0.25 g || Grams measure mass; moles were the question. The number is right but the unit undoes it.
 :::
 
@@ -151,10 +149,10 @@ You top up 100 mL of a 20 mmol/L solution with water to a final 400 mL. Afterwar
 
 :::{chem-mcq}
 One paracetamol tablet contains 500 mg of the drug, and paracetamol's molar mass is about 150 g/mol. In the counting unit, one tablet holds roughly:
-* 3.3 mmol || 500 mg ÷ 150 mg/mmol ≈ 3.3 mmol — a count of molecules, not a mass.
 - 0.3 mmol || That divides the numbers upside down (150 ÷ 500). 500 mg is several times 150 mg, so it must be several mmol.
 - 75 000 mmol || Multiplying mass by molar mass compounds the units instead of cancelling them.
 - 3.3 mol || A mole of paracetamol would weigh 150 g — three hundred tablets' worth. The prefix matters.
+* 3.3 mmol || 500 mg ÷ 150 mg/mmol ≈ 3.3 mmol — a count of molecules, not a mass.
 :::
 
 :::{chem-mcq}

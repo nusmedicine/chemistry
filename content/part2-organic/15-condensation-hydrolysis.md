@@ -22,6 +22,16 @@ Splitting a link with water is **hydrolysis**. The reverse reaction builds the l
 
 A **polymer** is a large molecule made by repeating the join: many copies of a small unit, the **monomer**, condensed into a chain. Starch is glucose rings condensed through acetal links. Protein is amino acids condensed through amide links. Fat is not a chain, but its three links form and break the same way.
 
+Five links carry the pattern through biology. The acetal was the carbonyl chapter's, and the sections that follow take the other four in turn:
+
+| Link | Condensed from | Hydrolysis gives back | Where it appears |
+| --- | --- | --- | --- |
+| ester | carboxyl + hydroxyl | the acid and the alcohol | fats, aspirin |
+| amide (peptide bond) | carboxyl + amine | the acid and the amine | proteins, paracetamol |
+| acetal | hemiacetal + hydroxyl | the carbonyl and two alcohols | starch, lactose |
+| phosphoester | phosphate + hydroxyl | the phosphate and the alcohol | DNA backbone |
+| anhydride | phosphate + phosphate | the two phosphates | ATP |
+
 ## The ester link
 
 Warm vinegar's acid with drinking alcohol and a trace of strong acid as catalyst, and the mixture begins to smell of pear drops. Acetic acid's carboxyl has condensed with ethanol's hydroxyl to give ethyl acetate plus water.
@@ -35,7 +45,7 @@ The joining is carbonyl chemistry with a swap at the end. The alcohol's oxygen b
 
 Body fat repeats the link three times over. **Glycerol**, a three-carbon skeleton with a hydroxyl on each carbon, condenses with three **fatty acids** (long hydrocarbon chains ending in a carboxyl) to give a **triglyceride**: one molecule, three ester links. Digesting fat means hydrolysing all three, and the glycerol and fatty acids are absorbed separately.
 
-## The peptide bond
+## The amide link and the peptide bond
 
 An amine makes the swap too. Its nitrogen bonds to the carboxyl carbon, the OH leaves as water, and the product is the amide: nitrogen beside an intact C=O, rigid, stable, and no base.
 
@@ -75,15 +85,7 @@ The anhydrides are the working links. At body pH every phosphate is negatively c
 
 The phosphoester builds backbones. In DNA, each phosphate forms ester links to two different sugars, bridging them, and that sugar–phosphate–sugar alternation repeated millions of times is the strand's backbone.
 
-## The links at a glance
-
-| Link | Condensed from | Hydrolysis gives back | Where it appears |
-| --- | --- | --- | --- |
-| ester | carboxyl + hydroxyl | the acid and the alcohol | fats, aspirin |
-| amide (peptide bond) | carboxyl + amine | the acid and the amine | proteins, paracetamol |
-| acetal | hemiacetal + hydroxyl | the carbonyl and two alcohols | starch, lactose |
-| phosphoester | phosphate + hydroxyl | the phosphate and the alcohol | DNA backbone |
-| anhydride | phosphate + phosphate | the two phosphates | ATP |
+## Reading the links in a molecule
 
 ::::{note} Worked example: a sweetener's links
 **Aspartame, the sweetener in many diet soft drinks, is two amino acids joined by a peptide bond, with a methyl group condensed onto the free carboxyl as an ester. What is left of it after digestion?**

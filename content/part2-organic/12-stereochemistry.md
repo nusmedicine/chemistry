@@ -1,10 +1,8 @@
 # Isomerism and stereochemistry
 
 :::{chem-bridge} chapter 11
-A molecule reads as a skeleton plus its groups. But two molecules can share a formula — even share every group — and still be different substances. The differences come in grades, and the subtlest grade separates molecules identical in everything except handedness: different only as a left hand differs from a right.
+A molecule reads as a skeleton plus its groups. But two molecules can share a formula — even share every group — and still be different substances. The ways that happens, down to the subtlest — two molecules different only as a left hand differs from a right — are the subject of this chapter.
 :::
-
-Spearmint leaves and caraway seeds owe their smells to the same molecule, carvone. The two plants build mirror-image copies of it, and your nose tells the copies apart instantly. Nothing in a formula distinguishes them; your body does.
 
 ## Learning objectives
 
@@ -39,6 +37,8 @@ The kink in every cooking-oil chain is the cis form. Industrial partial hydrogen
 
 ## Chirality
 
+Spearmint leaves and caraway seeds owe their smells to the same molecule, carvone. The two plants build mirror-image copies of it, and your nose tells the copies apart instantly — yet nothing in any formula distinguishes them. The difference is of a third, subtler kind.
+
 Your two hands have the same parts, connected the same way, and no rotation will ever turn one into the other. Objects like that are **chiral**: different from their mirror image.
 
 A carbon becomes a **chiral centre** when its four attachments are all different. Swap any two and you get the mirror arrangement; with four different neighbours, no rotation can undo the swap. The two resulting molecules are **enantiomers**: a mirror-image pair with the same formula, the same connections, the same groups — and no way to superimpose one on the other.
@@ -69,6 +69,14 @@ A flat drawing can only assert the difference; rotating the real shapes shows it
 
 However the pair is turned, that highlighted mismatch survives. It cannot be rotated away — that is what chirality means.
 
+The three kinds of isomer, side by side:
+
+| Kind | What is shared | What differs | Example |
+| --- | --- | --- | --- |
+| structural isomers | the formula | the connections — different groups, different chemistry | ethanol and dimethyl ether |
+| cis and trans | formula and connections | which side of a locked C=C the chain continues on | the kinked and straight C18 acids |
+| enantiomers | formula, connections and groups | handedness only | the two alanines |
+
 ## Naming the two hands
 
 Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**; biology mostly keeps an older pair, **D** and **L**. The assignment rules won't be needed in this book — the labels only ever need reading. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your ribosomes use are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
@@ -79,17 +87,10 @@ An enzyme's pocket, built from L-amino acids, is itself a chiral object — a gl
 
 It is also why pharmacology cares. Half of all drugs are chiral, and the two forms can behave as differently as two unrelated compounds: one binds the target, the other may do nothing — or something else entirely.
 
-:::{figure} figures/thalidomide.svg
-:alt: The skeletal structure of thalidomide, two fused ring systems joined at a single highlighted carbon, which is the molecule's one chiral centre.
-Thalidomide. One chiral centre, two enantiomers — and the two had different biology.
-:::
-
-Thalidomide, sold in the late 1950s as a sedative for morning sickness, caused severe limb malformations in thousands of babies; evidence later suggested the two enantiomers differed, one sedative and one harmful to the fetus. The full story is harsher than the textbook version — in the body the two forms interconvert, so a single-enantiomer product would not have prevented the tragedy — but the episode rebuilt drug regulation, and testing each enantiomer separately is now standard.
-
 ## Where this leads
 
 - **Biology's raw materials are single-handed.** L-amino acids and D-sugars are fixed choices, and the structures of chapter 16 inherit them everywhere.
-- **Enantiomers are separate drugs.** Regulators treat a mirror-image pair as distinct compounds; chapter 18 looks at single-enantiomer medicines and why they are made.
+- **Enantiomers are separate drugs.** Thalidomide, sold in the 1950s for morning sickness, caused severe birth defects attributed to differing biology of its two enantiomers — the episode that rebuilt drug regulation. Regulators now treat a mirror-image pair as distinct compounds; chapter 18 looks at single-enantiomer medicines.
 - **Molecular recognition.** Chapter 17's receptor binding is intermolecular forces plus handedness.
 
 ## Check your understanding

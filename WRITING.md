@@ -34,6 +34,12 @@ pass the checklist at the bottom before it is committed.
   follows as its own paragraph and lands the concrete opening fact. No
   tour-guide narration ("Now that we have covered…", "In the last chapter we
   learned…") — the subject is the chemistry, never the reader or the book.
+  The bridge and the hook must read as one continuous opening: write the
+  bridge so its last sentence sets up the hook's first, not as a
+  self-contained slot filled before a restart. Vary the shape — at most half
+  the book's bridges may open with the word "Chapter", and "This chapter…"
+  as the subject of the bridge's final sentence is a pattern to break, not a
+  default.
 - **Chapter numbers live in exactly two places**: the bridge, and the "Why this
   matters" pointers. Everywhere else, refer to concepts by name — "dispersion
   forces add up", never "chapter 3's dispersion forces add up". A term defined
@@ -46,11 +52,17 @@ pass the checklist at the bottom before it is committed.
   paragraph is a legitimate emphasis tool.
 - Prose is the default. Bullet lists only for true enumerations (a set of named
   things), never to avoid writing connected paragraphs. No bolded lead-in phrases
-  on every bullet — with one sanctioned exception: the "Why this matters for
-  medicine" list closes each chapter as a bold-labelled enumeration, one item per
-  clinical application.
+  on every bullet — with one sanctioned exception: the "Where this leads" list
+  closes each chapter as a bold-labelled enumeration of **two to four** items,
+  one per clinical application. No lead-in sentence above the bullets (the old
+  "Three previews of later chapters:" is retired), and the bold labels vary in
+  shape — not every label an "AbstractNoun is AbstractNoun" equation.
 - Sentence-case headings ("Why buffers resist pH change"), no Title Case, no
-  "Topic: Clever Subtitle" colon constructions.
+  "Topic: Clever Subtitle" colon constructions. Most headings are plain
+  nominal ("Activation energy"); an aphoristic sentence-heading or a glossed
+  "Noun: gloss" heading is an accent — at most one of each per chapter, and
+  never a heading whose section is only a punchline (two sentences under an
+  aphorism is a paragraph, not a section).
 - Do not end sections by restating what the section said. End when the point is made.
 - Numbers with units beat adjectives: "arterial pH stays between 7.35 and 7.45",
   not "pH is tightly controlled".
@@ -65,7 +77,9 @@ pass the checklist at the bottom before it is committed.
   chapters later as running mascots.
 - Worked examples include the mistake a student would actually make and why it is
   wrong, not just the clean solution path. State the mistake factually; do not
-  editorialise about it ("the classic error" → "a common error is…").
+  editorialise about it ("the classic error"), and do not settle into one fixed
+  formula — ten worked examples all opening "A common error is…" is a template,
+  not a register. Vary the wording chapter to chapter.
 
 ## Examples policy
 
@@ -176,6 +190,36 @@ cross-reference ("as chapter 2 described").
 - Reader-management phrases: "Remember that", "Keep in mind", "Notice that",
   "As you can see", "think of it as". Show the thing instead of instructing the
   reader to perceive it.
+- The balanced-antithesis semicolon as the default sentence ("Drawings can
+  only argue; rotation convinces."). The A;B mirror is an accent: at most once
+  per section, and semicolons overall at most about one per 300 words of
+  prose. MCQ feedback strings are plain single-clause sentences by default —
+  a semicolon or em-dash there is the exception, not the rhythm.
+- The drumroll colon: a colon introduces a list or a definition, never stages
+  a reveal ("…and the reason is a single feature: carbon forms four bonds").
+  If the sentence works with "is" or "because", write it that way.
+- Applause lines: "That is the whole X", "That settles the Y", verbless
+  fragments dropped as punchlines, chiasmus flourishes ("amines smell of
+  fish — the smell of fish is amines"). An ending that returns to the
+  chapter's opening hook is allowed in at most a third of chapters, and only
+  where the return adds information the opening could not carry.
+- The numeral-fragment template in captions and openers ("One skeleton, four
+  substances."; "Two consequences follow.") — each shape at most once per
+  chapter, never as the default caption voice.
+- MCQ distractor dismissals in the "X is not the Y." mould ("Size is not the
+  test", "Dissolution is not the point") — at most once per chapter; name
+  the actual mistake instead.
+- Agency personification as a running register: groups and molecules that
+  grip, grab, claim, announce, fumble, wear, spend, refuse, or cheat.
+  Literal chemical vocabulary is exempt (proton donor/acceptor, "donates a
+  proton"); the character voice is the tic. Same law as transactional
+  metaphors: one is a tic, a family is a voice.
+- Pet words spreading across chapters: "run" as the universal verb, "carry"
+  as the universal possession, "exactly this/that", "the trick", the
+  managed/management metaphor. Grep the book before letting a chapter lean
+  on a word the last three chapters already leaned on.
+- Verbatim sentence reuse: no sentence — aphorisms included — appears
+  word-for-word in two chapters.
 
 ## The ledger sweep (curse-of-knowledge defence)
 
@@ -203,3 +247,12 @@ chemical reaction is".
 7. British spelling pass (ionise, -ise verbs, colour, oesophagus).
 8. Ledger sweep: every term and notation either appears in an earlier chapter's
    LEDGER.md entry or is introduced here and added to the ledger.
+9. Punctuation-density count on the diff: semicolons above ~1 per 300 words or
+   em-dashes above ~1 per page (MCQ feedback included) mean a rewrite pass,
+   not a trim.
+10. Furniture check: the bridge flows into the hook; the closing list is 2–4
+    varied bullets directly under "Where this leads" with no lead-in sentence;
+    no retired formulas ("Three previews of later chapters:", "A common error
+    is…" as the every-time opener).
+
+The `/prose-sweep` skill automates the greps and counts for steps 2, 9, and 10.

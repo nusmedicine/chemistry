@@ -8,7 +8,7 @@ This chapter is a placeholder — content arrives in a later milestone. See the 
 
 *To be written.*
 
-## Why this matters for medicine
+## Where this leads
 
 *To be written.*
 

@@ -59,7 +59,7 @@ By the end of the book a student can:
 
 ## 6. Pedagogical requirements
 
-- **Biomedical anchoring:** every chapter opens with a brief factual hook and ends with a "Why this matters for medicine" section. Examples default to everyday physiology and homeostasis; drug examples use household names only (see WRITING.md examples policy).
+- **Biomedical anchoring:** every chapter opens with a brief factual hook and ends with a "Where this leads" section. Examples default to everyday physiology and homeostasis; drug examples use household names only (see WRITING.md examples policy).
 - **Learning objectives:** listed at the top of each chapter; content maps to them.
 - **Progressive build:** strict dependency ordering; later chapters may assume earlier ones but never forward-reference.
 - **Worked examples** for every quantitative skill (concentrations, pH, Henderson–Hasselbalch).

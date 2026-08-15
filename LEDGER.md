@@ -163,3 +163,10 @@ equilibrium, stable by rate), aspartame (worked example; amino acids not
 named). DNA backbone, penicillin's strained amide and prodrugs appear
 only as one-sentence anchors or Where-this-leads pointers.
 Notation: none new.
+
+## Part III roadmap page (00-bridge-roadmap)
+
+Same rule as the earlier roadmap pages: teaches nothing new. It may use
+anything Parts I–II taught; Part III ideas appear only as chapter titles
+or in plain words (binding without bonds, medicines read as molecules) —
+never as unexplained terms.

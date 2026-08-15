@@ -33,6 +33,7 @@ project:
         - file: content/part2-organic/15-condensation-hydrolysis.md
     - title: Part III — Bridge to biochemistry and pharmacology
       children:
+        - file: content/part3-bridge/00-bridge-roadmap.md
         - file: content/part3-bridge/16-biomolecules.md
         - file: content/part3-bridge/17-molecular-recognition.md
         - file: content/part3-bridge/18-drug-chemistry.md

@@ -85,6 +85,34 @@
         { from: 12, to: 14, note: "Chapter 14's sugar rings need chapter 12's handedness." },
       ],
     },
+    3: {
+      acts: [
+        {
+          label: 'Assembly',
+          cls: 'a1',
+          chapters: [
+            { n: 16, q: 'What do the pieces build?', t: 'The biomolecules', slug: 'biomolecules' },
+          ],
+        },
+        {
+          label: 'Recognition',
+          cls: 'a2',
+          chapters: [
+            { n: 17, q: 'How do molecules recognise each other?', t: 'Molecular recognition', slug: 'molecular-recognition' },
+          ],
+        },
+        {
+          label: 'Drugs',
+          cls: 'a3',
+          chapters: [
+            { n: 18, q: 'What makes a molecule a medicine?', t: 'The chemistry of drugs', slug: 'drug-chemistry' },
+          ],
+        },
+      ],
+      deps: [
+        { from: 16, to: 18, note: "Chapter 18's drug targets and clearing enzymes are chapter 16's proteins." },
+      ],
+    },
   };
 
   let { part = '1' } = $props();

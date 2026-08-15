@@ -208,12 +208,18 @@ const ROADMAP_FALLBACKS = {
     '<li>What makes molecules distinct — ch 11 functional groups; ch 12 stereochemistry; ch 13 acids, amines, ionisation.</li>' +
     '<li>The reactions of biology — ch 14 carbonyl chemistry; ch 15 condensation and hydrolysis.</li>' +
     '</ol>',
+  3:
+    '<p>The stages of the bridge to medicine:</p><ol>' +
+    '<li>Assembly — ch 16 the biomolecules.</li>' +
+    '<li>Recognition — ch 17 molecular recognition.</li>' +
+    '<li>Drugs — ch 18 the chemistry of drugs.</li>' +
+    '</ol>',
 };
 
 const roadmap = {
   name: 'chem-roadmap',
-  doc: 'Part roadmap: chapters as question-framed rows under act headings; clickable, with cross-act dependencies explained on hover. Arg: part number (1 or 2, default 1).',
-  arg: { type: String, doc: 'Part number: 1 (default) or 2.' },
+  doc: 'Part roadmap: chapters as question-framed rows under act headings; clickable, with cross-act dependencies explained on hover. Arg: part number (1, 2 or 3, default 1).',
+  arg: { type: String, doc: 'Part number: 1 (default), 2 or 3.' },
   run(data) {
     const part = Number(String(data.arg ?? '1').trim()) || 1;
     // Nested plain HTML doubles as the no-JS fallback; the shadow root

@@ -135,7 +135,7 @@ Paracetamol shows both stages and their limits. Most of a normal dose skips phas
 
 ## Switched on by the body
 
-Some medicines are given in a form that does nothing until the body's own chemistry converts it. A **prodrug** built with an ester group is hydrolysed by esterases in the gut wall and blood, which releases the active acid. The ester masks a charge that would otherwise stop the molecule being absorbed at all.
+Some medicines are given in a form that does nothing until the body's own chemistry converts it. A **prodrug** built with an ester group is hydrolysed by esterases in the gut wall and blood, which releases the active acid; oseltamivir, sold as Tamiflu, is one. The ester masks a charge that would otherwise stop the molecule being absorbed at all.
 
 Omeprazole is switched on by acid rather than by water. Trapped beside the enzyme that pumps the stomach's hydrochloric acid (the proton pump, which gives the drug class its name), its sulfoxide rearranges into a form that bonds covalently to that enzyme and stops it. A covalent bond does not come off, so secretion resumes only as the cell builds new pumps over the following days, long after the drug itself has gone from the blood.
 

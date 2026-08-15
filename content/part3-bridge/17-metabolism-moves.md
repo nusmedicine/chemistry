@@ -111,7 +111,7 @@ Every working ratio in the cell is held this way: ATP against ADP, NAD⁺ agains
 ## Where this leads
 
 - **Naming the steps.** When lectures draw glycolysis, the TCA cycle and fat oxidation, nearly every arrow is a move from this table, with dehydrogenases and kinases doing what their names say.
-- **One reaction each.** Every move waits for the enzyme that permits it, and how an enzyme recognises its one molecule among thousands is chapter 18's subject.
+- **One reaction each.** Every move waits for the enzyme that permits it, and how a protein binds one molecule tightly and specifically, the enzyme's working trick, is chapter 18's subject.
 - **Drug clearance.** Chapter 19's liver chemistry reuses the list: foreign molecules oxidised, then condensed with an activated donor for excretion.
 
 ## Check your understanding

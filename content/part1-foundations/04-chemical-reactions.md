@@ -81,7 +81,7 @@ $$
 
 ## Where this leads
 
-- **Respiration.** Glucose plus oxygen to CO₂ and water is the stove's reaction run stepwise and cool, which is Part III's centrepiece.
+- **Respiration.** Glucose plus oxygen to CO₂ and water is the stove's reaction run stepwise and cool, and Part III opens metabolism with that staircase.
 - **Digestion.** Breaking food's large molecules into absorbable pieces is a set of reactions Part II writes out, functional group by functional group.
 - **Recipes become doses.** The fixed molecule-count ratios in equations are why amounts in medicine are counted, not just weighed, and chapter 5 builds the counting system.
 

@@ -78,7 +78,7 @@ Potassium sits directly below sodium: both have one spare outer electron, and bo
 ## Where this leads
 
 - **Electrolytes.** Na⁺, K⁺, Ca²⁺, Mg²⁺ and Cl⁻ appear on drip bags, blood tests and drink labels. Later chapters put them to work across cell membranes.
-- **From six elements to every biomolecule.** Part II assembles the CHNOPS six into sugars, fats, proteins and DNA.
+- **From six elements to every biomolecule.** Parts II and III assemble the CHNOPS six into sugars, fats, proteins and DNA.
 - **Bonding.** Every molecule in the rest of the book is held together by shared electrons, and chapter 2 begins there.
 
 ## Check your understanding

@@ -60,7 +60,7 @@ The flat drink is this principle running to completion. With the cap off, escape
 ## Where this leads
 
 - **Blood pH.** The body's most tightly held number is set by acid–base balances, and chapter 8 applies these tools to them directly.
-- **Oxygen delivery.** Haemoglobin binding O₂ rests at different balance points in the lungs and in the tissues, loading where O₂ is abundant and unloading where it is scarce: Le Chatelier riding the bloodstream.
+- **Oxygen delivery.** Haemoglobin binding O₂ rests at different balance points in the lungs and in the tissues, loading where O₂ is abundant and unloading where it is scarce: Le Chatelier riding the bloodstream, which physiology takes up.
 - **Drugs bind by equilibrium.** A drug on its receptor is an A ⇌ B balance, and dose sets how far it shifts. Chapters 18 and 19 start there.
 
 ## Check your understanding

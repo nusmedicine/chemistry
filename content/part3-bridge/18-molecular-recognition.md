@@ -100,8 +100,8 @@ The error underneath is treating the ligand as one fixed structure. The molecule
 
 ## Where this leads
 
-- **Dose–response.** Chapter 19 reads a drug's effect as receptor occupancy: the curve above with dose along the axis, and Kd speaking as potency.
-- **Competition.** Two ligands for one site follow the same mass action, and a large share of medicines are deliberate competitors for a natural ligand's site, as chapter 19 shows.
+- **Dose–response.** Pharmacology reads a drug's effect as receptor occupancy: the curve above with dose along the axis, and Kd read as potency.
+- **Competition.** Two ligands for one site follow the same mass action, and a large share of medicines are deliberate competitors for a natural ligand's site, which pharmacology takes up.
 - **Enzyme kinetics.** Rates that level off as active sites fill are the occupancy curve under different labels, and biochemistry's first-year enzyme equation starts there.
 
 ## Check your understanding

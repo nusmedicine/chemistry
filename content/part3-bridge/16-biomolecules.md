@@ -58,7 +58,7 @@ Check each ring's closing corner. The first ring's C1 is committed to the bridge
 Reading the bridging oxygen as an ether is the slip to avoid. On a C1 corner, an O–C link is half of an acetal, and acetal rules apply: stable until an enzyme or acid splits it.
 ::::
 
-Chain the link and you have biology's glucose stores. **Starch**, the store in rice and potatoes, is thousands of glucoses joined α-1,4. **Glycogen**, the store in your liver and muscle, is the same chain with branches (a second link type, α-1,6, at each branch point). **Cellulose**, the fibre of plant cell walls, is glucose joined β-1,4.
+Chain the link and you have biology's glucose stores. **Starch**, the store in rice and potatoes, is thousands of glucoses joined α-1,4. **Glycogen**, the store in your liver and muscle, is the same chain with branches (a second link type, α-1,6, at each branch point). **Cellulose**, the fibre of plant cell walls, is glucose joined β-1,4, and lactose, milk's sugar, is a single β-linked pair of glucose and galactose.
 
 :::{figure} figures/glycosidic-links.svg
 :alt: Two schematic drawings of a pair of sugar rings joined through a bridging oxygen, drawn in amber. In the upper pair, labelled alpha-1,4, the bridge leaves the first ring's C1 pointing downwards. In the lower pair, labelled beta-1,4, the bridge leaves C1 pointing upwards.
@@ -145,7 +145,7 @@ The backbone never varies; the sequence of bases is the information. How two str
 
 ## Where this leads
 
-- **Metabolism's chemistry.** Chapter 17 puts these molecules through the body's reactions — rings opened, chains oxidised, links cut — using a short list of moves every pathway reuses.
+- **Metabolism's chemistry.** Chapter 17 puts these molecules through the body's reactions, chains oxidised and links cut, using a short list of moves every pathway reuses.
 - **The third dimension.** Chapter 18 folds the chains and pairs the bases: the same molecules, shaped and held by the forces between them.
 - **Reading drugs.** Chapter 19 turns this reading onto medicines — a few dozen atoms each, their groups and links all from this chapter's lists.
 

@@ -91,7 +91,7 @@ Aspirin swallowed into stomach acid at pH 1.5 sits two units *below* its p*K*{su
 ## Where this leads
 
 - **Charged protein surfaces.** The amino acid side chains of chapter 16 include extra carboxyls and amines, and their +/− pattern at pH 7.4 shapes how every protein folds and what it binds.
-- **Absorption arithmetic.** Chapter 19 turns this chapter's ratios into pharmacokinetics: where a drug is absorbed, whether it enters the brain, how it is excreted.
+- **Absorption arithmetic.** Chapter 19 turns this chapter's ratios into the movements of a medicine: where it is absorbed, whether it enters the brain, how it is excreted.
 - **Formulation.** An amine drug is usually sold as its protonated salt, the "hydrochloride" on the box, because the charged form is stable and dissolves cleanly. Sodium salts and "enteric-coated" answer the same charge arithmetic.
 
 ## Check your understanding

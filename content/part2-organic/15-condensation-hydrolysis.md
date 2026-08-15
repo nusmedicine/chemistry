@@ -22,17 +22,18 @@ Splitting a link with water is **hydrolysis**. The reverse reaction builds the l
 
 A **polymer** is a large molecule made by repeating the join: many copies of a small unit, the **monomer**, condensed into a chain. Starch is glucose rings condensed through acetal links. Protein is amino acids condensed through amide links. Fat is not a chain, but its three links form and break the same way.
 
-Five links carry the pattern through biology. The acetal was the carbonyl chapter's, and the sections that follow take the other four in turn:
+## The links
 
-| Link | Condensed from | Hydrolysis gives back | Where it appears |
-| --- | --- | --- | --- |
-| ester | carboxyl + hydroxyl | the acid and the alcohol | fats, aspirin |
-| amide (peptide bond) | carboxyl + amine | the acid and the amine | proteins, paracetamol |
-| acetal | hemiacetal + hydroxyl | the carbonyl and two alcohols | starch, lactose |
-| phosphoester | phosphate + hydroxyl | the phosphate and the alcohol | DNA backbone |
-| anhydride | phosphate + phosphate | the two phosphates | ATP |
+Five links carry the pattern through biology, and the acetal was the carbonyl chapter's. The other four each get a section here:
 
-## The ester link
+- the ester, carboxyl joined to hydroxyl, the link of fats and of aspirin
+- the amide, carboxyl joined to amine, which between amino acids is the peptide bond
+- the phosphoester, phosphate joined to hydroxyl, the link of DNA's chain
+- the anhydride, phosphate joined to phosphate, the link that holds ATP's outer phosphate.
+
+A table after the four sets all five side by side.
+
+### The ester link
 
 Warm vinegar's acid with drinking alcohol and a trace of strong acid as catalyst, and the mixture begins to smell of pear drops. Acetic acid's carboxyl has condensed with ethanol's hydroxyl to give ethyl acetate plus water.
 
@@ -45,7 +46,7 @@ The joining is carbonyl chemistry with a swap at the end. The alcohol's oxygen b
 
 Body fat repeats the link three times over. **Glycerol**, a three-carbon skeleton with a hydroxyl on each carbon, condenses with three **fatty acids** (long hydrocarbon chains ending in a carboxyl) to give a **triglyceride**: one molecule, three ester links. Digesting fat means hydrolysing all three, and the glycerol and fatty acids are absorbed separately.
 
-## The amide link and the peptide bond
+### The amide link and the peptide bond
 
 An amine makes the swap too. Its nitrogen bonds to the carboxyl carbon, the OH leaves as water, and the product is the amide: nitrogen beside an intact C=O, rigid, stable, and no base.
 
@@ -58,7 +59,7 @@ Glycine and alanine condensing. The amide between them is a peptide bond. Both m
 
 The product is longer but still ends in a free amine at one end and a free carboxyl at the other. A third amino acid can condense onto either end, then a fourth, and the chain has no chemical stopping point. A protein is this link repeated. Each of the four chains of haemoglobin, the oxygen-carrying protein of red blood cells, is about 140 amino acids long.
 
-## Phosphate's links
+### Phosphate's links
 
 A phosphate group condenses with a hydroxyl the way a carboxyl does: OH meets OH, water leaves, and one bridging oxygen remains. The link is a **phosphoester**.
 
@@ -85,7 +86,15 @@ The anhydrides are the working links. At body pH every phosphate is negatively c
 
 The phosphoester builds backbones. In DNA, each phosphate forms ester links to two different sugars, bridging them, and that sugar–phosphate–sugar alternation repeated millions of times is the strand's backbone.
 
-## Reading the links in a molecule
+## The links at a glance
+
+| Link | Condensed from | Hydrolysis gives back | Where it appears |
+| --- | --- | --- | --- |
+| ester | carboxyl + hydroxyl | the acid and the alcohol | fats, aspirin |
+| amide (peptide bond) | carboxyl + amine | the acid and the amine | proteins, paracetamol |
+| acetal | hemiacetal + hydroxyl | the carbonyl and two alcohols | starch, lactose |
+| phosphoester | phosphate + hydroxyl | the phosphate and the alcohol | DNA backbone |
+| anhydride | phosphate + phosphate | the two phosphates | ATP |
 
 ::::{note} Worked example: a sweetener's links
 **Aspartame, the sweetener in many diet soft drinks, is two amino acids joined by a peptide bond, with a methyl group (a one-carbon CH₃) condensed onto the free carboxyl as an ester. What is left of it after digestion?**

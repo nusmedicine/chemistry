@@ -88,10 +88,10 @@ Potassium sits directly below sodium: both have one spare outer electron, and bo
 
 :::{chem-mcq}
 One atom has 8 protons, 8 neutrons and 8 electrons. Another has 8 protons, 10 neutrons and 8 electrons. They are:
-* both oxygen — isotopes of the same element || Identity is the proton count, and both have 8. The extra neutrons change the mass, not the element.
-- two different elements || The element would only change if the proton count changed.
-- an atom and its ion || An ion differs in electrons; these both have 8 electrons and are neutral.
-- a compound of oxygen and nitrogen || A compound is atoms joined together; these are two separate, single atoms.
+- two different elements || The element would only change if the proton count changed, and both counts are 8.
+- an atom and its ion || An ion differs in electrons. These both have 8 electrons and are neutral.
+* two isotopes of one element || Identity is the proton count, and both have 8. The extra neutrons change the mass, not the element.
+- a compound of oxygen and nitrogen || A compound is atoms joined together. These are two separate, single atoms.
 :::
 
 :::{chem-mcq}
@@ -104,24 +104,24 @@ Sodium's electrons arrange as 2, 8, 1. To reach a full outer shell it will:
 
 :::{chem-mcq}
 A helium balloon drifts past a lit birthday candle and nothing happens, while a hydrogen balloon would ignite. Helium is inert because:
-* its only shell is completely full || Two electrons fill the first shell, so helium has nothing to lose, gain or share.
 - it is lighter than air || Lightness makes the balloon float. Hydrogen is lighter still and burns violently, so lightness cannot be what protects helium.
+* its only shell is completely full || Two electrons fill the first shell, so helium has nothing to lose, gain or share.
 - it is too cold to react || Both gases are at the same room temperature, and only one of them ignites.
 - it has no electrons at all || Helium has two. An atom stripped of all its electrons would be a bare nucleus, and far from inert.
 :::
 
 :::{chem-mcq}
 Potassium sits directly below sodium in the periodic table. Expect potassium to:
-* have one spare outer electron and form K⁺ || Potassium repeats sodium's outer shell of one, so it sheds one electron and forms the same kind of ion.
 - form K⁻ by gaining an electron || Gaining suits atoms one short of a full shell, like chlorine. Potassium is one over, not one short.
-- behave like chlorine || Chlorine sits in a different column, with 7 outer electrons. Behaviour follows the column, and potassium's column is sodium's.
-- refuse to react, like neon || Neon's outer shell is full. Potassium has a spare outer electron, which is what makes it reactive.
+- behave like its neighbour chlorine || Chlorine sits in a different column, with 7 outer electrons. Behaviour follows the column, and potassium's column is sodium's.
+- stay unreactive, like neon || Neon's outer shell is full. Potassium has a spare outer electron, which is what makes it reactive.
+* have one spare electron and form K⁺ || Potassium repeats sodium's outer shell of one, so it sheds one electron and forms the same kind of ion.
 :::
 
 :::{chem-mcq}
 Chlorine's atomic number is 17. Its electrons arrange as:
-* 2, 8, 7 — one short of a full outer shell || Shells fill from the inside out: 2, then 8, then the remaining 7. That single gap is why chlorine forms Cl⁻.
 - 2, 7, 8 || The second shell takes its full 8 before the third shell starts.
+* 2, 8, 7 || Shells fill from the inside out: 2, then 8, then the remaining 7. That single gap, one short of a full shell, is why chlorine forms Cl⁻.
 - 8, 8, 1 || The first shell holds at most 2 electrons, so no arrangement starts with 8.
 - 17 in a single shell || No shell holds 17. They fill in layers: up to 2, then up to 8, then 8 again.
 :::

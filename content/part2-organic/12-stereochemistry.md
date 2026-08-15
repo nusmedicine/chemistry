@@ -15,14 +15,22 @@ By the end of this chapter you can:
 
 ## Structural isomers
 
-**Isomers** are molecules that share a molecular formula. The loosest kind, **structural isomers**, share nothing else: the same atoms connected in different orders.
+C₂H₆O is both ethanol and dimethyl ether, a drink and an anaesthetic gas. **Isomers** are molecules that share a molecular formula, and they come in three kinds, each keeping more of the other's structure than the last:
+
+| Kind | What is shared | What differs | Example |
+| --- | --- | --- | --- |
+| structural isomers | the formula | the connections, so different groups and different chemistry | ethanol and dimethyl ether |
+| cis and trans | formula and connections | which side of a locked C=C the chain continues on | the kinked and straight C18 acids |
+| enantiomers | formula, connections and groups | handedness only | the two alanines |
+
+The loosest kind, **structural isomers**, share nothing beyond the formula: the same atoms connected in different orders.
 
 :::{figure} figures/formula-twins.svg
 :alt: Two skeletal structures, both with the formula C2H6O: ethanol, drawn as a two-carbon chain ending in OH, and dimethyl ether, drawn as two carbons joined through an oxygen.
 The formula C₂H₆O drawn both ways: ethanol with a hydroxyl, dimethyl ether with an ether link. A formula alone does not name a molecule.
 :::
 
-C₂H₆O is both ethanol and dimethyl ether, a drink and a gas, because the oxygen can sit at the end of the chain or in the middle of it. Different connections make different groups, and different groups mean different chemistry. Structural isomers are different substances in every ordinary sense, and only the formula ties them together.
+In C₂H₆O the oxygen can sit at the end of the chain or in the middle of it. Different connections make different groups, and different groups mean different chemistry. Structural isomers are different substances in every ordinary sense, and only the formula ties them together.
 
 ## Cis and trans
 
@@ -44,7 +52,7 @@ Your two hands have the same parts, connected the same way, and no rotation will
 A carbon becomes a **chiral centre** when its four attachments are all different. Swap any two and you get the mirror arrangement, and with four different neighbours no rotation can undo the swap. The two resulting molecules are **enantiomers**: a mirror-image pair with the same formula, the same connections, the same groups, and no way to superimpose one on the other.
 
 ::::{note} Worked example: finding the chiral centre
-**Lactic acid, CH₃–CH(OH)–COOH, appeared in a chapter 10 worked example. Which of its three carbons is a chiral centre?**
+**Lactic acid, CH₃–CH(OH)–COOH, appeared in the carbon-frameworks worked example. Which of its three carbons is a chiral centre?**
 
 Check each carbon's attachments. The CH₃ carbon holds three identical hydrogens, so it is not chiral. The COOH carbon has only three different neighbours, since the doubled bond goes to one oxygen, so it is not chiral either. The middle carbon holds four different attachments: an H, an OH, a CH₃ and a COOH. That is the chiral centre, and lactic acid therefore exists as two enantiomers.
 
@@ -68,16 +76,6 @@ A flat drawing can only assert the difference; rotating the real shapes shows it
 :::
 
 However the pair is turned, that highlighted mismatch survives. It cannot be rotated away, and that is what chirality means.
-
-The three kinds of isomer, side by side:
-
-| Kind | What is shared | What differs | Example |
-| --- | --- | --- | --- |
-| structural isomers | the formula | the connections, so different groups and different chemistry | ethanol and dimethyl ether |
-| cis and trans | formula and connections | which side of a locked C=C the chain continues on | the kinked and straight C18 acids |
-| enantiomers | formula, connections and groups | handedness only | the two alanines |
-
-## Naming the two hands
 
 Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**, while biology mostly keeps an older pair, **D** and **L**. Both are assigned by rules that need not be worked through to read the result. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your ribosomes use are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
 

@@ -152,6 +152,14 @@ captures the whole stack recipe for reuse in other projects.
   Part I; they do different jobs and sit in different sections, but worth
   a look during the M5 read-through — if it reads as crowded, the profile
   explorer is the one that could retreat to the demo page.
+- **Chapter 17's steady-state figure became the `{chem-steady}` widget
+  (August 2026).** Two user decisions during the mockup round: the vessel
+  holds A ⇌ B inside (not a single species), so sealing has a visible
+  payoff and steady state visibly holds the ratio away from 2; and the
+  molecules must move like a fluid, not shuffle in a grid (the first
+  mockup re-packed a lattice on every removal and read as a queue). The
+  fluid engine (rAF wander + separation pass, chemistry on a 500 ms tick)
+  is reusable if another population widget is ever wanted.
 - **RDKit legends must be plain ASCII.** RDKit draws legends in its own
   built-in font and silently drops glyphs it lacks: an em dash renders as
   a blank gap and a Greek letter vanishes. Seven ch 16 legends had shipped
@@ -178,6 +186,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-coupling}` | Coupled pathway stepped through (Next/Back): molecules above, energy of the whole mixture below. Draws one continuous route through a shared intermediate (A → A–P → B) instead of a climb beside a drop, moves the phosphate as an object, and writes water and free phosphate into every stage. Replaced `energy-coupling.svg` outright | Ch 7 |
 | `{chem-profile}` | Energy-profile explorer: ΔG and the activation barrier on independent sliders, catalyst toggle lowering the barrier with ΔG untouched (uncatalysed curve kept as a dashed ghost). Reports the Maxwell–Boltzmann share of collisions carrying enough energy, exp(−Ea/RT); quotes no rate, timescale or speed-up factor, because a profile does not fix one | Ch 7 |
 | `{chem-partition}` | Ion-trapping explorer: one population of molecules across a membrane between two equal-volume compartments, only the uncharged form crossing; one compartment's pH on the slider, per-side uncharged share ("1 in 7900 uncharged") and the steady-state concentration ratio | Ch 19 |
+| `{chem-steady}` | Steady state against equilibrium: one vessel of A ⇌ B (rests at B : A = 2, ch 6's constant), an inflow tap supplying A, an outflow tap draining the mixture, a seal that shuts both. Molecules move like a fluid (wander inside a liquid whose surface tracks the count, pairwise separation, arrivals fall in from the pipe mouth, departures drift out the outlet). Matched taps: level holds, everything flows, B : A pinned below 2. Mismatched: fills, or drains until the outflow runs dry (the uncapped bottle). Sealed: relaxes to exactly 2 (fractional-accumulator interconversion), then trades one-for-one. Replaced `steady-state.svg` outright | Ch 17 |
 | `{chem-zwitterion}` | Two-group ionisation explorer in the ionisation-explorer idiom: three pools (cation ⇌ zwitterion ⇌ anion) with molecules migrating as pH slides, group badges with per-group percentages, average net charge; the doubly-neutral form (~1 in 10⁷) is deliberately omitted | Ch 13 |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
@@ -293,26 +302,18 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Next widget: steady state vs equilibrium for ch 17** (`{chem-steady}`
-   or similar). The section "Steady state, not equilibrium" currently
-   carries a static figure (`steady-state.svg`: a sealed vessel beside an
-   open one). The concept is a documented top-five threshold concept in
-   biochemistry education and no downstream course teaches it as
-   chemistry, and it is the one place the book explains what "held away
-   from equilibrium" means. Design so far agreed only in outline: a tank
-   with adjustable inflow and outflow taps, the level holding while
-   material visibly streams through, and drifting the moment the taps
-   mismatch; a "seal it" toggle that stops both flows and lets the contents
-   settle to equilibrium instead. This also cashes ch 6's uncapped bottle in
-   motion. Follow the established sequence: read the ch 17 section and ch
-   6's open-system paragraph first, mock up in the scratchpad as a plain
-   HTML page, get the design approved, then build (component in
+1. **The steady-state widget is done** (`{chem-steady}`, ch 17, commit
+   bfaf8cd) — see the status section for the two design decisions it
+   settled. The established widget sequence held and is worth repeating
+   for the next one: read the sections concerned, mock up in the
+   scratchpad as a plain HTML page served on its own port (a temporary
+   `mockup` entry in `.claude/launch.json` pointing at the scratchpad dir
+   works; revert it before committing), get the design approved via
+   AskUserQuestion with a recommendation first, then build (component in
    `interactive/src/`, `WIDGETS` entry in `main.js`, directive in
    `plugins/widgets.mjs`, demo-page section, ledger check, full build,
-   fresh-tab verification). Decide up front whether the widget replaces
-   `steady-state.svg` or sits beside it; the coupling widget replaced its
-   figure outright and that read well.
-2. **After that**, the remaining shortlist: a click-a-vertex
+   fresh-tab verification, commit).
+2. **Next in the shortlist**: a click-a-vertex
    implicit-hydrogen drill for ch 10, reusing the `chem-groupspot`
    machinery (build-time RDKit SVG plus clickable hit regions). Deferred:
    an auto-playing variant of `{chem-coupling}` with no clicking; its step

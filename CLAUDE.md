@@ -45,6 +45,15 @@ npm run build
 npx http-server _build/html -p 8123 -c-1
 ```
 
+**Manual editing workflow (PowerShell scripts in `scripts/`, also as npm aliases):**
+
+```powershell
+.\scripts\commit.ps1 "message"     # npm run commit -- "message": stage all + commit
+.\scripts\preview.ps1              # npm run preview: full build, serve :8123, open browser
+.\scripts\preview.ps1 -Subpath     # npm run preview:subpath: build as Pages does, serve /chemistry/
+.\scripts\deploy.ps1               # npm run deploy: push master, watch the Actions deploy
+```
+
 Built site lands in `_build/html/`. A build with cell-execution errors or MyST warnings on touched files is a failed build — fix it, don't hide it.
 
 ## Repository conventions

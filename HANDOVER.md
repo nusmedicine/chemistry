@@ -15,7 +15,7 @@ engine) plus interactive Svelte widgets. Local git only; no remote yet.
 
 1. [CLAUDE.md](CLAUDE.md) — commands, repo conventions, the widget pipeline's
    "do not regress" constraints, environment quirks. Operational truth.
-2. [PRD.md](PRD.md) — scope, 18-chapter outline in three parts, interactivity
+2. [PRD.md](PRD.md) — scope, 19-chapter outline in three parts, interactivity
    tiers, library policy, milestones M1–M6.
 3. [WRITING.md](WRITING.md) — the style law for all prose. Zero-tolerance
    banned-word list, no editorial/meta commentary, no narrative-theatre
@@ -24,6 +24,9 @@ engine) plus interactive Svelte widgets. Local git only; no remote yet.
    touching any chapter.
 4. [LEDGER.md](LEDGER.md) — the cumulative taught-vocabulary ledger and the
    mandatory pre-commit sweep that goes with it.
+5. [PART3.md](PART3.md) — the Part III chapter briefs and the evidence
+   behind them. Temporary: read it before touching chapters 16–19, delete
+   it once chapter 19 is drafted and its remaining audit actions are closed.
 
 A personal skill `interactive-textbook-scaffold` (in `~/.claude/skills/`)
 captures the whole stack recipe for reuse in other projects.
@@ -63,9 +66,20 @@ captures the whole stack recipe for reuse in other projects.
   varied bullets, no lead-in sentence) — the old "Why this matters for
   medicine" is gone book-wide. All 13 drafted chapters were swept, one
   commit each; the `.claude/skills/prose-sweep` skill automates the audit
-  for future chapters. Earlier rules still stand: bridges open every
-  chapter before the hook; transactional and mixed metaphors banned;
-  chapter numbers only in bridges and Where-this-leads pointers.
+  for future chapters. Earlier rules still stand: transactional and mixed
+  metaphors banned; chapter numbers only in bridges and Where-this-leads
+  pointers.
+- **The Part I pass is done (August 2026):** chapters 2–9 converted to
+  bridge-plus-link openings with hook facts folded into their sections
+  (ch 1 keeps its concrete-fact opening by design), MCQ length parity
+  applied, and raw LaTeX purged from MCQ stems (the widget renders
+  `$...$` as literal source). Two book-wide MCQ findings from that pass:
+  the widget shows options **in authored order**, so correct answers must
+  sit at varied positions (rule now in WRITING.md and the prose-sweep
+  skill; every chapter reordered), and widget text is plain text only.
+  Whole-book punctuation density was left as-is because Parts I and II
+  sit at the same level — enforcing the strict budget book-wide is a
+  separate decision, not yet taken.
 - **Part I has been resequenced three times in August 2026**: equilibrium
   split out and moved before acids; a "Chemical reactions" chapter inserted
   as ch 4; and finally **chapters 7 and 8 swapped** so the order follows the
@@ -102,6 +116,24 @@ captures the whole stack recipe for reuse in other projects.
   organisers, no protagonist molecules, clinical facts as one-sentence
   anchors or pointers, every named transformation drawn, MCQ options
   length-matched and plausible.
+- **Part III so far:** 16 biomolecules (covalent reading course:
+  Haworth-style rings and α/β anomers, glycosidic links with the
+  starch/cellulose payoff, glycation/HbA1c taught, fatty-acid shorthand,
+  glycerol anatomies and cholesterol, side-chain classes and N→C reading,
+  nucleotide anatomy and the 5′→3′ phosphodiester backbone; two matplotlib
+  Haworth schematics + five RDKit figures + a locally generated 3D
+  β-glucose SDF); 17 chemical moves of metabolism (staircase burn as
+  spine, seven-row moves table, hydride/phosphoryl/acyl transfer, C–C
+  change beside carbonyls, transamination, the "high-energy bond"
+  correction, carriers as loaded-but-blocked, steady state vs equilibrium
+  with the 65 kg/day ATP example; five figures); 18 molecular recognition
+  (attractions table, folding and denaturation, base pairing with a 3D
+  1BNA duplex — RCSB PDB, waters stripped, committed to
+  `interactive/public/structures/dna-duplex.pdb` — bilayer machinery, Kd
+  and the occupancy curve drawn as the titration sigmoid's twin, pH-shift
+  worked example; four figures). All three drafted to the current standard
+  and browser-verified. Chapter 7's energy-coupling figure was audited
+  during ch 17 and is correct (reaction-level energies).
 
 ## The widget toolkit (all proven, all theme-aware)
 
@@ -110,7 +142,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-bridge}` | Chapter-opening bridge: "From …" kicker over a muted plain-text recap (prose directive, not a Svelte island; kicker = first `<p>`, styled by CSS the widget bundle injects post-load) | Every chapter after ch 1 |
 | `{chem-atom}` | Electron-shell viewer, H through Ca, valence highlighted | Ch 1 |
 | `{chem-bond}` | Electron-pair tug-of-war across the covalent–polar–ionic continuum | Ch 2 |
-| `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 16–18 |
+| `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF/PDB files in `interactive/public/structures/` (`:format: pdb` for the DNA duplex); `zoom` option for small molecules | Ch 3, 16, 18 |
 | `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 5 |
 | `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 6 |
 | `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 8, 13; later 18 |
@@ -195,12 +227,10 @@ reused tabs restore old slider/form state, which can look like a bug.
   altogether** (user decision, after ch 14's hook inflated into a
   distractor): the opening is now bridge + link to the chapter's subject,
   objectives directly after, and concrete facts live inside the sections
-  that teach them. Part II (ch 10–14) fully follows the new form after its de-drift pass;
-  **chapters 1–9 still carry their old hook paragraphs** — converting them
-  (hook folds into the section that teaches its fact, bridge gains the
-  closing link) is the pending Part I pass, which should also apply the
-  MCQ length-parity rule and look for table/diagram opportunities under
-  the newer WRITING.md rules. The Part II roadmap acts were regrouped:
+  that teach them. **Every chapter in the book now follows this form**
+  (Part II after its de-drift pass, Part I after the August 2026 Part I
+  pass, Part III written to it from the start); ch 1, having nothing to
+  recap, opens on a concrete fact instead. The Part II roadmap acts were regrouped:
   ch 13 sits under "What makes molecules distinct" (groups, handedness,
   charge), and "The reactions of biology" is ch 14–15.
 - **Reference discipline** (August 2026, user-driven): chapter numbers only
@@ -238,8 +268,15 @@ reused tabs restore old slider/form state, which can look like a bug.
    plus fresh-tab browser check before committing. Note the browser
    console buffer is cumulative per tab — an error may date from an
    earlier page load, so check against the load sequence before debugging.
-3. Consider a Part I+II read-through pass for cross-chapter consistency
-   before Part III settles the vocabulary it inherits. The August 2026
-   Part I pass (openings converted to bridge-plus-link, MCQ option rules
-   applied book-wide, raw LaTeX purged from widget text) closed out
-   AUDIT.md, which is deleted.
+3. **After chapter 19 (M5 agenda, in rough priority):** a whole-book
+   read-through for cross-chapter consistency and vocabulary drift, now
+   that Part III has settled what it inherits; a decision on whether to
+   enforce the strict punctuation budget book-wide (see the Part I pass
+   note above); ch 8's "clinical reading … waits for … Part III" pointer
+   re-read once ch 19's ion-trapping section exists; the ledger's Part III
+   entries checked against every earlier chapter's pointers to confirm all
+   promises were cashed; then the PRD's M5 items — question bank, clinical
+   verification of every anchor number, figure polish, external review.
+   The deferred roadmap ideas (per-chapter MCQ progress on roadmaps, an
+   end-of-part concept web, a book-wide "threads" map) become live once
+   the text is stable.

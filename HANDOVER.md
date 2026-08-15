@@ -30,7 +30,18 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1 complete**; M2 (Part I) most of the way through.
+- **M1 and M2 complete; M3 (Part II) two-thirds done.** Part I (ch 1–9) is
+  drafted and verified; Part II ch 10–13 are drafted and verified; ch 14
+  (carbonyl) and 15 (condensation/hydrolysis) are the remaining stubs, then
+  Part III.
+- **Both parts open with roadmap pages** (`/foundations-roadmap`,
+  `/organic-roadmap`) — see the decisions section.
+- **The writing law hardened this session** (all rules now in WRITING.md,
+  applied book-wide): bridges open every chapter *before* the hook;
+  transactional metaphors (entry fees, payoffs, "X sells Y") and mixed
+  metaphors ("equilibrium defends") are banned and were swept out; chapter
+  numbers appear only in bridges and Why-this-matters pointers — body prose
+  refers to concepts by name, never "chapter X's Y".
 - **Part I was resequenced twice in August 2026** after scaffolding reviews:
   first, equilibrium was split out of thermodynamics and moved before acids;
   second, a curse-of-knowledge audit found the book used reactions, equations,
@@ -43,12 +54,16 @@ captures the whole stack recipe for reuse in other projects.
 - **[LEDGER.md](LEDGER.md) is the defence against recurrence**: every term and
   notation each chapter introduces, with a mandatory pre-commit sweep (rule in
   WRITING.md). Keep it current in the same commit as any chapter change.
-- **Drafted and verified: chapters 1–9 — Part I is complete (M2 done).**
-  Chapter 7 (acids) is the original style-calibration sample; match its
-  voice, widget usage, and MCQ style. Chapters 8 (energy/rates) and 9
-  (redox) were finished in August 2026 with static matplotlib figures
-  (reaction profiles, carbon oxidation ladder, NAD shuttle) — no new
-  widgets were needed. Parts II–III are stubs.
+- **Chapter 7 (acids) is the original style-calibration sample**; match its
+  voice, widget usage, and MCQ style — as amended by the newer WRITING.md
+  rules above, which post-date it.
+- **Part II so far:** 10 carbon frameworks (first RDKit-from-SMILES figures);
+  11 functional groups (chem-groupspot widget, five molecules); 12
+  stereochemistry (chem-superpose enantiomer viewer, locally embedded/aligned
+  SDFs — never download structures, generate with RDKit, seeded);
+  13 acids/amines/ionisation (chem-ionisation reused for aspirin and
+  adrenaline; charge-map figure; zwitterions). Chapters 13/14 were swapped
+  in August 2026: ionisation now precedes carbonyl chemistry.
 
 ## The widget toolkit (all proven, all theme-aware)
 
@@ -59,7 +74,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 16–18 |
 | `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 5 |
 | `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 6 |
-| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 7; later 14, 18 |
+| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 7, 13; later 18 |
 | `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 7 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
@@ -126,9 +141,15 @@ reused tabs restore old slider/form state, which can look like a bug.
   progress dots on the roadmap; a Novak-style concept web as an end-of-part
   look-back; a "threads" map of anchoring ideas across all 18 chapters
   (revisit once Part II exists).
-- **Bridge paragraphs** (August 2026): every chapter after the first follows
-  its hook with a 2–3 sentence bridge connecting the previous chapter's
-  chemistry to this one's (rule in WRITING.md). Chapters 2–9 have them.
+- **Bridge paragraphs** (August 2026): every chapter after the first *opens*
+  with a 2–3 sentence bridge (before the hook) stating what the previous
+  chapter established and pointing it at this chapter's question; the hook
+  lands as its own second paragraph (rule in WRITING.md). Chapters 2–13 have
+  them.
+- **Reference discipline** (August 2026, user-driven): chapter numbers only
+  in bridges and Why-this-matters pointers; concepts by name everywhere
+  else. Transactional and mixed metaphors are banned habits in WRITING.md.
+  Both rules were retro-applied book-wide — do not reintroduce.
 
 ## Open questions
 
@@ -139,19 +160,23 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. Part II (M3), chapter by chapter, to the chapter 7 standard: widgets
-   where they earn their place; static seaborn/RDKit figures otherwise
-   (RDKit-from-SMILES pipeline proven in ch 10's figure script); five
-   `{chem-mcq}` plus one `{chem-progress}` per chapter; ledger sweep every
-   time. Chapters 10–13 are drafted and verified (10 carbon frameworks;
-   11 functional groups + chem-groupspot; 12 stereochemistry +
-   chem-superpose, its alanine pair embedded/aligned locally by the ch12
-   figure script — no downloads; 13 ionisation, reusing `{chem-ionisation}`
-   for aspirin and adrenaline). Chapter 14 (carbonyl chemistry) is next,
-   then 15 (condensation/hydrolysis) completes Part II. Part II order
-   after the August 2026 swap:
-   10 frameworks · 11 functional groups · 12 stereochemistry ·
-   13 acids/amines/ionisation · 14 carbonyl chemistry · 15 condensation/
-   hydrolysis.
-2. Consider a Part I read-through pass for cross-chapter consistency before
-   Part II settles the vocabulary it inherits.
+1. **Chapter 14, Reactions of the carbonyl group** (PRD: nucleophilic
+   addition, hemiacetals/acetals, imines; bridges: sugar ring forms,
+   glycation/HbA1c, pyridoxal phosphate). Notes made in advance: the sugar
+   ring closure is the aldehyde meeting a hydroxyl (both taught in ch 11)
+   and its ring carbon becomes a new chiral centre (ch 12's handedness —
+   this is the roadmap's 12→14 skip-link); glycation is the amine + carbonyl
+   imine reaction, and HbA1c its clinical readout. Write to the chapter 7
+   standard as amended: bridge first, concepts not chapter numbers, five
+   MCQs, ledger sweep.
+2. **Chapter 15, Condensation and hydrolysis**, completes Part II — esters,
+   amides, phosphoesters/anhydrides; making and breaking biological
+   polymers. Then the Part III roadmap page (pattern: `00-*-roadmap.md`,
+   extend Roadmap.svelte's PARTS data with part 3) before drafting ch 16.
+3. Standing checklist per chapter: widgets only where they earn their place;
+   static seaborn/RDKit figures otherwise (figure scripts in
+   `scripts/figures/`, one per chapter); five `{chem-mcq}` + one
+   `{chem-progress}`; ledger sweep; banned-word sweep; full `npm run build`
+   plus fresh-tab browser check before committing.
+4. Consider a Part I+II read-through pass for cross-chapter consistency
+   before Part III settles the vocabulary it inherits.

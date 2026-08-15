@@ -32,8 +32,10 @@ captures the whole stack recipe for reuse in other projects.
 
 - **M1–M3 complete; M4 under way.** Part I (ch 1–9) and Part II
   (ch 10–15) are drafted and verified. In Part III, the roadmap page
-  (`/bridge-roadmap`) and chapter 16 (biomolecules reading course, seven
-  figures plus a 3D glucose) are done; chapters 17–19 are the remaining
+  (`/bridge-roadmap`), chapter 16 (biomolecules reading course, seven
+  figures plus a 3D glucose) and chapter 17 (chemical moves of
+  metabolism — staircase burn, the moves table, high-energy-bond
+  correction, steady state) are done; chapters 18–19 are the remaining
   stubs.
 - **All three parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
@@ -216,15 +218,17 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 17, The chemical moves of metabolism** — brief in PART3.md
-   (respiration as spine, the recurring moves as Part I–II reprises, the
-   group-transfer frame, the high-energy-bond correction, steady state vs
-   equilibrium; no pathway maps or enzyme catalogues). PART3.md also
-   lists a pending audit for this chapter: check ch 7's
-   energy-coupling.svg reads as reaction-level energies. Write to the
-   current standard: `{chem-bridge}` opener, "Where this leads" close,
-   five transfer MCQs at varied positions, figure script `ch17_*.py`,
-   `/prose-sweep`, ledger sweep, full build + fresh-tab check.
+1. **Chapter 18, Molecular recognition** — brief in PART3.md: the
+   non-covalent second pass over ch 16's molecules (folding and
+   hydrophobic cores, base pairing, receptors/channels in the bilayer),
+   then binding as a Kd equilibrium, specificity vs affinity, and the
+   evidence-driven emphasis on what-happens-when-pH-changes exercises.
+   Good candidates for interactivity: the chem-ionisation idiom or a
+   binding-curve widget (weigh against the tiered-interactivity policy).
+   Write to the current standard: `{chem-bridge}` opener, "Where this
+   leads" close, five transfer MCQs at varied positions, figure script
+   `ch18_*.py`, `/prose-sweep`, ledger sweep, full build + fresh-tab
+   check.
 2. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets

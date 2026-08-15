@@ -66,13 +66,13 @@
           chapters: [
             { n: 11, q: 'Where does the chemistry happen?', t: 'Functional groups', slug: 'functional-groups' },
             { n: 12, q: 'When are two molecules the same?', t: 'Stereochemistry', slug: 'stereochemistry' },
+            { n: 13, q: 'What is charged at body pH?', t: 'Acids, amines, ionisation', slug: 'acids-amines-ionisation' },
           ],
         },
         {
           label: 'The reactions of biology',
           cls: 'a3',
           chapters: [
-            { n: 13, q: 'What is charged at body pH?', t: 'Acids, amines, ionisation', slug: 'acids-amines-ionisation' },
             { n: 14, q: 'What makes C=O reactive?', t: 'Carbonyl chemistry', slug: 'carbonyl-chemistry' },
             { n: 15, q: 'How are molecules joined and split?', t: 'Condensation and hydrolysis', slug: 'condensation-hydrolysis' },
           ],

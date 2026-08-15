@@ -58,7 +58,7 @@ Paper needs a convention to show handedness. In **wedge-and-dash** drawing, a so
 The amino acid alanine, twice. The drawings differ only in the wedge: the two molecules differ only in handedness.
 :::
 
-A flat drawing can only assert the difference; rotating the real shapes shows it. The viewer below holds both alanines. Look at each one alone, rotating about its chiral centre, then superimpose them. The superimposed view is the best match possible: three of the four groups lie together, and the last pair, highlighted, points opposite ways.
+A flat drawing can only assert the difference; rotating the real shapes shows it. The viewer below holds both alanines. Look at each one alone, rotating about its chiral centre, then superimpose them. The superimposed view is the best match possible: three of the four groups lie together, and the last pair, highlighted, points opposite ways. The match has a price: one alanine has been turned over to bring three groups together, and turning over is what a surface never allows, as the three-point picture below shows.
 
 :::{chem-superpose} L-alanine|D-alanine
 :src: /structures/alanine-pair.sdf

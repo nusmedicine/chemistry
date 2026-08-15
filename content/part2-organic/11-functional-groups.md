@@ -24,7 +24,20 @@ One skeleton, four substances. The highlighted atoms are the functional group, a
 
 A **functional group** is a small cluster of atoms, attached to a carbon skeleton, that does the molecule's chemistry. The skeleton sets size and shape; the groups set behaviour.
 
-A group behaves the same way wherever it sits. A carboxyl donates its proton whether it hangs on vinegar's two carbons or on a fatty acid's eighteen, and a hydroxyl hydrogen-bonds with water on ethanol and on glucose alike. About ten clusters, each with a one-line behaviour, cover nearly every drug and biomolecule.
+A group behaves the same way wherever it sits. A carboxyl donates its proton whether it hangs on vinegar's two carbons or on a fatty acid's eighteen, and a hydroxyl hydrogen-bonds with water on ethanol and on glucose alike. Ten clusters, each with a one-line behaviour, cover nearly every drug and biomolecule, and the two sections that follow take them by element:
+
+| Group | On paper | One-line behaviour |
+| --- | --- | --- |
+| hydroxyl | OH on carbon | hydrogen-bonds, pulling a molecule towards water |
+| ether | C–O–C | quiet link, with no proton to donate |
+| aldehyde | C=O at a chain end | reactive centre |
+| ketone | C=O mid-chain | reactive centre |
+| carboxyl | C=O and OH on one carbon | the acid: donates its proton |
+| ester | C=O beside O–C | a link water can split, and small ones smell of fruit |
+| amine | N with its spare pair showing | the base: collects protons |
+| amide | N beside an intact C=O | no base, but a rigid, stable link |
+| thiol | SH on carbon | can pair sulfur-to-sulfur |
+| phosphate | P in a cage of oxygens | charged at body pH, and links backbones |
 
 ## The oxygen groups
 
@@ -51,21 +64,6 @@ Nitrogen bonded into a skeleton with its spare electron pair showing is an **ami
 An SH in place of the OH makes a **thiol**, hydroxyl's sulfur cousin, a modest group with a strong smell. Ethanethiol is the stench deliberately added to LPG so that a leak can be smelt at once. Two thiols can also bond sulfur-to-sulfur, and Part III uses that bond to staple proteins into shape.
 
 Phosphorus in a cage of oxygens is the **phosphate** group. It is negatively charged at body pH, and the charge does the work: it keeps molecules locked inside cells and makes backbones repel each other. Phosphate links the units of DNA, and it is the group transferred from ATP when energy coupling is done chemically.
-
-## The ten groups at a glance
-
-| Group | On paper | One-line behaviour |
-| --- | --- | --- |
-| hydroxyl | OH on carbon | hydrogen-bonds, pulling a molecule towards water |
-| ether | C–O–C | quiet link, with no proton to donate |
-| aldehyde | C=O at a chain end | reactive centre |
-| ketone | C=O mid-chain | reactive centre |
-| carboxyl | C=O and OH on one carbon | the acid: donates its proton |
-| ester | C=O beside O–C | a link water can split, and small ones smell of fruit |
-| amine | N with its spare pair showing | the base: collects protons |
-| amide | N beside an intact C=O | no base, but a rigid, stable link |
-| thiol | SH on carbon | can pair sulfur-to-sulfur |
-| phosphate | P in a cage of oxygens | charged at body pH, and links backbones |
 
 ## Water or fat
 

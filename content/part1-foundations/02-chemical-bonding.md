@@ -62,14 +62,14 @@ An atom shares once for each electron it needs, which fixes how many bonds each 
 | N | 2, 5 | 3 | 3 | NH₃ (the sharpness of cleaning ammonia) |
 | C | 2, 4 | 4 | 4 | CH₄ (cooking gas) |
 
-These four numbers return throughout Part II. Carbon's four bonds are why it can build frameworks of any size while the other elements decorate them. Sulphur usually shares twice, and phosphorus is more flexible. Part II returns to both.
+These four numbers return throughout Part II. Carbon's four bonds are why it can build frameworks of any size while the other elements decorate them. Sulfur usually shares twice, and phosphorus is more flexible. Part II returns to both.
 
 ## Electronegativity: sharing is rarely equal
 
 Hydrogen shares equally with hydrogen because the two atoms pull equally. Different elements pull differently, and the pull an atom exerts on shared electrons is its **electronegativity**.
 
 :::{figure} figures/electronegativity.svg
-:alt: Bar chart of electronegativity for potassium 0.82, sodium 0.93, calcium 1.00, magnesium 1.31, phosphorus 2.19, hydrogen 2.20, carbon 2.55, sulphur 2.58, nitrogen 3.04, chlorine 3.16 and oxygen 3.44, with metals marked as weak pullers and oxygen and nitrogen as the strong pullers.
+:alt: Bar chart of electronegativity for potassium 0.82, sodium 0.93, calcium 1.00, magnesium 1.31, phosphorus 2.19, hydrogen 2.20, carbon 2.55, sulfur 2.58, nitrogen 3.04, chlorine 3.16 and oxygen 3.44, with metals marked as weak pullers and oxygen and nitrogen as the strong pullers.
 The pulling order for the body's elements. The metals barely hold their outer electrons, and the pull strengthens steadily across to oxygen.
 :::
 

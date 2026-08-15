@@ -12,7 +12,7 @@
     Na: { z: 11, name: 'sodium', shells: [2, 8, 1], note: 'one spare outer electron — gives it up to become Na⁺; half of table salt, dissolved in every body fluid' },
     Mg: { z: 12, name: 'magnesium', shells: [2, 8, 2], note: 'two spare — becomes Mg²⁺; at the centre of every chlorophyll molecule, a helper in your cells' },
     P: { z: 15, name: 'phosphorus', shells: [2, 8, 5], note: 'shares; the backbone of DNA and of ATP' },
-    S: { z: 16, name: 'sulphur', shells: [2, 8, 6], note: 'shares; two amino acids, and the smell of boiled eggs' },
+    S: { z: 16, name: 'sulfur', shells: [2, 8, 6], note: 'shares; two amino acids, and the smell of boiled eggs' },
     Cl: { z: 17, name: 'chlorine', shells: [2, 8, 7], note: 'one short of eight — takes one to become Cl⁻; the other half of table salt' },
     K: { z: 19, name: 'potassium', shells: [2, 8, 8, 1], note: 'one spare — becomes K⁺; bananas, and every nerve signal you fire' },
     Ca: { z: 20, name: 'calcium', shells: [2, 8, 8, 2], note: 'two spare — becomes Ca²⁺; bones, teeth, muscle contraction' },

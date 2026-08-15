@@ -9,7 +9,7 @@ Sugars, fats, proteins and nucleotides now read as skeletons, groups and links. 
 By the end of this chapter you can:
 
 1. Explain why the body burns glucose in about thirty steps rather than one, and where the released energy goes.
-2. Recognise the recurring moves in any pathway step: hydride transfer to NAD⁺, phosphoryl transfer, acyl transfer through a thioester, carbon–carbon change beside a carbonyl, and the small adjustments between them.
+2. Recognise the seven recurring moves in any pathway step: hydride transfer to NAD⁺, phosphate transfer, acyl transfer through a thioester, carbon–carbon change beside a carbonyl, decarboxylation, the small repositionings between them, and transamination.
 3. Explain what makes ATP, NADH and acetyl-CoA useful as carriers, and read the "high-energy bond" of lecture slides correctly.
 4. Distinguish a steady state from an equilibrium, and state why a living cell is never at equilibrium.
 
@@ -22,7 +22,17 @@ A gram of glucose releases about 16 kJ when it burns (food labels round carbohyd
 The flame and the cell release the same energy between the same endpoints. The staircase is what makes capture possible.
 :::
 
-The steps repeat. Across glucose burning, fat burning and the rest of central metabolism, nearly every arrow on the chart is one of half a dozen chemical moves, and each move is chemistry already met.
+The steps repeat. Across glucose burning, fat burning and the rest of central metabolism, nearly every arrow on the chart is one of seven chemical moves, each of them chemistry already met, and the sections that follow take them in this order:
+
+| Move | What changes | The chemistry it reuses |
+| --- | --- | --- |
+| hydride transfer | C–OH becomes C=O; NAD⁺ becomes NADH | the carbon oxidation ladder |
+| phosphate (phosphoryl) transfer | an anhydride opens, a phosphoester forms | ATP's two link types |
+| acyl transfer | an acetyl swaps its thioester for a new partner | ester chemistry, minus the calming oxygen |
+| C–C make or break | a bond forms or splits beside a C=O | carbonyl polarisation |
+| decarboxylation | a carboxyl leaves as CO₂ | the same carbonyl neighbourhood |
+| hydration and isomerisation | water across a C=C; a C=O reposition | small repositioning steps, no rung changed |
+| transamination | an amino group changes skeletons via an imine | imine formation and hydrolysis |
 
 ## Electrons leave as hydride
 
@@ -51,7 +61,7 @@ Sulfur is the working choice for a reason met with amides. An amide is steadied 
 An acyl group leaving its thioester for an incoming alcohol. The sulfur departs as a free thiol, ready to collect the next acyl group.
 :::
 
-## Carbon bonds change beside carbonyls
+## Carbon skeletons change beside carbonyls
 
 Splitting a six-carbon sugar into three-carbon halves, and building a sixteen-carbon fatty acid two carbons at a time, both need carbon–carbon bonds made and broken, and central metabolism does all of it in one location: next to a C=O.
 
@@ -69,21 +79,11 @@ The exhaust leaves by the matching route. A carboxyl sitting next to a C=O, or w
 Decarboxylation, drawn for the case with one carbon between carboxyl and C=O: the carboxyl departs as CO₂.
 :::
 
-Between the big moves sit small adjustments: water added or removed across a C=C, and the C=O itself shifted one carbon along the chain by isomerisation. Neither changes the oxidation count; they reposition groups so the next big move lines up.
+Between those bond-making and bond-breaking moves sit small adjustments: water added or removed across a C=C, and the C=O itself shifted one carbon along the chain by isomerisation. Neither changes the oxidation count; they reposition groups so the next big move lines up.
+
+## Nitrogen moves through an imine
 
 Nitrogen also moves by chemistry already met. An amine plus a carbonyl gives an imine, and water undoes an imine, so an amino group can be passed from one carbon skeleton to another through an imine intermediate. This is **transamination**, the routine move of amino acid metabolism, and the carbonyl doing the passing belongs to pyridoxal phosphate, vitamin B6's working form. A vitamin B6 deficiency is felt first in nitrogen handling for that reason.
-
-## The moves at a glance
-
-| Move | What changes | The chemistry it reuses |
-| --- | --- | --- |
-| hydride transfer | C–OH becomes C=O; NAD⁺ becomes NADH | the carbon oxidation ladder |
-| phosphoryl transfer | an anhydride opens, a phosphoester forms | ATP's two link types |
-| acyl transfer | an acetyl swaps its thioester for a new partner | ester chemistry, minus the calming oxygen |
-| C–C make or break | a bond forms or splits beside a C=O | carbonyl polarisation |
-| decarboxylation | a carboxyl leaves as CO₂ | the same carbonyl neighbourhood |
-| hydration and isomerisation | water across a C=C; a C=O reposition | small repositioning steps, no rung changed |
-| transamination | an amino group changes skeletons via an imine | imine formation and hydrolysis |
 
 ## Carriers, loaded and waiting
 

@@ -1,10 +1,8 @@
 # Acids, bases, and buffers
 
 :::{chem-bridge} chapters 6 and 7
-Where reversible reactions rest, and how quickly they get there, are both settled questions now. Those tools meet the reaction medicine cares most about: a proton leaving one molecule and joining another. The constants acquire special names along the way, but every one of them is an equilibrium constant.
+Where reversible reactions rest, and how quickly they get there, are both settled questions now. Those tools meet the reaction medicine cares most about: a proton leaving one molecule and joining another. The constants acquire special names along the way, but every one of them is an equilibrium constant, and acids, bases and buffers are this chapter's subject.
 :::
-
-Your arterial blood holds its pH between 7.35 and 7.45 — through sleep, sprints, and every meal you have ever eaten. Pure water sits at 7.0, and if your blood ever matched it, you would be in intensive care. The chemistry that pins blood pH is built from familiar things: vinegar, stomach acid, and what happens to your breathing when you run for a bus.
 
 ## Learning objectives
 
@@ -95,7 +93,7 @@ In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\math
 
 ## Buffers
 
-Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet blood pH barely moves. The reason is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
+Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet arterial pH holds between 7.35 and 7.45 through sleep, sprints, and every meal you have ever eaten. If it ever matched pure water's 7.0, you would be in intensive care. The reason it never does is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
 
 Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is the Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
 

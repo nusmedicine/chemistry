@@ -29,7 +29,7 @@ Amines follow the same rule from the other side. The usual convention covers the
 Charge against pH for the two ionisable groups. Blood pH falls between the two p*K*{sub}`a` regions, so at 7.4 carboxyls are negative and amines are positive.
 :::
 
-Blood pH sits in the gap between the two ranges, and the placement decides everything: **at pH 7.4, carboxyls have already donated their protons and sit negative, while amines have collected theirs and sit positive.** Nearly every aspirin molecule in your blood is negative and nearly every adrenaline molecule positive, though neither is ever drawn that way, and the neutral structures on paper describe minority forms.
+Blood pH sits in the gap between the two ranges, and the placement decides everything: **at pH 7.4, carboxyls have already donated their protons and sit negative, while amines have collected theirs and sit positive.** Nearly every aspirin molecule in your blood is negative and nearly every adrenaline molecule positive. Chemists say the acid has *dissociated* and pharmacologists that the drug is *ionised*, two words for the one event, a molecule gaining a charge by losing or taking a proton. Neither is ever drawn that way, and the neutral structures on paper describe minority forms.
 
 The explorer below is the same two-pool picture you used for vinegar, now loaded with aspirin. Its carboxyl p*K*{sub}`a` is 3.5, so slide up to 7.4 and watch how little neutral aspirin remains:
 

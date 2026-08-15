@@ -194,6 +194,24 @@ captures the whole stack recipe for reuse in other projects.
   paragraph and keeps its length; the body-water worked example cashes
   ch 5's Doses pointer. Still open (REVIEW §H): definition-first section
   openers in about a dozen places — a judgement pass, not a mechanical one.
+- **The site is styled by [styles/custom.css](styles/custom.css)** (August 2026,
+  user decision after three mockups). MyST's book-theme is deliberately minimal
+  Tailwind, so out of the box the widgets looked more designed than the prose
+  around them. The chosen direction ("modern docs") keeps the sans body but adds
+  a real type scale, an accent matched to the widgets' own palette, top-ruled
+  H2s, an accent tick on H3s (so the member sections of a run read as
+  subordinate), tables as cards, admonitions matched to the widget cards, and a
+  sidebar where parts are quiet uppercase labels and the current chapter is a
+  filled pill. Rejected: an editorial serif treatment (its serif body fought the
+  widgets' sans UI, and most chapters carry widgets) and an NUS-branded blue/
+  orange scheme (would need a steer on official marks). Wired via
+  `site.options.style`, served as /myst-theme.css, subpath-safe.
+  **Three gotchas for anyone editing it:** there is no `.prose` wrapper (body
+  content is `article.content`, children unclassed); sidebar part headers are
+  `div.myst-toc-item` while chapter links are `a.myst-toc-item`; and the
+  theme's `article-grid` already centres the body column (measured 364–997 in
+  a 1440 viewport), so do not "fix" the layout — an earlier read of it as
+  left-hugging was an artefact of a downscaled screenshot.
 - **RDKit legends must be plain ASCII.** RDKit draws legends in its own
   built-in font and silently drops glyphs it lacks: an em dash renders as
   a blank gap and a Greek letter vanishes. Seven ch 16 legends had shipped

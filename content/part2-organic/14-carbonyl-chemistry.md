@@ -17,9 +17,9 @@ By the end of this chapter you can:
 
 The C=O of aldehydes and ketones has three properties that between them explain all of its reactions:
 
-- **Flat.** The carbonyl carbon has three neighbours, not four. Three groups spread out flat, about 120° apart, which leaves both faces of the carbon exposed.
-- **Polarised.** Oxygen out-pulls carbon, 3.44 against 2.55, so both shared pairs sit towards the oxygen: δ− on O, δ+ on C.
-- **Openable.** The double bond's second pair can retreat onto the oxygen, letting a newcomer bond to the carbon without any atom leaving the molecule.
+- Flat. The carbonyl carbon has three neighbours, not four. Three groups spread out flat, about 120° apart, which leaves both faces of the carbon exposed.
+- Polarised. Oxygen out-pulls carbon, 3.44 against 2.55, so both shared pairs sit towards the oxygen: δ− on O, δ+ on C.
+- Openable. The double bond's second pair can retreat onto the oxygen, letting a newcomer bond to the carbon without any atom leaving the molecule.
 
 An exposed, positively polarised carbon attracts anything electron-rich.
 
@@ -40,6 +40,8 @@ Nothing has left the molecule: the newcomer added *across* the double bond. And 
 Water's own addition gives the **hydrate**. Dissolve formaldehyde, the simplest aldehyde, in water, and more than 99.9% of it adds a water across its C=O to become CH₂(OH)₂, water simply adding across the C=O with nothing lost. Hydrates lead nowhere in biology, but they show the pattern at its barest, and the attackers that matter follow it step for step.
 
 ## One reaction, four products
+
+Water, an alcohol and an amine each add to the same C=O and each leaves a different product behind. Water's case has just been shown, and the three sections that follow take the hemiacetal, the acetal and the imine in turn:
 
 | Attacker | Product | What the carbon then holds | Undone by water alone? |
 | --- | --- | --- | --- |

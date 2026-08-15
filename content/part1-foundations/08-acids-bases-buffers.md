@@ -91,7 +91,7 @@ The same explorer set up for a base, the ammonia in household cleaner:
 
 In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross the oily interior of a cell membrane. Part III follows that difference into how medicines move through the body.
 
-## Buffers
+## How buffers work
 
 Your body produces acid continuously, CO₂ from every cell and lactic acid from working muscle. Yet arterial pH holds between 7.35 and 7.45 through sleep, sprints, and every meal you have ever eaten. If it ever matched pure water's 7.0, you would be in intensive care. The reason it never does is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
 
@@ -111,7 +111,7 @@ The flat stretch of the curve is the buffer at work: base pours in, pH creeps. T
 $10^{7.0 - 6.8} = 10^{0.2} \approx 1.6$. The two forms are nearly balanced, since phosphate sits close to its p*K*{sub}`a` at this pH, which is where a buffer is strongest. Phosphate is one of the main buffers inside cells.
 :::
 
-## The bicarbonate system: a mediocre buffer with excellent connections
+## Blood's buffer: bicarbonate, mediocre alone, with excellent connections
 
 By the p*K*{sub}`a` ± 1 rule, bicarbonate should be a poor buffer for blood: its apparent p*K*{sub}`a` of 6.1 lies 1.3 units below pH 7.4. It is nonetheless the body's principal extracellular buffer, because neither partner is trapped in the solution:
 

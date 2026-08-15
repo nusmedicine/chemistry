@@ -35,7 +35,7 @@ Your atoms, counted. Four elements account for 99 of every 100.
 
 | Tier | Elements | Where you meet them |
 | --- | --- | --- |
-| The big six (**CHNOPS**) | carbon, hydrogen, nitrogen, oxygen, phosphorus, sulphur | water and every biological molecule: sugars, fats, proteins, DNA |
+| The big six (**CHNOPS**) | carbon, hydrogen, nitrogen, oxygen, phosphorus, sulfur | water and every biological molecule: sugars, fats, proteins, DNA |
 | Dissolved ions | sodium, potassium, calcium, magnesium, chlorine | sweat, sports drinks, bones and teeth, nerve signals |
 | Trace elements | iron, zinc, copper, iodine, selenium and a few more | red meat and blood (iron), iodised salt (iodine), in small amounts with specific jobs |
 
@@ -58,11 +58,11 @@ Helium (2) and neon (2, 8) have exactly full outer shells, and they react with n
 
 Every other element falls short of it, and there are only three ways to make up the difference:
 
-- **Lose the spares.** Sodium (2, 8, 1) sheds one electron, leaving the full 2, 8 beneath. Losing one negative charge leaves it positive: it is now an **ion**, a charged atom, written Na⁺.
-- **Fill the gaps.** Chlorine (2, 8, 7) takes one electron to complete its eight, gaining a negative charge: Cl⁻.
-- **Share.** Carbon (2, 4) is four short, too many to gain and too many to lose. It completes its shell by sharing electrons with neighbours, and sharing is a bond, the subject of the next chapter.
+- Lose the spares. Sodium (2, 8, 1) sheds one electron, leaving the full 2, 8 beneath. Losing one negative charge leaves it positive: it is now an **ion**, a charged atom, written Na⁺.
+- Fill the gaps. Chlorine (2, 8, 7) takes one electron to complete its eight, gaining a negative charge: Cl⁻.
+- Share. Carbon (2, 4) is four short, too many to gain and too many to lose. It completes its shell by sharing electrons with neighbours, and sharing is a bond, the subject of the next chapter.
 
-Table salt is routes one and two meeting: every grain is Na⁺ and Cl⁻ ions packed together, each with a full outer shell. Dissolve the grain in water, or in you, and the ions drift apart and travel independently. The sodium, potassium, calcium and chloride on a sports-drink label are these travelling ions. The label calls them **electrolytes**.
+Table salt is the first two of those ways meeting: every grain is Na⁺ and Cl⁻ ions packed together, each with a full outer shell. Dissolve the grain in water, or in you, and the ions drift apart and travel independently. The sodium, potassium, calcium and chloride on a sports-drink label are these travelling ions. The label calls them **electrolytes**.
 
 ## The periodic table
 

@@ -48,9 +48,11 @@ Energies of this size are quoted in **kilojoules per mole** (kJ/mol), and the sh
 
 Burning sugar has a high activation energy, and at room temperature almost no collision in the bowl covers it, so a steeply downhill reaction runs at no measurable rate. A flame changes the arithmetic locally: it heats one patch of sugar until collisions there do clear the barrier, and the energy those first reactions release heats the next patch. After ignition the burning supplies its own activation energy, which is why fires spread.
 
-Temperature sets the pace because it sets the collisions. Warmer molecules move faster: they collide somewhat more often, and a much larger fraction of the collisions carries enough energy to cross the barrier. A working rule: near room temperature, a 10 °C rise roughly doubles the rate of many reactions. A refrigerator runs the rule in reverse: at 4 °C instead of a Singapore kitchen's 30 °C, the reactions that spoil food run several-fold slower. That slowdown is what a fridge is for. Your body holds itself at 37 °C for the matching reason: rates depend on temperature, and the body needs its rates dependable.
+## Two ways to change the pace
 
-## Catalysts
+A reaction runs faster when more collisions clear the barrier, and there are two ways to arrange that: heat the mixture, or lower the barrier itself.
+
+Temperature sets the pace because it sets the collisions. Warmer molecules move faster: they collide somewhat more often, and a much larger fraction of the collisions carries enough energy to cross the barrier. A working rule: near room temperature, a 10 °C rise roughly doubles the rate of many reactions. A refrigerator runs the rule in reverse: at 4 °C instead of a Singapore kitchen's 30 °C, the reactions that spoil food run several-fold slower. That slowdown is what a fridge is for. Your body holds itself at 37 °C for the matching reason: rates depend on temperature, and the body needs its rates dependable.
 
 The hydrogen peroxide (H₂O₂) sold in pharmacies as a wound rinse keeps for months in its brown bottle, decomposing into water and oxygen only slowly. Dabbed on a grazed knee, it foams white within seconds. The reaction is the same in both places, and so is its ΔG. What the knee adds is a different route.
 
@@ -70,7 +72,7 @@ The two quantities move independently, and the explorer below separates them. Dr
 :ea: 75
 :::
 
-The body's catalysts are **enzymes**: proteins, each shaped to catalyse one particular reaction and little else. The speed-ups are enormous, turning years into milliseconds, and the selectivity is what turns speed into control. A cell holds hundreds of possible downhill reactions, nearly all of them stalled behind their barriers. Which ones run, and how fast, is decided by which enzymes are present and active: glucose keeps for years in a jar, while the same glucose entering a cell is dismantled within seconds, one enzyme-guided step at a time. The dismantling was energetically allowed all along, and enzymes settle when it happens.
+The body's catalysts are **enzymes**: proteins, each shaped to catalyse one particular reaction and little else, and catalase is one of them. The speed-ups are enormous, turning years into milliseconds, and the selectivity is what turns speed into control. A cell holds hundreds of possible downhill reactions, nearly all of them stalled behind their barriers. Which ones run, and how fast, is decided by which enzymes are present and active: glucose keeps for years in a jar, while the same glucose entering a cell is dismantled within seconds, one enzyme-guided step at a time. The dismantling was energetically allowed all along, and enzymes settle when it happens.
 
 ## Coupled reactions and ATP
 

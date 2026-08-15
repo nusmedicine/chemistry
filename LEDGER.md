@@ -66,7 +66,11 @@ Notation: K, square brackets [A] for concentration in expressions.
 
 Terms: ΔG (Gibbs energy change), spontaneous (energetically allowed),
 activation energy, rate (of reaction), catalyst, catalase, enzyme,
-coupled reactions, ATP/ADP, kilojoule per mole as the unit of reaction
+coupled reactions, ATP/ADP, phosphate group as the thing that passes between
+a coupled pair (named here, with its chemistry deferred), the shared
+intermediate (the starting material with ATP's outer phosphate attached,
+more reactive than it was, and the molecule that goes on to the product),
+kilojoule per mole as the unit of reaction
 energies and barriers (moved forward from ch 9, which used to introduce kJ
 first), the share of collisions carrying at least the activation energy
 (quoted at body temperature, collapsing as the barrier grows; rate depends

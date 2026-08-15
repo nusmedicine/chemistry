@@ -60,6 +60,16 @@ one.
 :ea: 75
 :::
 
+## Coupled pathway
+
+Coupling stepped through, with the molecules above and the energy of the whole
+mixture below. The route is drawn as one continuous path through a shared
+intermediate rather than a climb beside a drop, and the phosphate is an object
+that moves rather than anything labelled "energy".
+
+:::{chem-coupling}
+:::
+
 ## Ion trapping explorer
 
 One population of molecules shared between two compartments of equal volume,

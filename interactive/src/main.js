@@ -16,6 +16,7 @@ import './Superpose.svelte';
 import './Zwitterion.svelte';
 import './IonPartition.svelte';
 import './EnergyProfile.svelte';
+import './Coupling.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -47,6 +48,7 @@ const WIDGETS = {
   'chem-zwitterion': ['label', 'acid', 'base'],
   'chem-partition': ['label', 'pka', 'kind', 'side', 'home', 'homeph', 'ph', 'min', 'max'],
   'chem-profile': ['label', 'dg', 'ea', 'min', 'max'],
+  'chem-coupling': [],
 };
 
 const upgraded = new WeakSet();

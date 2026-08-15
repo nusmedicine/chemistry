@@ -168,6 +168,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-roadmap}` | Part roadmap (arg = part number, 1–3): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 | `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs plus a spin toggle; the fourth substituent stays highlighted in every tab; second SDF record pre-aligned at build time onto three substituent anchors; camera pivots on the chiral centre | Ch 12 |
+| `{chem-coupling}` | Coupled pathway stepped through (Next/Back): molecules above, energy of the whole mixture below. Draws one continuous route through a shared intermediate (A → A–P → B) instead of a climb beside a drop, moves the phosphate as an object, and writes water and free phosphate into every stage. Replaced `energy-coupling.svg` outright | Ch 7 |
 | `{chem-profile}` | Energy-profile explorer: ΔG and the activation barrier on independent sliders, catalyst toggle lowering the barrier with ΔG untouched (uncatalysed curve kept as a dashed ghost). Reports the Maxwell–Boltzmann share of collisions carrying enough energy, exp(−Ea/RT); quotes no rate, timescale or speed-up factor, because a profile does not fix one | Ch 7 |
 | `{chem-partition}` | Ion-trapping explorer: one population of molecules across a membrane between two equal-volume compartments, only the uncharged form crossing; one compartment's pH on the slider, per-side uncharged share ("1 in 7900 uncharged") and the steady-state concentration ratio | Ch 19 |
 | `{chem-zwitterion}` | Two-group ionisation explorer in the ionisation-explorer idiom: three pools (cation ⇌ zwitterion ⇌ anion) with molecules migrating as pH slides, group badges with per-group percentages, average net charge; the doubly-neutral form (~1 in 10⁷) is deliberately omitted | Ch 13 |
@@ -284,11 +285,26 @@ reused tabs restore old slider/form state, which can look like a bug.
    M5 items — question bank, clinical verification of every anchor number,
    figure polish, external review.
 3. **Widget candidates from the August 2026 review.** The ch 7
-   energy-profile explorer is **built** (`{chem-profile}`). Still open, in
-   order: a steady-state vs equilibrium tank for ch 17; a click-a-vertex
+   energy-profile explorer and the ch 7 coupled-pathway widget are **built**
+   (`{chem-profile}`, `{chem-coupling}`). Still open, in order: a
+   steady-state vs equilibrium tank for ch 17; a click-a-vertex
    implicit-hydrogen drill for ch 10, reusing the `chem-groupspot`
    machinery. Rejected as duplicative: a Kd slider for ch 18, a 3D
-   before-and-after for ch 14, an equation balancer for ch 4.
+   before-and-after for ch 14, an equation balancer for ch 4. An
+   auto-playing variant of `{chem-coupling}` (no clicking) was raised and
+   deferred; its step state is a single index with advance()/back(), so a
+   timer can drive it without restructuring.
+- **Coupling is drawn as a shared intermediate, never as two arrows.**
+  The retired `energy-coupling.svg` put a climb beside a bigger ATP drop,
+  the form the education literature ties to the idea that ATP releases
+  energy for another reaction to collect (hydrolysis in isolation would
+  only warm the solution). Instructors who explain this well use phosphoryl
+  transfer through a common intermediate instead; experiment also shows
+  figures that write water and the formed bonds into the reaction improve
+  student answers. Ch 7 now names the phosphate as the thing that passes,
+  and ch 17's "coupling, performed in a single reaction" lands as a
+  continuation rather than a correction. Sources are in the git log for
+  this change.
 - **A profile cannot give a rate, and no widget may imply otherwise.**
   Building `{chem-profile}` turned up a real hazard: the first draft
   labelled barrier heights with timescales ("years at body temperature"),

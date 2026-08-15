@@ -354,9 +354,27 @@ const profile = {
   },
 };
 
+const coupling = {
+  name: 'chem-coupling',
+  doc: 'A coupled pathway stepped through: molecules above, energy of the whole mixture below. Draws one continuous route through a shared intermediate rather than a climb beside a drop, and moves the phosphate as an object rather than labelling anything "energy".',
+  run() {
+    // No-JS fallback carries the sequence in words, since this widget replaces
+    // a figure rather than accompanying one.
+    const fallback =
+      '<p>A coupled pathway, step by step:</p><ol>' +
+      '<li>A on its own would have to climb 15 kJ/mol to reach B, so nothing happens.</li>' +
+      '<li>ATP joins the mixture, carrying three phosphates in a row.</li>' +
+      '<li>ATP hands its outer phosphate to A. What is left is ADP, and A has become A–P, a different and more reactive molecule.</li>' +
+      '<li>Water splits the phosphate off A–P, leaving B and free phosphate, below where the mixture started.</li>' +
+      '<li>End to end: A + ATP + water becomes B + ADP + phosphate, and the climb of +15 and the drop of −30 add to −15 kJ/mol along one pathway.</li>' +
+      '</ol><p>No energy is handed over as a separate thing. The phosphate moves, and the molecule it lands on is the one that goes on to the product.</p>';
+    return [{ type: 'html', value: `<div class="chem-widget chem-coupling">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile, coupling],
 };
 
 export default plugin;

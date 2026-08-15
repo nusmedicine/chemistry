@@ -15,7 +15,7 @@ By the end of this chapter you can:
 
 ## The burn, taken in steps
 
-A gram of glucose releases about 16 kJ when it burns, and the figure is identical whether the burning happens in a flame or in you: ΔG depends on start and finish, never on the route. The routes could hardly differ more. A flame takes the whole drop in one leap and loses everything as heat. The body takes the identical drop as a staircase of about thirty enzyme-catalysed steps, each one small, and at particular steps the energy is captured rather than lost: loaded onto ATP, or removed as an electron pair on NADH for the electron transport chain to convert later.
+A gram of glucose releases about 16 kJ when it burns (food labels round carbohydrate as a class to 17), and the figure is identical whether the burning happens in a flame or in you: ΔG depends on start and finish, never on the route. The routes could hardly differ more. A flame takes the whole drop in one leap and loses everything as heat. The body takes the identical drop as a staircase of about thirty enzyme-catalysed steps, each one small, and at particular steps the energy is captured rather than lost: loaded onto ATP, or removed as an electron pair on NADH for the electron transport chain to convert later.
 
 :::{figure} figures/stepwise-burn.svg
 :alt: Two energy diagrams with the same start and end levels, glucose plus oxygen above and carbon dioxide plus water below. On the left, a single red arrow drops the full height, labelled one drop, all of it heat. On the right, the drop is a staircase of ten small steps, with small arrows at four steps capturing energy as NADH or ATP.

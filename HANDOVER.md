@@ -9,7 +9,9 @@ points to are the source of truth — this file is the map, not the territory.
 An online textbook, **Chemistry Foundations for Medicine**: the general and
 organic chemistry an incoming NUS Medicine student with ~O-level chemistry needs
 before biochemistry and pharmacology. Built with Jupyter Book 2 (the MyST
-engine) plus interactive Svelte widgets. Local git only; no remote yet.
+engine) plus interactive Svelte widgets. Published at
+https://nusmedicine.github.io/chemistry/ from github.com/nusmedicine/chemistry
+(GitHub Actions deploy on every push to master; see CLAUDE.md).
 
 ## Read in this order
 
@@ -328,8 +330,16 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Open questions
 
-- Deployment target (GitHub Pages vs Netlify) unchosen; BASE_URL handling in
-  the postbuild script exists but is untested under a subpath.
+- Deployment is settled (August 2026): GitHub Pages project site under the
+  /chemistry subpath, built by .github/workflows/deploy.yml with
+  BASE_URL=/chemistry; widget assets resolve relative to the bundle URL
+  (interactive/src/lib/assetUrl.js), verified live. The github-pages
+  environment allows master (added by API; the auto-created policy only
+  allowed main). The action versions (checkout/setup-node v4) trigger a
+  Node-20 deprecation annotation; bump when convenient. The index page tab
+  title doubles the site name ("Chemistry Foundations for Medicine -
+  Chemistry Foundations for Medicine") because index.md's H1 equals the site
+  title; cosmetic.
 - mystmd may ship `site.options.scripts` (myst-theme#437) — if it lands, the
   loader-injection step can be simplified away.
 

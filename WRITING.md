@@ -50,13 +50,20 @@ pass the checklist at the bottom before it is committed.
   a book.
 - One idea per paragraph. Vary paragraph length deliberately — a one-sentence
   paragraph is a legitimate emphasis tool.
-- Prose is the default. Bullet lists only for true enumerations (a set of named
-  things), never to avoid writing connected paragraphs. No bolded lead-in phrases
-  on every bullet — with one sanctioned exception: the "Where this leads" list
+- Prose carries explanation, but a chapter is not a continuous story: use a
+  **table** wherever a family of things is best compared side by side (a set
+  of reactions, products, properties), and **bullets or numbered steps** for
+  rules, procedures, and recognisable patterns. Structure the material for
+  scanning and revision, not only for reading through. Never use a list just
+  to avoid writing a connected paragraph, and no bolded lead-in phrases on
+  every bullet — with one sanctioned exception: the "Where this leads" list
   closes each chapter as a bold-labelled enumeration of **two to four** items,
-  one per clinical application. No lead-in sentence above the bullets (the old
-  "Three previews of later chapters:" is retired), and the bold labels vary in
-  shape — not every label an "AbstractNoun is AbstractNoun" equation.
+  one per clinical application. No lead-in sentence above the bullets, and
+  the bold labels vary in shape.
+- **No protagonist molecules.** A single example (glucose, aspirin) may
+  anchor a section; it must not thread through the whole chapter as its
+  running story. The chapter's spine is the chemistry named in its learning
+  objectives; examples serve sections, one at a time.
 - Sentence-case headings ("Why buffers resist pH change"), no Title Case, no
   "Topic: Clever Subtitle" colon constructions. Most headings are plain
   nominal ("Activation energy"); an aphoristic sentence-heading or a glossed
@@ -97,7 +104,12 @@ pass the checklist at the bottom before it is committed.
   applications appear only as brief forward pointers ("chapter 17 turns this into
   pharmacology"), with the full treatment deferred to Part III. Resist reaching
   for clinical material early just because the audience is medical students —
-  one new idea at a time.
+  one new idea at a time. Concretely: in Parts I–II a clinical fact is an
+  anchor of **at most a sentence** or a "Where this leads" bullet, never a
+  teaching section; the PRD's italicised *Bridge* items for each chapter are
+  pointers to honour, not content to teach. When a draft section explains a
+  lab test, a disease, or a drug's behaviour in Part II, move it to the
+  pointers and keep the chemistry.
 
 ## Self-checks: interactive multiple-choice
 

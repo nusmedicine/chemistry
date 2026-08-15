@@ -32,7 +32,7 @@ import './Zwitterion.svelte';
 const WIDGETS = {
   'chem-ionisation': ['pka', 'kind', 'label', 'start'],
   'chem-mol3d': ['src', 'format', 'view', 'label', 'height', 'zoom'],
-  'chem-titration': ['pka', 'label', 'ca', 'cb', 'va'],
+  'chem-titration': ['pka', 'pka2', 'label', 'ca', 'cb', 'va'],
   'chem-mcq': ['data'],
   'chem-progress': [],
   'chem-atom': ['element'],

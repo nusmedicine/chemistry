@@ -5,23 +5,47 @@
   import { line } from 'd3-shape';
 
   // Weak acid (conc `ca` M, volume `va` mL) titrated with strong base (conc `cb` M).
-  let { pka = '4.76', label = 'a weak acid', ca = '0.1', cb = '0.1', va = '25' } = $props();
+  // With `pka2` set, the sample is instead a fully protonated amino acid
+  // (H2A+, supplied as its salt) with two ionisable groups: the curve then
+  // shows two buffer plateaus and two equivalence points.
+  let { pka = '4.76', pka2 = '', label = 'a weak acid', ca = '0.1', cb = '0.1', va = '25' } = $props();
+
+  let diprotic = $derived(pka2 !== '');
 
   let pkaNow = $state(NaN);
+  let pka2Now = $state(NaN);
   $effect(() => {
     if (Number.isNaN(pkaNow)) pkaNow = Number(pka) || 4.76;
+    if (Number.isNaN(pka2Now)) pka2Now = Number(pka2) || 9.7;
   });
+  // NaN-safe values for maths and SVG geometry: the state above fills in only
+  // after the first effect tick, one render after mount.
+  let pk1 = $derived(Number.isNaN(pkaNow) ? Number(pka) || 4.76 : pkaNow);
+  let pk2 = $derived(Number.isNaN(pka2Now) ? Number(pka2) || 9.7 : pka2Now);
 
   const Kw = 1e-14;
 
-  // Exact pH via charge balance, solved by bisection in log space:
-  //   [H+] + [Na+] = [OH-] + [A-]
-  function phAt(vb, pkaVal, caN, cbN, vaN) {
+  // Exact pH via charge balance, solved by bisection in log space.
+  // Monoprotic:  [H+] + [Na+] = [OH-] + [A-]
+  // Diprotic (H2A+ from its chloride salt):
+  //   [H+] + [Na+] + [H2A+] = [OH-] + [A-] + [Cl-],  [Cl-] = total sample
+  function phAt(vb, pkaVal, pka2Val, caN, cbN, vaN, dip) {
     const Ka = Math.pow(10, -pkaVal);
     const vt = vaN + vb;
     const acid = (caN * vaN) / vt;
     const base = (cbN * vb) / vt;
-    const f = (h) => h + base - Kw / h - (acid * Ka) / (Ka + h);
+    let f;
+    if (dip) {
+      const Ka2 = Math.pow(10, -pka2Val);
+      f = (h) => {
+        const D = h * h + h * Ka + Ka * Ka2;
+        const a0 = (h * h) / D;
+        const a2 = (Ka * Ka2) / D;
+        return h + base + acid * a0 - Kw / h - acid * a2 - acid;
+      };
+    } else {
+      f = (h) => h + base - Kw / h - (acid * Ka) / (Ka + h);
+    }
     let lo = 1e-14;
     let hi = 1;
     for (let i = 0; i < 100; i++) {
@@ -39,9 +63,9 @@
   let caN = $derived(Number(ca) || 0.1);
   let cbN = $derived(Number(cb) || 0.1);
   let vaN = $derived(Number(va) || 25);
-  // Volume of base at the equivalence point; plot to 2x that.
+  // Volume of base at the (first) equivalence point; plot past the last one.
   let veq = $derived((caN * vaN) / cbN);
-  let vmax = $derived(2 * veq);
+  let vmax = $derived(diprotic ? 2.5 * veq : 2 * veq);
 
   let x = $derived(scaleLinear().domain([0, vmax]).range([M.left, W - M.right]));
   let y = $derived(scaleLinear().domain([0, 14]).range([H - M.bottom, M.top]));
@@ -51,7 +75,7 @@
     const n = 240;
     for (let i = 0; i <= n; i++) {
       const vb = (vmax * i) / n;
-      pts.push([vb, phAt(vb, pkaNow, caN, cbN, vaN)]);
+      pts.push([vb, phAt(vb, pk1, pk2, caN, cbN, vaN, diprotic)]);
     }
     return pts;
   });
@@ -63,30 +87,56 @@
   );
 
   // Half-equivalence: pH = pKa, the centre of the buffer region.
-  let halfEq = $derived([x(veq / 2), y(pkaNow)]);
+  let halfEq = $derived([x(veq / 2), y(pk1)]);
 </script>
 
 <div class="widget" role="group" aria-label="Titration curve explorer for {label}">
   <div class="header">
     <strong>Titration curve:</strong>
-    {label} ({caN} M, {vaN} mL) titrated with strong base ({cbN} M)
+    {#if diprotic}
+      {label}, fully protonated ({caN} M, {vaN} mL), titrated with strong base ({cbN} M)
+    {:else}
+      {label} ({caN} M, {vaN} mL) titrated with strong base ({cbN} M)
+    {/if}
   </div>
 
-  <label class="row">
-    <span>p<i>K</i><sub>a</sub></span>
-    <input type="range" min="2" max="10" step="0.1" bind:value={pkaNow} />
-    <span class="val">{pkaNow.toFixed(1)}</span>
-  </label>
+  {#if diprotic}
+    <label class="row">
+      <span>carboxyl p<i>K</i><sub>a</sub></span>
+      <input type="range" min="1" max="6" step="0.1" bind:value={pkaNow} />
+      <span class="val">{pk1.toFixed(1)}</span>
+    </label>
+    <label class="row">
+      <span>amine p<i>K</i><sub>a</sub></span>
+      <input type="range" min="7" max="12" step="0.1" bind:value={pka2Now} />
+      <span class="val">{pk2.toFixed(1)}</span>
+    </label>
+  {:else}
+    <label class="row">
+      <span>p<i>K</i><sub>a</sub></span>
+      <input type="range" min="2" max="10" step="0.1" bind:value={pkaNow} />
+      <span class="val">{pk1.toFixed(1)}</span>
+    </label>
+  {/if}
 
-  <svg viewBox="0 0 {W} {H}" role="img" aria-label="pH against volume of base added">
-    <!-- buffer region: pKa ± 1 -->
+  <svg viewBox="0 0 {W} {H}" role="img" aria-label="pH against volume of base added{diprotic ? ', with two buffer plateaus' : ''}">
+    <!-- buffer region(s): pKa ± 1 -->
     <rect
       x={M.left}
-      y={y(Math.min(pkaNow + 1, 14))}
+      y={y(Math.min(pk1 + 1, 14))}
       width={x(veq) - M.left}
-      height={Math.abs(y(Math.max(pkaNow - 1, 0)) - y(Math.min(pkaNow + 1, 14)))}
+      height={Math.abs(y(Math.max(pk1 - 1, 0)) - y(Math.min(pk1 + 1, 14)))}
       class="buffer"
     />
+    {#if diprotic}
+      <rect
+        x={x(veq)}
+        y={y(Math.min(pk2 + 1, 14))}
+        width={x(2 * veq) - x(veq)}
+        height={Math.abs(y(Math.max(pk2 - 1, 0)) - y(Math.min(pk2 + 1, 14)))}
+        class="buffer"
+      />
+    {/if}
 
     {#each y.ticks(7) as t}
       <line x1={M.left} x2={W - M.right} y1={y(t)} y2={y(t)} class="grid" />
@@ -98,21 +148,35 @@
 
     <path d={path} class="curve" />
 
-    <!-- equivalence point -->
+    <!-- equivalence point(s) -->
     <line x1={x(veq)} x2={x(veq)} y1={y(0)} y2={y(14)} class="eq" />
-    <text x={x(veq) + 6} y={M.top + 10} class="note">equivalence</text>
+    <text x={x(veq) + 6} y={M.top + 10} class="note">{diprotic ? 'all zwitterion' : 'equivalence'}</text>
+    {#if diprotic}
+      <line x1={x(2 * veq)} x2={x(2 * veq)} y1={y(0)} y2={y(14)} class="eq" />
+      <text x={x(2 * veq) + 6} y={M.top + 10} class="note">all anion</text>
+    {/if}
 
-    <!-- half-equivalence marker: pH = pKa -->
+    <!-- half-equivalence marker(s): pH = pKa -->
     <circle cx={halfEq[0]} cy={halfEq[1]} r="4" class="dot" />
-    <text x={halfEq[0] + 8} y={halfEq[1] - 8} class="note">pH = p<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="70%">a</tspan></text>
+    <text x={halfEq[0] + 8} y={halfEq[1] - 8} class="note">pH = p<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="70%">a</tspan>{#if diprotic}<tspan baseline-shift="sub" font-size="70%">1</tspan>{/if}</text>
+    {#if diprotic}
+      <circle cx={x(1.5 * veq)} cy={y(pk2)} r="4" class="dot" />
+      <text x={x(1.5 * veq) + 8} y={y(pk2) - 8} class="note">pH = p<tspan font-style="italic">K</tspan><tspan baseline-shift="sub" font-size="70%">a2</tspan></text>
+    {/if}
 
     <text x={(M.left + W - M.right) / 2} y={H - 6} class="axis-label">volume of base added (mL)</text>
     <text x={12} y={(M.top + H - M.bottom) / 2} class="axis-label" transform="rotate(-90, 12, {(M.top + H - M.bottom) / 2})">pH</text>
   </svg>
 
   <div class="readout">
-    Shaded band: effective buffer region (p<i>K</i><sub>a</sub> ± 1). The curve is flattest at
-    half-equivalence, where pH = p<i>K</i><sub>a</sub> = {pkaNow.toFixed(1)}.
+    {#if diprotic}
+      Two shaded bands, one per group (p<i>K</i><sub>a</sub> ± 1): the molecule buffers near
+      {pk1.toFixed(1)} and again near {pk2.toFixed(1)}, and hardly at all on the steep
+      climb between them.
+    {:else}
+      Shaded band: effective buffer region (p<i>K</i><sub>a</sub> ± 1). The curve is flattest at
+      half-equivalence, where pH = p<i>K</i><sub>a</sub> = {pk1.toFixed(1)}.
+    {/if}
   </div>
 </div>
 

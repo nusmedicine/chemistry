@@ -71,6 +71,15 @@ The three drawings are populations, and pH slides the balance between them. Drag
 :base: 9.7
 :::
 
+Two p*K*{sub}`a` values also mean an amino acid is a buffer twice over. Titrate the fully protonated form with base and the curve flattens twice — around pH 2.3 while the carboxyls hand over their protons, and again around 9.7 for the amines — with a steep, unbuffered climb between the two:
+
+:::{chem-titration} alanine
+:pka: 2.3
+:pka2: 9.7
+:::
+
+At pH 7.4 alanine sits on that steep middle stretch, with nothing left to buffer: both groups are far from their p*K*{sub}`a`. The buffering the body actually relies on at blood pH comes from pairs whose p*K*{sub}`a` sits nearby — bicarbonate and phosphate.
+
 A zwitterion is neutral only in arithmetic: chemically it behaves like a salt. Amino acids bear this out — glycine is a crystalline solid that dissolves freely in water and melts above 200 °C, nothing like the small oily molecules its size would suggest. Every free amino acid in your body is a zwitterion, and the +/− pair returns later as the charge pattern on protein surfaces.
 
 ## Charge decides what crosses

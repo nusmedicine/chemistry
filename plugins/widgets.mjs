@@ -69,6 +69,7 @@ const titration = {
   arg: { type: String, doc: 'Label for the acid, e.g. "acetic acid".' },
   options: {
     pka: { type: String, doc: 'Initial pKa (slider adjustable, default 4.76).' },
+    pka2: { type: String, doc: 'Second pKa. When set, the sample is a fully protonated amino acid and the curve shows two buffer plateaus.' },
     ca: { type: String, doc: 'Acid concentration in M (default 0.1).' },
     cb: { type: String, doc: 'Base concentration in M (default 0.1).' },
     va: { type: String, doc: 'Acid volume in mL (default 25).' },
@@ -83,6 +84,7 @@ const titration = {
       token('va', data.options?.va ?? '25'),
       token('label', data.arg ?? 'a weak acid'),
     ];
+    if (data.options?.pka2) classes.push(token('pka2', data.options.pka2));
     return [{ type: 'html', value: `<div class="${classes.join(' ')}"></div>` }];
   },
 };

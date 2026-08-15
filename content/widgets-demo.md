@@ -55,6 +55,14 @@ the buffer region and equivalence point respond.
 :pka: 4.76
 :::
 
+With a second pKa the sample becomes a fully protonated amino acid, and the
+curve grows a second buffer plateau and a second equivalence point:
+
+:::{chem-titration} alanine
+:pka: 2.3
+:pka2: 9.7
+:::
+
 ## 3D molecule viewer
 
 A rotatable 3D model rendered with 3Dmol.js, which is lazy-loaded only on pages

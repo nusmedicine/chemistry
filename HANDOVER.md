@@ -84,13 +84,13 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 5 |
 | `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 6 |
 | `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 8, 13; later 18 |
-| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 8 |
+| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band; with `:pka2:` set it titrates a fully protonated amino acid — two sliders, two buffer bands, two equivalence points | Ch 8; diprotic in ch 13 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 | `{chem-roadmap}` | Part roadmap (arg = part number): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 | `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs plus a spin toggle; the fourth substituent stays highlighted in every tab; second SDF record pre-aligned at build time onto three substituent anchors; camera pivots on the chiral centre | Ch 12 |
-| `{chem-zwitterion}` | Two-group ionisation explorer: carboxyl and amine badges change state as pH slides, with per-group percentages, a four-form population bar, and average net charge | Ch 13 |
+| `{chem-zwitterion}` | Two-group ionisation explorer in the ionisation-explorer idiom: three pools (cation ⇌ zwitterion ⇌ anion) with molecules migrating as pH slides, group badges with per-group percentages, average net charge; the doubly-neutral form (~1 in 10⁷) is deliberately omitted | Ch 13 |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder
 divs → post-build script injects a self-removing loader → client bundle mounts

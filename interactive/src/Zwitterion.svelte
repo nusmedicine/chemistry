@@ -1,15 +1,18 @@
 <svelte:options customElement="chem-zwitterion" />
 
 <script>
-  // Two-group ionisation explorer: an amino acid's carboxyl and amine each
-  // follow their own Henderson–Hasselbalch curve as pH slides, so the badge
-  // states, the four-form population bar, and the net charge all update
-  // together. Attributes arrive as strings; coerce before maths.
+  import { onMount } from 'svelte';
+
+  // Two-group ionisation explorer in the style of IonisationExplorer: three
+  // pools (cation, zwitterion, anion) with molecules migrating between them
+  // as pH slides. The doubly-neutral form (NH2 + COOH) is left out of the
+  // display: with the carboxyl pKa far below the amine's, its fraction never
+  // exceeds ~1 in 10^7. Attributes arrive as strings; coerce before maths.
   let { label = 'alanine', acid = '2.3', base = '9.7' } = $props();
 
   let ph = $state(7.4);
 
-  // Fraction of amines still protonated (NH3+) and carboxyls deprotonated (COO-).
+  // Fraction of amines protonated (NH3+) and carboxyls deprotonated (COO-).
   let pA = $derived(1 / (1 + Math.pow(10, ph - Number(base))));
   let dC = $derived(1 / (1 + Math.pow(10, Number(acid) - ph)));
 
@@ -17,14 +20,107 @@
   let carbCharged = $derived(dC >= 0.5);
   let net = $derived(pA - dC);
 
-  let species = $derived([
-    { name: 'cation (NH₃⁺ and COOH), net +1', short: '+1', f: pA * (1 - dC), cls: 'pos' },
-    { name: 'zwitterion (NH₃⁺ and COO⁻), net 0', short: 'zwitterion', f: pA * dC, cls: 'zwit' },
-    { name: 'neutral (NH₂ and COOH), net 0', short: 'neutral', f: (1 - pA) * (1 - dC), cls: 'neu' },
-    { name: 'anion (NH₂ and COO⁻), net −1', short: '−1', f: (1 - pA) * dC, cls: 'neg' },
-  ]);
+  // The three displayed forms, renormalised without the negligible neutral.
+  let fracs = $derived.by(() => {
+    const cat = pA * (1 - dC);
+    const zwit = pA * dC;
+    const an = (1 - pA) * dC;
+    const sum = cat + zwit + an || 1;
+    return [cat / sum, zwit / sum, an / sum];
+  });
 
-  let dominant = $derived(species.reduce((a, b) => (b.f > a.f ? b : a)));
+  const N = 60;
+  let targets = $derived.by(() => {
+    const t0 = Math.round(N * fracs[0]);
+    const t2 = Math.round(N * fracs[2]);
+    return [t0, Math.max(N - t0 - t2, 0), t2];
+  });
+
+  // Per-molecule pool (0 cation, 1 zwitterion, 2 anion); reassigning entries
+  // makes dots migrate rather than re-draw.
+  let pool = $state(Array.from({ length: N }, () => 1));
+
+  function indicesIn(p) {
+    const out = [];
+    for (let i = 0; i < N; i++) if (pool[i] === p) out.push(i);
+    return out;
+  }
+
+  $effect(() => {
+    const t = targets;
+    const counts = [0, 0, 0];
+    for (let i = 0; i < N; i++) counts[pool[i]]++;
+    let guard = 0;
+    while (guard++ < 3 * N) {
+      const s = counts.findIndex((c, p) => c > t[p]);
+      if (s === -1) break;
+      // Prefer the adjacent deficit pool so migration reads as titration.
+      const order = s === 0 ? [1, 2] : s === 2 ? [1, 0] : counts[0] < t[0] ? [0, 2] : [2, 0];
+      const d = order.find((p) => counts[p] < t[p]);
+      if (d === undefined) break;
+      const c = indicesIn(s);
+      pool[c[Math.floor(Math.random() * c.length)]] = d;
+      counts[s]--;
+      counts[d]++;
+    }
+  });
+
+  // Idle two-way trading across one boundary, so the balance reads as
+  // dynamic even at rest.
+  let ready = $state(false);
+  onMount(() => {
+    requestAnimationFrame(() => requestAnimationFrame(() => (ready = true)));
+    const id = setInterval(() => {
+      const pairs = [
+        [0, 1],
+        [1, 2],
+      ].filter(([a, b]) => indicesIn(a).length && indicesIn(b).length);
+      if (!pairs.length) return;
+      const [a, b] = pairs[Math.floor(Math.random() * pairs.length)];
+      const fromA = indicesIn(a);
+      const fromB = indicesIn(b);
+      pool[fromA[Math.floor(Math.random() * fromA.length)]] = b;
+      pool[fromB[Math.floor(Math.random() * fromB.length)]] = a;
+    }, 1600);
+    return () => clearInterval(id);
+  });
+
+  // Geometry: three pools of 7 x 9 cells.
+  const COLS = 7;
+  const ROWS = 9;
+  const CELL = 13;
+  const BOX_W = COLS * CELL + 8;
+  const BOX_H = ROWS * CELL + 8;
+  const GAP = 56;
+  const TOP = 34;
+  const W = BOX_W * 3 + GAP * 2;
+  const H = TOP + BOX_H + 22;
+
+  const POOL_X = [0, BOX_W + GAP, 2 * (BOX_W + GAP)];
+  const POOL_LABELS = [
+    ['NH₃⁺ · COOH', '+1 cation'],
+    ['NH₃⁺ · COO⁻', '0 zwitterion'],
+    ['NH₂ · COO⁻', '−1 anion'],
+  ];
+  const POOL_CLS = ['pos', 'zwit', 'neg'];
+
+  let dots = $derived.by(() => {
+    const rank = [0, 0, 0];
+    return pool.map((p) => {
+      const r = rank[p]++;
+      return {
+        x: POOL_X[p] + 11 + (r % COLS) * CELL,
+        y: TOP + 11 + Math.floor(r / COLS) * CELL,
+        p,
+      };
+    });
+  });
+
+  let counts = $derived.by(() => {
+    const c = [0, 0, 0];
+    for (const d of dots) c[d.p]++;
+    return c;
+  });
 
   function pct(f) {
     return (f * 100).toFixed(f * 100 >= 99.5 || f * 100 < 0.05 ? 0 : 1);
@@ -60,19 +156,34 @@
     </div>
   </div>
 
-  <div class="bar" role="img" aria-label="Population at pH {ph.toFixed(1)}: {species.map((s) => pct(s.f) + '% ' + s.name).join(', ')}">
-    {#each species as s}
-      {#if s.f > 0.002}
-        <div class="seg {s.cls}" style="flex-grow: {Math.max(s.f, 0.02)}">
-          {#if s.f > 0.12}<span>{s.short}</span>{/if}
-        </div>
-      {/if}
+  <svg
+    class="pools"
+    class:ready
+    viewBox="0 0 {W} {H}"
+    role="img"
+    aria-label="Of {N} molecules at pH {ph.toFixed(1)}: {counts[0]} cations, {counts[1]} zwitterions, {counts[2]} anions; molecules continuously trade places between neighbouring forms"
+  >
+    {#each POOL_X as bx, p}
+      <rect x={bx + 1} y={TOP} width={BOX_W} height={BOX_H} rx="6" class="box" />
+      <text x={bx + BOX_W / 2} y="12" class="pool-label {POOL_CLS[p]}">{POOL_LABELS[p][0]}</text>
+      <text x={bx + BOX_W / 2} y="26" class="pool-sub">{POOL_LABELS[p][1]}</text>
+      <text x={bx + BOX_W / 2} y={TOP + BOX_H + 16} class="count">{counts[p]} of {N}</text>
     {/each}
-  </div>
+
+    {#each [0, 1] as g}
+      <text x={POOL_X[g] + BOX_W + GAP / 2} y={TOP + BOX_H / 2 - 8} class="harpoons">⇌</text>
+      <text x={POOL_X[g] + BOX_W + GAP / 2} y={TOP + BOX_H / 2 + 12} class="hplus">− H⁺</text>
+    {/each}
+
+    {#each dots as d}
+      <circle r="4.5" class={POOL_CLS[d.p]} style="transform: translate({d.x}px, {d.y}px)" />
+    {/each}
+  </svg>
 
   <div class="readout">
-    {pct(dominant.f)}% of molecules are the <strong>{dominant.short === 'zwitterion' ? 'zwitterion' : dominant.short === 'neutral' ? 'neutral form' : dominant.short === '+1' ? 'cation' : 'anion'}</strong>;
-    average charge <span class="net">{Math.abs(net) < 0.005 ? '0.00' : (net > 0 ? '+' : '−') + Math.abs(net).toFixed(2)}</span>
+    Average charge
+    <span class="net">{Math.abs(net) < 0.005 ? '0.00' : (net > 0 ? '+' : '−') + Math.abs(net).toFixed(2)}</span>
+    at pH {ph.toFixed(1)} — protons leave pool by pool as the pH climbs.
   </div>
 </div>
 
@@ -89,7 +200,6 @@
     --neg: #2563eb;
     --neg-bg: #dbeafe;
     --zwit: #0d9488;
-    --zwit-bg: #ccfbf1;
     --neu: #64748b;
     --neu-bg: #e2e8f0;
   }
@@ -105,7 +215,6 @@
     --neg: #60a5fa;
     --neg-bg: #1e3a8a;
     --zwit: #2dd4bf;
-    --zwit-bg: #134e4a;
     --neu: #a8a29e;
     --neu-bg: #44403c;
   }
@@ -118,14 +227,14 @@
     font-size: 0.95rem;
     background: var(--bg);
     color: var(--fg);
-    max-width: 32rem;
+    max-width: 34rem;
   }
   .header { margin-bottom: 0.75rem; }
   .row {
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.6rem;
   }
   .row input { flex: 1; }
   .ph {
@@ -138,7 +247,7 @@
     align-items: center;
     justify-content: center;
     gap: 0.4rem;
-    margin-bottom: 0.75rem;
+    margin-bottom: 0.6rem;
   }
   .group {
     display: flex;
@@ -148,10 +257,10 @@
   }
   .badge {
     display: inline-block;
-    padding: 0.25rem 0.7rem;
+    padding: 0.2rem 0.6rem;
     border-radius: 6px;
     font-weight: 600;
-    font-size: 1.05rem;
+    font-size: 1rem;
     border: 1.5px solid;
     transition: background 300ms, color 300ms, border-color 300ms;
   }
@@ -159,41 +268,66 @@
   .badge.neg { background: var(--neg-bg); color: var(--neg); border-color: var(--neg); }
   .badge.neu { background: var(--neu-bg); color: var(--muted); border-color: var(--neu); }
   .sub {
-    font-size: 0.75rem;
+    font-size: 0.72rem;
     color: var(--faint);
     font-variant-numeric: tabular-nums;
   }
   .core {
     color: var(--muted);
     font-weight: 600;
-    padding-bottom: 1.1rem;
+    padding-bottom: 1rem;
   }
-  .bar {
-    display: flex;
-    height: 20px;
-    border-radius: 5px;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    margin-bottom: 0.6rem;
+  .pools {
+    width: 100%;
+    height: auto;
+    display: block;
   }
-  .seg {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-basis: 0;
-    min-width: 0;
-    transition: flex-grow 300ms;
+  .box {
+    fill: var(--surface);
+    stroke: var(--border);
+    stroke-width: 1;
   }
-  .seg span {
-    font-size: 0.7rem;
+  .pool-label {
+    text-anchor: middle;
+    font-size: 10.5px;
     font-weight: 600;
-    white-space: nowrap;
-    overflow: hidden;
   }
-  .seg.pos { background: var(--pos-bg); color: var(--pos); }
-  .seg.zwit { background: var(--zwit-bg); color: var(--zwit); }
-  .seg.neu { background: var(--neu-bg); color: var(--muted); }
-  .seg.neg { background: var(--neg-bg); color: var(--neg); }
+  .pool-label.pos { fill: var(--pos); }
+  .pool-label.zwit { fill: var(--zwit); }
+  .pool-label.neg { fill: var(--neg); }
+  .pool-sub {
+    text-anchor: middle;
+    font-size: 10px;
+    fill: var(--faint);
+  }
+  .harpoons {
+    text-anchor: middle;
+    font-size: 20px;
+    fill: var(--muted);
+  }
+  .hplus {
+    text-anchor: middle;
+    font-size: 10.5px;
+    fill: var(--faint);
+  }
+  .count {
+    text-anchor: middle;
+    font-size: 10.5px;
+    fill: var(--faint);
+  }
+  circle {
+    cx: 0;
+    cy: 0;
+  }
+  circle.pos { fill: var(--pos); }
+  circle.zwit { fill: var(--zwit); }
+  circle.neg { fill: var(--neg); }
+  .pools.ready circle {
+    transition: transform 700ms cubic-bezier(0.4, 0, 0.2, 1), fill 300ms;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .pools.ready circle { transition: none; }
+  }
   .readout {
     color: var(--muted);
     font-size: 0.9rem;

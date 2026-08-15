@@ -22,25 +22,27 @@ A gram of glucose releases about 16 kJ when it burns (food labels round carbohyd
 The flame and the cell release the same energy between the same endpoints. The staircase is what makes capture possible.
 :::
 
-The steps repeat. Across glucose burning, fat burning and the rest of **central metabolism** (the shared pathways that dismantle food and rebuild the body's own molecules), nearly every arrow on the chart is one of seven chemical moves, each of them chemistry already met, and the sections that follow take them in this order:
+## Seven moves
 
-| Move | What changes | The chemistry it reuses |
-| --- | --- | --- |
-| hydride transfer | C–OH becomes C=O; NAD⁺ becomes NADH | the carbon oxidation ladder |
-| phosphate (phosphoryl) transfer | an anhydride opens, a phosphoester forms | ATP's two link types |
-| acyl transfer | an acetyl swaps its thioester for a new partner | ester chemistry, minus the calming oxygen |
-| C–C make or break | a bond forms or splits beside a C=O | carbonyl polarisation |
-| decarboxylation | a carboxyl leaves as CO₂ | the same carbonyl neighbourhood |
-| hydration and isomerisation | water across a C=C; a C=O reposition | small repositioning steps, no rung changed |
-| transamination | an amino group changes skeletons via an imine | imine formation and hydrolysis |
+The steps repeat. Across glucose burning, fat burning and the rest of **central metabolism** (the shared pathways that dismantle food and rebuild the body's own molecules), nearly every arrow on the chart is one of seven chemical moves, each of them chemistry already met:
 
-## Electrons leave as hydride
+- hydride transfer, a rung of the oxidation ladder descended onto NAD⁺
+- phosphate transfer, one phosphate link traded for another
+- acyl transfer, a carbonyl fragment carried on sulfur
+- carbon–carbon bonds made or broken beside a C=O
+- decarboxylation, a carboxyl leaving as CO₂
+- the small repositionings between the big moves
+- transamination, nitrogen passed through an imine.
+
+The sections that follow take them in this order, and a table at the end sets all seven side by side.
+
+### Electrons leave as hydride
 
 The commonest move is one rung of the carbon oxidation ladder: a C–OH becomes a C=O, or a C–C gains a double bond, and two electrons leave the molecule. They leave bundled with a hydrogen, as a **hydride** (H⁻, a hydrogen taking both bonding electrons with it), and land on one ring of NAD⁺, the only part of that large carrier that reacts. For certain steps FAD does the collecting instead, becoming FADH₂.
 
 Enzymes running this move are **dehydrogenases**, a name worth recognising on sight: wherever it appears, a ladder rung is being descended and a loaded carrier is leaving. The carriers deliver their electron pairs to the electron transport chain, oxygen accepts them, and ADP is recharged: the machinery of the redox chapter, now placed inside the staircase.
 
-## Phosphates change hands
+### Phosphates change hands
 
 Within seconds of entering a cell, glucose is pinned with a phosphate taken from ATP, becoming glucose 6-phosphate (the phosphate named by its carbon), a step lecture notes call **phosphorylation** or phosphoryl transfer. The move is one link traded for another: ATP's outer anhydride is opened, and a phosphoester forms on glucose's C6 hydroxyl. Because the anhydride's hydrolysis is the steeper drop, the combined step is downhill: coupling, performed in a single reaction.
 
@@ -48,7 +50,7 @@ The transfer has a second job. At body pH the new phosphate is negatively charge
 
 Lecture slides write ATP's outer link with a squiggle, ~P, and call it a **high-energy bond**. Read the label with care, because bonds are not springs. Breaking a bond always costs energy, as the reactions chapter established, and no bond stores energy to release on snapping. What the squiggle marks is a property of a reaction: replacing that link has a large negative ΔG, since the products are more stable than ATP — crowded charges relieved, better-stabilised fragments formed. "High-energy bond" is shorthand for "link whose replacement is steeply downhill", and it is harmless once decoded.
 
-## Acyl groups travel on sulfur
+### Acyl groups travel on sulfur
 
 When sugar and fat are dismantled, the pieces converge on one two-carbon fragment: the **acetyl** group, CH₃–C=O. A carbonyl fragment of this kind, any R–C=O awaiting a partner (R standing for whatever the rest of the molecule is), is an **acyl** group, and moving acyl groups between molecules is metabolism's other great transfer.
 
@@ -61,7 +63,7 @@ Sulfur is the working choice for a reason met with amides. An amide is steadied 
 An acyl group leaving its thioester for an incoming alcohol. The sulfur departs as a free thiol, ready to collect the next acyl group.
 :::
 
-## Carbon skeletons change beside carbonyls
+### Carbon skeletons change beside carbonyls
 
 Splitting a six-carbon sugar into three-carbon halves, and building a sixteen-carbon fatty acid two carbons at a time, both need carbon–carbon bonds made and broken, and central metabolism does all of it in one location: next to a C=O.
 
@@ -81,9 +83,21 @@ Decarboxylation, drawn for the case with one carbon between carboxyl and C=O: th
 
 Between those bond-making and bond-breaking moves sit small adjustments: water added or removed across a C=C, and the C=O itself shifted one carbon along the chain by isomerisation. Neither changes the oxidation count; they reposition groups so the next big move lines up.
 
-## Nitrogen moves through an imine
+### Nitrogen moves through an imine
 
 Nitrogen also moves by chemistry already met. An amine plus a carbonyl gives an imine, and water undoes an imine, so an amino group can be passed from one carbon skeleton to another through an imine intermediate. This is **transamination**, the routine move of amino acid metabolism, and the carbonyl doing the passing belongs to pyridoxal phosphate, vitamin B6's working form. A vitamin B6 deficiency is felt first in nitrogen handling for that reason.
+
+## The moves at a glance
+
+| Move | What changes | The chemistry it reuses |
+| --- | --- | --- |
+| hydride transfer | C–OH becomes C=O; NAD⁺ becomes NADH | the carbon oxidation ladder |
+| phosphate (phosphoryl) transfer | an anhydride opens, a phosphoester forms | ATP's two link types |
+| acyl transfer | an acetyl swaps its thioester for a new partner | ester chemistry, minus the calming oxygen |
+| C–C make or break | a bond forms or splits beside a C=O | carbonyl polarisation |
+| decarboxylation | a carboxyl leaves as CO₂ | the same carbonyl neighbourhood |
+| hydration and isomerisation | water across a C=C; a C=O reposition | small repositioning steps, no rung changed |
+| transamination | an amino group changes skeletons via an imine | imine formation and hydrolysis |
 
 ## Carriers, loaded and waiting
 

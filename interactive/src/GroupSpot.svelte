@@ -1,6 +1,7 @@
 <svelte:options customElement="chem-groupspot" />
 
 <script>
+  import { assetUrl } from './lib/assetUrl.js';
   // Find-the-group quiz. Loads a build-time RDKit drawing plus a JSON of
   // group click-regions from /groups/<name>.{svg,json}, inlines the SVG in
   // the shadow root, and overlays invisible hit circles. Quiz-only: the
@@ -20,8 +21,8 @@
   $effect(() => {
     if (!name || meta) return;
     Promise.all([
-      fetch(`/groups/${name}.svg`).then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
-      fetch(`/groups/${name}.json`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
+      fetch(assetUrl(`groups/${name}.svg`)).then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
+      fetch(assetUrl(`groups/${name}.json`)).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
     ])
       .then(([s, m]) => {
         svg = s;

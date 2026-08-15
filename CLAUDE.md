@@ -21,6 +21,7 @@ A Jupyter Book teaching the general and organic chemistry needed for preclinical
 - **Python** for generated figures (matplotlib, RDKit from SMILES); pinned in `requirements.txt`.
 - **Svelte islands** for interactive widgets: Svelte components compiled to custom elements (web components), one bundle, embedded in pages as plain HTML tags (e.g. `<chem-titration-curve>`). Widget source lives in `interactive/`. Follow the tiered interactivity strategy in the PRD: static figure by default; a widget only when manipulation teaches something a static figure cannot; every widget has a static fallback.
 - Node.js required for the MyST engine and Svelte builds.
+- **Deployment:** GitHub Pages at https://nusmedicine.github.io/chemistry/ from [.github/workflows/deploy.yml](.github/workflows/deploy.yml) on every push to `master` (Node only; figures are committed). The site lives under the `/chemistry` subpath, so the workflow builds with `BASE_URL=/chemistry`; myst and the post-build loader honour it, and widgets resolve their assets relative to the bundle URL via `interactive/src/lib/assetUrl.js` — never fetch `/structures/...` directly. To test the subpath locally, build from PowerShell (`$env:BASE_URL="/chemistry"; npm run build` — Git Bash rewrites `/chemistry` into a Windows path) and serve a directory containing a `chemistry` junction to `_build/html`.
 
 ## Commands
 

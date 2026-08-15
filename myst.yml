@@ -4,6 +4,7 @@ project:
   title: Chemistry Foundations for Medicine
   description: General and organic chemistry for preclinical medical studies — from O-level to biochemistry and pharmacology readiness.
   keywords: [chemistry, organic chemistry, medicine, biochemistry, pharmacology, preclinical]
+  github: https://github.com/nusmedicine/chemistry
   authors:
     - name: Kenneth Ban
       affiliations:

@@ -2,6 +2,7 @@
 
 <script>
   import { onMount } from 'svelte';
+  import { assetUrl } from './lib/assetUrl.js';
 
   // `view` not `style`: a prop named "style" would collide with the host
   // element's HTML style attribute. `theme` is stamped by the upgrader.
@@ -41,7 +42,7 @@
       // Lazy-load 3Dmol.js (~1 MB) only when a page actually shows a molecule;
       // Vite splits this into a separate chunk fetched on demand.
       const mol3dLib = await import('3dmol');
-      const resp = await fetch(src);
+      const resp = await fetch(assetUrl(src));
       if (!resp.ok) throw new Error(`Could not load structure (${resp.status}) from ${src}`);
       const data = await resp.text();
       const v = mol3dLib.createViewer(container, { backgroundColor: BG[theme] ?? BG.light });

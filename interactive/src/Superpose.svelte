@@ -2,6 +2,7 @@
 
 <script>
   import { onMount } from 'svelte';
+  import { assetUrl } from './lib/assetUrl.js';
 
   // Enantiomer superposition viewer. Loads one SDF holding two records —
   // the second pre-aligned onto the first at the chiral centre and three
@@ -90,7 +91,7 @@
     try {
       // Lazy-load 3Dmol.js only when a page actually shows a molecule.
       const mol3dLib = await import('3dmol');
-      const resp = await fetch(src);
+      const resp = await fetch(assetUrl(src));
       if (!resp.ok) throw new Error(`Could not load structures (${resp.status}) from ${src}`);
       const data = await resp.text();
       const v = mol3dLib.createViewer(container, { backgroundColor: BG[theme] ?? BG.light });

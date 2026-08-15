@@ -1,0 +1,52 @@
+# Build the book (widget bundle -> myst html -> widget injection) and deploy
+# _build/html to GitHub Pages at https://nusmedicine.github.io/chemistry/.
+#
+# Node only: the RDKit/matplotlib figures are generated locally and committed,
+# so CI needs no Python. BASE_URL tells myst and the post-build loader that the
+# site lives under the /chemistry subpath.
+name: Deploy book
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            interactive/package-lock.json
+      - run: npm ci
+      - run: npm ci --prefix interactive
+      - run: npm run build
+        env:
+          BASE_URL: /chemistry
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _build/html
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

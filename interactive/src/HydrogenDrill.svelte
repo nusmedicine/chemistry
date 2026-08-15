@@ -1,6 +1,7 @@
 <svelte:options customElement="chem-hydrogens" />
 
 <script>
+  import { assetUrl } from './lib/assetUrl.js';
   // Implied-hydrogen drill on a skeletal formula. Loads a build-time RDKit
   // drawing plus a JSON of carbon positions, hydrogen counts and tag
   // directions from /hydrogens/<name>.{svg,json} (baked by
@@ -25,8 +26,8 @@
   $effect(() => {
     if (!name || meta) return;
     Promise.all([
-      fetch(`/hydrogens/${name}.svg`).then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
-      fetch(`/hydrogens/${name}.json`).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
+      fetch(assetUrl(`hydrogens/${name}.svg`)).then((r) => (r.ok ? r.text() : Promise.reject(r.status))),
+      fetch(assetUrl(`hydrogens/${name}.json`)).then((r) => (r.ok ? r.json() : Promise.reject(r.status))),
     ])
       .then(([s, m]) => {
         svg = s;

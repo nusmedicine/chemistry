@@ -42,7 +42,7 @@ Folding is held by weak attractions, so it can be lost without breaking any bond
 
 ## Pairing
 
-DNA's bases entered as flat, nitrogen-rich rings. Their edges are lined with hydrogen-bond donors and acceptors, and the geometry works out to two exclusive partnerships: adenine pairs with thymine through two hydrogen bonds, guanine with cytosine through three. A two-ring base always faces a one-ring base, so every pair spans the same width between the two backbones.
+DNA's bases entered as flat, nitrogen-rich rings. Their edges are lined with hydrogen-bond donors (N–H) and acceptors (lone pairs on N and O), and the geometry works out to two exclusive partnerships: adenine pairs with thymine through two hydrogen bonds, guanine with cytosine through three. A two-ring base always faces a one-ring base, so every pair spans the same width between the two backbones.
 
 :::{figure} figures/base-pairing.svg
 :alt: Schematic of the two base pairs drawn between two vertical backbone marks. Adenine, a wide block, faces thymine, a narrow block, joined by two dashed lines labelled two hydrogen bonds. Below, guanine faces cytosine joined by three dashed lines labelled three hydrogen bonds. A note reads: a two-ring base always faces a one-ring base, so every pair spans the same width.
@@ -60,7 +60,7 @@ Two strands whose sequences match therefore pair along their entire length, weak
 
 ## Set into membranes
 
-Membrane proteins follow the folding rule with the sides swapped. A belt of hydrophobic side chains faces the bilayer's oily interior, polar surfaces face the water on either side, and the protein sits pinned through the membrane. Two shapes do most of medicine's work. A **channel** is a lined pore: a polar tunnel through the oily wall, and the only way ions such as Na⁺ and K⁺ ever cross. A **receptor** holds a binding site facing the outside water, and binding nudges the protein's shape, and the change shows on the inner face: how a cell responds to a molecule it never lets in.
+Membrane proteins follow the folding rule with the sides swapped. A belt of hydrophobic side chains faces the bilayer's oily interior, polar surfaces face the water on either side, and the protein sits pinned through the membrane. Two shapes do most of medicine's work. A **channel** is a lined pore: a polar tunnel through the oily wall, and the way ions such as Na⁺ and K⁺, and other charged passengers such as amino acids, ever cross. A **receptor** holds a binding site facing the outside water, and binding nudges the protein's shape, and the change shows on the inner face: how a cell responds to a molecule it never lets in.
 
 :::{figure} figures/bilayer-receptor.svg
 :alt: A cross-section of a lipid bilayer: two rows of blue head groups with grey tails pointing inward. Set into it are a channel, drawn as two green pillars with a pore between them through which amber ions pass, and a receptor, a purple block spanning the membrane with a white binding pocket facing the outside water, holding a small red ligand.
@@ -73,7 +73,7 @@ Binding is written like any reversible reaction: ligand + protein ⇌ complex. I
 
 :::{figure} figures/binding-curve.svg
 :alt: A graph of fraction of sites occupied against ligand concentration on a logarithmic axis running from one hundredth of Kd to one hundred times Kd. The curve is an S shape rising from near zero to near one, crossing one half exactly where the concentration equals Kd, marked with a dashed line.
-Occupancy against concentration: the titration curve's shape, with Kd at the midpoint in place of pKa.
+Occupancy against concentration: the titration curve's shape, with Kd at the midpoint in place of p*K*{sub}`a`.
 :::
 
 Tightness is **affinity**, and Kd measures it. **Specificity** is a comparison: binding the right ligand far more tightly than the thousands of wrong ones, which takes a site whose shape, charges and hydrogen-bond partners all match at once. Handedness is part of the match: the three-point-contact rule means a chiral site completes its contacts with one enantiomer only, which is why mirror-image drugs can behave as different medicines.
@@ -83,17 +83,17 @@ Tightness is **affinity**, and Kd measures it. **Specificity** is a comparison: 
 
 Occupancy follows concentration ÷ (concentration + Kd). Drug A: 10 ÷ 11 ≈ 0.9, so about nine sites in ten are filled. Drug B: 10 ÷ 110 ≈ 0.09, fewer than one in ten. At the same blood level, A achieves ten times the occupancy.
 
-The inversion to avoid is reading the larger Kd as the stronger binder. Kd belongs to the falling-apart direction, so a large value means a loose complex. The scale runs like pKa's.
+The inversion to avoid is reading the larger Kd as the stronger binder. Kd belongs to the falling-apart direction, so a large value means a loose complex. The scale runs like p*K*{sub}`a`'s.
 ::::
 
 ## When the pH changes
 
-Every contact in a binding site depends on the state of the groups making it, and the charged contacts depend on pH. An amine can anchor a ligand ionically only while it is protonated; a carboxylate, only while it is not. Shift the pH across either group's pKa and the contact is lost: the ionisation see-saw, now moving binding strengths rather than absorption.
+Every contact in a binding site depends on the state of the groups making it, and the charged contacts depend on pH. An amine can anchor a ligand ionically only while it is protonated; a COO⁻, only while it is deprotonated. Shift the pH across either group's p*K*{sub}`a` and the contact is lost: the ionisation see-saw, now moving binding strengths rather than absorption.
 
 ::::{note} Worked example: a contact against pH
-**A ligand is held partly by an ionic contact: its amine (pKa 9) against a protein COO⁻. What happens to this contact at pH 7.4, and in a laboratory buffer at pH 11?**
+**A ligand is held partly by an ionic contact: its amine (p*K*{sub}`a` 9) against a protein COO⁻. What happens to this contact at pH 7.4, and in a laboratory buffer at pH 11?**
 
-At pH 7.4, 1.6 units below the pKa, the amine is protonated about 40 to 1: the positive charge is present and the contact holds. At pH 11, two units above, the ratio inverts to about 100 to 1 neutral: the charge is gone, the contact with it, and binding weakens sharply.
+At pH 7.4, 1.6 units below the p*K*{sub}`a`, the amine is protonated about 40 to 1: the positive charge is present and the contact holds. At pH 11, two units above, the ratio inverts to about 100 to 1 neutral: the charge is gone, the contact with it, and binding weakens sharply.
 
 The error underneath is treating the ligand as one fixed structure. The molecule the protein meets at pH 11 is chemically different from the one at 7.4, and ionisation arithmetic applies to a bound ligand as much as to a free one.
 ::::

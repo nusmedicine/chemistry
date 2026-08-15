@@ -16,13 +16,13 @@ By the end of this chapter you can:
 
 ## From electron pairs to shape
 
-The electron pairs around an atom, bonding pairs and lone pairs alike, all carry negative charge, so they spread as far from each other as they can. Four pairs spread to the corners of a **tetrahedron**, a pyramid of four points with 109.5° between any two.
+The electron pairs around an atom, bonding pairs and lone pairs alike, all carry negative charge, so they spread as far from each other as they can. Four pairs spread to the corners of a **tetrahedron**, four points with 109.5° between any two. What spreads is directions, not pairs: a double bond holds two pairs pointing the same way and counts as one direction.
 
-Carbon in methane (CH₄) has four bonding pairs: four H corners, a perfect tetrahedron. Nitrogen in ammonia (NH₃) also has four pairs, but one is a **lone pair**, a pair not shared with any neighbour. The lone pair takes a corner but bonds to nothing, so the molecule you see is a three-legged pyramid. Oxygen in water has two bonding pairs and two lone pairs: two corners occupied by invisible electrons, and the visible molecule is **bent**. Carbon dioxide has no lone pairs on its carbon, so its two double bonds spread as far apart as they can, and the molecule is a straight line.
+Carbon in methane (CH₄) has four bonding pairs: four H corners, a perfect tetrahedron. Nitrogen in ammonia (NH₃) also has four pairs, but one is a **lone pair**, a pair not shared with any neighbour. The lone pair takes a corner but bonds to nothing, so the molecule you see is a three-legged pyramid. Oxygen in water has two bonding pairs and two lone pairs: two corners occupied by invisible electrons, and the visible molecule is **bent**. Carbon dioxide's carbon has no lone pairs and only two directions, its two double bonds, so they point opposite ways and the molecule is a straight line.
 
 :::{figure} figures/molecular-shapes.svg
 :alt: Four panels. Methane: carbon bonded to four hydrogens at 109.5 degrees, no lone pairs. Ammonia: nitrogen with three hydrogens and one shaded lone pair lobe, 107 degrees. Water: oxygen with two hydrogens and two lone pair lobes, 104.5 degrees. Carbon dioxide: two oxygens double bonded on opposite sides of carbon in a straight line at 180 degrees.
-Swap bonding pairs for lone pairs and the visible shape changes: tetrahedron, pyramid, bent. Lone pairs push slightly harder than bonding pairs, so the angle tightens down the series. Carbon dioxide has no lone pairs on carbon, and its two double bonds sit as far apart as possible: a straight line.
+Swap bonding pairs for lone pairs and the visible shape changes: tetrahedron, pyramid, bent. Lone pairs push slightly harder than bonding pairs, so the angle tightens down the series. Carbon dioxide has only two directions to place, its two double bonds, and they sit as far apart as possible: a straight line.
 :::
 
 Flat drawings distort these shapes. Rotate the real things:

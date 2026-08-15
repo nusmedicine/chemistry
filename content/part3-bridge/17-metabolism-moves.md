@@ -87,7 +87,7 @@ Nitrogen also moves by chemistry already met. An amine plus a carbonyl gives an 
 
 ## Carriers, loaded and waiting
 
-ATP, NADH and acetyl-CoA share one design. Each sits far from equilibrium with its surroundings: hydrolysing ATP, oxidising NADH and transferring CoA's acetyl are all steeply downhill. Yet each lasts in the cell, because without an enzyme every downhill route is blocked by its activation energy. Unstable on paper, patient in practice: the pattern met with the peptide bond, now doing the opposite job. A link that cannot react until an enzyme permits it is a store that only chosen reactions can draw on, so which moves happen, and where, is decided entirely by which enzymes are present and active.
+ATP, NADH and acetyl-CoA share one design, and **carrier** here keeps the sense the redox chapter gave NAD⁺: a molecule holding a group or an electron pair ready to hand on. Each sits far from equilibrium with its surroundings: hydrolysing ATP, oxidising NADH and transferring CoA's acetyl are all steeply downhill. Yet each lasts in the cell, because without an enzyme every downhill route is blocked by its activation energy. Unstable on paper, patient in practice: the pattern met with the peptide bond, now doing the opposite job. A link that cannot react until an enzyme permits it is a store that only chosen reactions can draw on, so which moves happen, and where, is decided entirely by which enzymes are present and active.
 
 ::::{note} Worked example: sixty-five kilograms of ATP
 **A resting adult contains roughly 50 g of ATP at any moment, yet converts around 65 kg of ATP to ADP in a day. How do those numbers fit together?**

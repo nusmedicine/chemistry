@@ -10,16 +10,16 @@ were).
 
 Status key: `[ ]` open · `[x]` fixed (commit) · `[-]` won't fix (reason).
 
-## A. Organiser failures (the new rule) — ranked
+## A. Organiser failures (the new rule) — done (August 2026; ch 10 left: the hydrogen drill covers it, the figure caption stays; ch 19 section map not added, a sequence rather than siblings; ch 14 glucose-ring heading kept as an application section)
 
-1. `[ ]` **Ch 11** — six oxygen groups walked (L36–40: hydroxyl, ether,
+1. `[x]` **Ch 11** — six oxygen groups walked (L36–40: hydroxyl, ether,
    aldehyde, ketone, carboxyl, ester) with no map; "The ten groups at a
    glance" table (L55–68) arrives after both walks. Nitrogen/S/P section
    (L42–53) names its four in a caption but never previews amine vs amide.
    *Fix shape:* move the ten-groups table (or a slim names-only version of
    it) to the head of "The oxygen groups", so it is the map; keep the full
    behaviour table where it is if the slim version is used.
-2. `[ ]` **Ch 17** — "half a dozen chemical moves" (L25) vs five in
+2. `[x]` **Ch 17** — "half a dozen chemical moves" (L25) vs five in
    objective 2 (L12) vs four section headings vs seven table rows (L80–86);
    the moves table (L76) is a closing summary; decarboxylation (L65),
    hydration/isomerisation (L72) and transamination (L74) are buried under
@@ -27,31 +27,31 @@ Status key: `[ ]` open · `[x]` fixed (commit) · `[-]` won't fix (reason).
    C–C move. *Fix shape:* one count everywhere; a names-only list of the
    seven at L25 (or move the table up); either a heading for the last three
    or a parent heading that honestly covers them.
-3. `[ ]` **Ch 16** — the four families are named (bridge, objectives) but
+3. `[x]` **Ch 16** — the four families are named (bridge, objectives) but
    never mapped with attributes until the closing table (L135–142); sugars
    get two sibling headings (L17, L38) while each other family gets one;
    glycation (L59) sits under "Chains of rings"; "Three lipid anatomies"
    (L63) then "The first… The second… The third" with members unnamed up
    front. *Fix shape:* families table with attributes at the top; heading
    parity; name the three lipid anatomies where the count is given.
-4. `[ ]` **Ch 12** — the three-isomer comparison table (L72–78) comes after
+4. `[x]` **Ch 12** — the three-isomer comparison table (L72–78) comes after
    all three have been walked; L18 only hints ("the loosest kind"). "Naming
    the two hands" (L80) and "One-handed biology" (L84) are chirality
    sub-topics at the same level as the three isomer kinds. *Fix shape:*
    move the table (or a names-only list) to the head of "Structural
    isomers"; demote or fold the two chirality sub-sections.
-5. `[ ]` **Ch 15** — "The links at a glance" table (L78–86) follows the walk
+5. `[x]` **Ch 15** — "The links at a glance" table (L78–86) follows the walk
    (ester L25, peptide L38, phosphate L51); "The peptide bond" heading names
    a sub-case of the amide link, which the section actually teaches;
    "Phosphate's links" folds two siblings under one parent. *Fix shape:*
    list/table of the link families at L25; heading "The amide link and the
    peptide bond".
-6. `[ ]` **Ch 2** — nonpolar / polar / ionic (objective 4) walked L80–87
+6. `[x]` **Ch 2** — nonpolar / polar / ionic (objective 4) walked L80–87
    with no organiser and no thresholds; "nonpolar" first appears last, by
    example (L87). Also four ## sections for what the bridge calls "two
    arrangements". *Fix shape:* three-row table (gap range → bond type →
    example) at L78; consider folding the two uneven-sharing sections.
-7. `[ ]` **Ch 3** — four shapes walked in one paragraph (L21) with the
+7. `[x]` **Ch 3** — four shapes walked in one paragraph (L21) with the
    figure as the only map, after the walk; hydrogen bond / dispersion /
    water's charged-face attraction never set out as a family ("one of the
    van der Waals forces", L63, names a family whose members are never
@@ -59,37 +59,37 @@ Status key: `[ ]` open · `[x]` fixed (commit) · `[-]` won't fix (reason).
    shapes table (molecule / bonding pairs / lone pairs / shape / angle) at
    L19; a forces table (what forms it / rough strength / where it appears —
    objective 3's own columns) at L48.
-8. `[ ]` **Ch 8** — "The bicarbonate system" (L114) is one buffer, a
+8. `[x]` **Ch 8** — "The bicarbonate system" (L114) is one buffer, a
    sub-case, at the same heading level as "Buffers" (L94), while phosphate
    is a note inside "Buffers". Two sections open definition-first (L17,
    L34). *Fix shape:* demote to a sub-heading or retitle to make the
    hierarchy honest.
-9. `[ ]` **Ch 19** — "Switched on by the body" (L136–149) hosts penicillin's
+9. `[x]` **Ch 19** — "Switched on by the body" (L136–149) hosts penicillin's
    β-lactam on a one-line pivot (L142) though it is not switched on; the
    chapter's eight sections have no map and run in a different order from
    the bridge's four-stage journey (L4). *Fix shape:* split the covalent
    pair (omeprazole's second half + penicillin) into their own heading, or
    retitle; consider a one-line map of the sections after the objectives.
-10. `[ ]` **Ch 14** — heading "One reaction, three products" (L42) over a
+10. `[x]` **Ch 14** — heading "One reaction, three products" (L42) over a
     four-row table; "Glucose's ring is a hemiacetal" is a sub-case at
     sibling level; the section under L42 is only a table, with no sentence
     mapping it onto the next three sections. Bold lead-ins on every bullet
     at L18–22 (banned outside Where this leads).
-11. `[ ]` **Ch 7** — objective 3's pair (temperature, catalysts): temperature
+11. `[x]` **Ch 7** — objective 3's pair (temperature, catalysts): temperature
     buried as the last paragraph of "The barrier" (L51), catalysts a
     sibling section (L53); catalyst ⊃ enzyme ∋ catalase never drawn (L57,
     L73).
-12. `[ ]` **Ch 9** — three ways to tell an oxidation (L36–40) walked without
+12. `[x]` **Ch 9** — three ways to tell an oxidation (L36–40) walked without
     a map until "the same count in disguise" (L40). Borderline.
-13. `[ ]` **Ch 10** — "Six carbons three ways" figure (L71) presents benzene
+13. `[-]` **Ch 10** — "Six carbons three ways" figure (L71) presents benzene
     as a sibling of chain and ring (it is a ring sub-case) and omits branch;
     the carbon kinds and their hydrogen counts (end 3, corner 2, three-bond
     corner 1, ring corner 1, C=O 0) are met piecemeal and named together
     only at L92 after the walk. Borderline; the new drill partly answers it.
-14. `[ ]` **Ch 18** — the three applications (folding / pairing / membranes)
+14. `[x]` **Ch 18** — the three applications (folding / pairing / membranes)
     are named differently in bridge (L4 "holding molecules on receptors")
     and objective 2 (L12 "hold proteins in membranes"). Borderline.
-15. `[ ]` **Ch 1** — bold lead-ins on the three-ways list (L59–63); "routes
+15. `[x]` **Ch 1** — bold lead-ins on the three-ways list (L59–63); "routes
     one and two" (L65) refers to an unnumbered bulleted list. Minor.
 
 ## B. Correctness and internal contradictions — done (commits 2505e6c…c341e87, one chapter per commit)

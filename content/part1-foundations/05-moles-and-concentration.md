@@ -1,8 +1,8 @@
 # Amount of substance and concentration
 
-Chapter 4's equations count in molecules — two of these give one of those. Real samples hold far too many molecules to count one at a time; chemistry needs a unit that counts them in bulk.
+The equations of the last chapter count in molecules — two of these give one of those. A real flask holds far too many molecules to count one at a time; chemistry needs a unit that counts them in bulk.
 
-A glucose meter reads 5.5. The unit it never prints is **mmol/L** — and behind that unit is a count: about 3 × 10²¹ glucose molecules in every litre of blood. This chapter is about how chemists count molecules by weighing them, and why nearly every number on a blood report is a concentration.
+A glucose meter reads 5.5. The unit it never prints is **mmol/L**, and behind the unit is a count: about 3 × 10²¹ glucose molecules in every litre of blood. Counting molecules by weighing them is what the mole does, and nearly every number on a blood report is such a count per litre.
 
 ## Learning objectives
 
@@ -14,11 +14,11 @@ By the end of this chapter you can:
 4. Calculate concentration in mol/L, and work out the effect of a dilution.
 5. Convert between mmol/L and mass-based units such as mg/dL.
 
-## Chemistry counts; scales weigh
+## Counting versus weighing
 
 Reactions happen molecule to molecule. When glucose is burned for energy, each glucose molecule meets six oxygen molecules — a fixed count, written into the reaction itself. So the useful measure of "how much" is *how many*.
 
-But molecules differ in mass, so equal masses hide unequal counts. A gram of water contains ten times as many molecules as a gram of glucose, because a glucose molecule (C₆H₁₂O₆, twenty-four atoms) weighs ten times as much as a water molecule (three atoms). Weighing is what a balance can do; counting is what chemistry needs. The mole connects them.
+But molecules differ in mass, so equal masses hide unequal counts. A gram of water contains ten times as many molecules as a gram of glucose, because a glucose molecule (C₆H₁₂O₆, twenty-four atoms) weighs ten times as much as a water molecule (three atoms). The mole connects the two.
 
 ## The mole
 
@@ -33,13 +33,13 @@ $$
 \text{moles} = \frac{\text{mass}}{\text{molar mass}} = \frac{9\ \text{g}}{18\ \text{g/mol}} = 0.5\ \text{mol}
 $$
 
-The same count of glucose molecules — 0.5 mol — weighs 90 g. Equal moles, unequal masses: that is the whole point of the unit.
+The same count of glucose molecules — 0.5 mol — weighs 90 g: the unit tracks the count, not the mass.
 
-A common error is dividing by the wrong thing: 18 ÷ 9 = 2 looks just as tidy. Check the direction with sense: 9 g is *half* of one mole's worth (18 g), so the answer must be 0.5, not 2.
+Dividing the wrong way — 18 ÷ 9 = 2 — looks just as tidy. Check with sense: 9 g is *half* of one mole's worth (18 g), so the answer must be 0.5, not 2.
 :::
 
 :::{note} Powers of ten, quickly
-Body chemistry runs on small numbers, so three prefixes carry this book:
+Body chemistry happens at small concentrations; three prefixes cover them:
 
 | Prefix | Meaning | Written |
 | --- | --- | --- |
@@ -58,14 +58,14 @@ $$
 \text{concentration (mol/L)} = \frac{\text{moles of solute}}{\text{litres of solution}}
 $$
 
-A solution holding 1 mol per litre is written 1 mol/L. The solid being dissolved is the **solute**; the liquid doing the dissolving is the **solvent**.
+A solution holding 1 mol per litre is written 1 mol/L. The dissolved substance is the **solute**. The liquid it dissolves in is the **solvent**.
 
 Adding water changes nothing about the solute except how spread out it is:
 
 :::{chem-dilution}
 :::
 
-Amount stays; concentration falls in exact proportion to the volume rise. That proportion is the dilution rule — concentration × volume = amount, before and after:
+The amount stays put while the concentration falls in exact proportion to the volume rise. That proportion is the dilution rule — concentration × volume = amount, before and after:
 
 $$
 C_1 V_1 = C_2 V_2
@@ -78,21 +78,21 @@ $$
 C_2 = \frac{C_1 V_1}{V_2} = \frac{0.80 \times 100}{500} = 0.16\ \text{mol/L}
 $$
 
-A common error is dividing by the *added* water (400 mL) instead of the final volume (500 mL). $V_2$ is the total the solute ends up spread through.
+Watch the volumes: $V_2$ is the final 500 mL the solute ends up spread through, not the 400 mL of water that was added.
 :::
 
-## The clinical scale: mmol/L
+## mmol/L, the blood report's unit
 
 Blood is a solution, and its solutes sit at very different concentrations — spanning six powers of ten:
 
 :::{figure} figures/blood-scale.svg
 :alt: A logarithmic number line of concentrations in blood from one nanomole per litre to one mole per litre. Marked points: hydrogen ions at 40 nanomoles per litre, iron at 18 micromoles per litre, calcium at 2.4 millimoles per litre, glucose at 5 millimoles per litre, and sodium at 140 millimoles per litre.
-What blood carries, counted per litre. Most working solutes sit in the mmol/L band — which is why laboratories report in it — while hydrogen ions sit five orders below sodium.
+A litre of blood, counted. Most working solutes sit in the mmol/L band — which is why laboratories report in it — while hydrogen ions sit five orders below sodium.
 :::
 
 Sodium at 140 mmol/L, glucose around 5, calcium 2.4: the mmol/L band is where most of the body's solutes live, so **mmol/L is the working unit of every blood report in Singapore**. Converting is a factor of a thousand each way: 0.005 mol/L = 5 mmol/L = 5000 µmol/L.
 
-The figure's leftmost point is a preview: hydrogen ions sit at a lonely 40 *nano*moles per litre — a concentration so far below the others that the next chapter will need a whole new scale to handle it comfortably.
+Hydrogen ions sit at a lonely 40 *nano*moles per litre, five orders below sodium. A concentration that small gets a scale of its own later in the part.
 
 ## Counting hiding inside mass units
 
@@ -112,13 +112,11 @@ The same healthy fasting value, in the unit your meter uses.
 
 The same conversion makes a glucose meter reading tangible: 5.5 mmol/L × 180 mg/mmol ≈ 1 g of glucose per litre — about a fifth of a teaspoon of sugar dissolved in each litre of your blood.
 
-## Why this matters for medicine
+## Where this leads
 
-Three previews of later chapters:
-
-- **Every lab report is this chapter.** Sodium, potassium, glucose, creatinine — all mmol/L or µmol/L; reading them is reading concentrations, and mistaking units is a real category of clinical error.
-- **Doses are masses; effects are counts.** A tablet is quoted in mg, but receptors meet molecules — molar mass links the label to the action (chapter 18).
-- **pH needs the nano scale.** Chapter 8 takes the 40 nmol/L point on the figure and compresses the whole hydrogen-ion axis into one number — after chapter 6 puts square brackets to work in the equilibrium constant.
+- **Lab reports.** Sodium, potassium, glucose, creatinine — all mmol/L or µmol/L. Reading them is reading concentrations, and mistaking units is a real category of clinical error.
+- **From dose to effect.** A tablet is quoted in mg, but the body meets molecules — molar mass links the label to the action (chapter 18).
+- **pH needs the nano scale.** Chapter 8 takes the 40 nmol/L point on the figure and compresses the whole hydrogen-ion axis into one number, once chapter 6 has put square brackets to work in the equilibrium constant.
 
 ## Check your understanding
 
@@ -134,11 +132,11 @@ Three previews of later chapters:
 :::
 
 :::{chem-mcq}
-Water's molar mass is 18 g/mol. How many moles are in 9 g of water?
-* 0.5 mol || 9 g is half of one mole's worth: 9 ÷ 18 = 0.5.
-- 2 mol || This divides the numbers upside down (18 ÷ 9); 9 g cannot hold more than a mole when a mole weighs 18 g.
-- 162 mol || Multiplying instead of dividing — the units would come out as g²/mol, which is not a count.
-- 0.5 g || Grams measure mass; moles were the question. The number is right but the unit undoes it.
+Glucose's molar mass is 180 g/mol. How many moles are in 45 g of glucose?
+* 0.25 mol || 45 g is a quarter of one mole's worth: 45 ÷ 180 = 0.25.
+- 4 mol || That divides the numbers upside down (180 ÷ 45). 45 g cannot hold four moles when one mole weighs 180 g.
+- 8100 mol || Multiplying instead of dividing — the units come out as g²/mol, which is not a count.
+- 0.25 g || Grams measure mass; moles were the question. The number is right but the unit undoes it.
 :::
 
 :::{chem-mcq}
@@ -150,11 +148,11 @@ You top up 100 mL of a 20 mmol/L solution with water to a final 400 mL. Afterwar
 :::
 
 :::{chem-mcq}
-Blood glucose is 5.5 mmol/L and glucose's molar mass is 180 g/mol. Roughly how much glucose is dissolved in each litre of blood?
-* about 1 g || 5.5 mmol × 180 mg/mmol = 990 mg — call it a gram per litre.
-- about 180 g || That is a full mole's worth; blood carries millimoles, a thousand-fold less.
-- about 5.5 g || This forgets the molar mass and reads mmol as grams directly.
-- about 30 mg || A thirty-fold underestimate — check by multiplying, not guessing the order of magnitude.
+One paracetamol tablet contains 500 mg of the drug, and paracetamol's molar mass is about 150 g/mol. In the counting unit, one tablet holds roughly:
+* 3.3 mmol || 500 mg ÷ 150 mg/mmol ≈ 3.3 mmol — a count of molecules, not a mass.
+- 0.3 mmol || That divides the numbers upside down (150 ÷ 500). 500 mg is several times 150 mg, so it must be several mmol.
+- 75 000 mmol || Multiplying mass by molar mass compounds the units instead of cancelling them.
+- 3.3 mol || A mole of paracetamol would weigh 150 g — three hundred tablets' worth. The prefix matters.
 :::
 
 :::{chem-mcq}

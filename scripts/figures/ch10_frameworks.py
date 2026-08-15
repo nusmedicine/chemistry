@@ -168,3 +168,66 @@ fig.tight_layout()
 fig.savefig(OUT / "skeletal-convention.svg", bbox_inches="tight")
 plt.close(fig)
 print("wrote skeletal-convention.svg")
+
+# ------------------------------------------- hydrogen-count drill assets
+# The {chem-hydrogens} widget (interactive/src/HydrogenDrill.svelte) loads a
+# skeletal drawing plus a JSON of carbon positions and their implied hydrogen
+# counts from /hydrogens/<name>.{svg,json}. Same recipe as the ch 11
+# group-spotting assets: draw with RDKit, then read each atom's drawing
+# coordinates back with GetDrawCoords so the hit regions line up exactly.
+import json
+from rdkit.Chem import rdMolDescriptors
+
+ASSETS = Path(__file__).resolve().parents[2] / "interactive" / "public" / "hydrogens"
+ASSETS.mkdir(parents=True, exist_ok=True)
+
+SUB = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")
+
+DRILL_MOLECULES = {
+    "isopropanol": ("CC(C)O", "isopropanol (rubbing alcohol)"),
+    "citric-acid": ("OC(=O)CC(O)(C(=O)O)CC(=O)O", "citric acid"),
+    "ibuprofen": ("CC(C)Cc1ccc(cc1)C(C)C(=O)O", "ibuprofen"),
+}
+
+W, H = 400, 250
+
+for name, (smi, label) in DRILL_MOLECULES.items():
+    mol = Chem.MolFromSmiles(smi)
+    rdDepictor.Compute2DCoords(mol)
+    d = rdMolDraw2D.MolDraw2DSVG(W, H)
+    opts = d.drawOptions()
+    opts.bondLineWidth = 2
+    opts.padding = 0.16
+    d.DrawMolecule(mol)
+    d.FinishDrawing()
+    (ASSETS / f"{name}.svg").write_text(d.GetDrawingText(), encoding="utf-8")
+
+    carbons = []
+    hetero_h = 0
+    for a in mol.GetAtoms():
+        h = a.GetTotalNumHs()
+        if a.GetSymbol() == "C":
+            p = d.GetDrawCoords(a.GetIdx())
+            # Tag direction: opposite the mean of the drawn bond directions,
+            # i.e. where the implied hydrogens would be drawn. A carbon with
+            # bonds all round (rare) or perfectly opposed bonds falls back to
+            # straight up.
+            sx = sy = 0.0
+            for nb in a.GetNeighbors():
+                q = d.GetDrawCoords(nb.GetIdx())
+                dx, dy = q.x - p.x, q.y - p.y
+                L = math.hypot(dx, dy) or 1.0
+                sx += dx / L
+                sy += dy / L
+            L = math.hypot(sx, sy)
+            ux, uy = (-sx / L, -sy / L) if L > 0.2 else (0.0, -1.0)
+            carbons.append({
+                "x": round(p.x, 1), "y": round(p.y, 1), "h": h, "ring": a.IsInRing(),
+                "ux": round(ux, 3), "uy": round(uy, 3),
+            })
+        else:
+            hetero_h += h
+    formula = rdMolDescriptors.CalcMolFormula(mol).translate(SUB)
+    meta = {"label": label, "w": W, "h": H, "carbons": carbons, "heteroH": hetero_h, "formula": formula}
+    (ASSETS / f"{name}.json").write_text(json.dumps(meta), encoding="utf-8")
+    print(f"wrote hydrogens/{name}.svg + .json ({len(carbons)} carbons, {rdMolDescriptors.CalcMolFormula(mol)})")

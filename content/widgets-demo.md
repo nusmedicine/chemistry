@@ -161,6 +161,19 @@ time by the chapter 11 figure script into `interactive/public/groups/`.
 :::{chem-groupspot} aspirin
 :::
 
+## Implied-hydrogen drill
+
+Click a carbon on a skeletal drawing, then say how many hydrogens it holds.
+A right answer pins a tag where the implied hydrogens would sit; a wrong one
+gets a bond-counting hint (ring corners get the ring hint), never the number.
+Once every carbon is tagged the molecular formula assembles from the tags
+plus the hydrogens written out on other atoms. Same machinery as group
+spotting: structure and hit points baked by the chapter 10 figure script into
+`interactive/public/hydrogens/` (ibuprofen, citric-acid, isopropanol).
+
+:::{chem-hydrogens} citric-acid
+:::
+
 ## Enantiomer superposition
 
 Two pre-aligned models in one SDF (the chapter 12 figure script aligns

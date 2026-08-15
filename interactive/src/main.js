@@ -18,6 +18,7 @@ import './IonPartition.svelte';
 import './EnergyProfile.svelte';
 import './Coupling.svelte';
 import './SteadyState.svelte';
+import './HydrogenDrill.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -51,6 +52,7 @@ const WIDGETS = {
   'chem-profile': ['label', 'dg', 'ea', 'min', 'max'],
   'chem-coupling': [],
   'chem-steady': [],
+  'chem-hydrogens': ['name'],
 };
 
 const upgraded = new WeakSet();

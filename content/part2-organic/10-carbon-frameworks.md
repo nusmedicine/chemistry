@@ -89,6 +89,11 @@ The hexagon contributes six carbons, and the C=O and the chain-end carbon make e
 The ring corners are the trap: they get one hydrogen each, not two, because inside a benzene ring each carbon already uses three bonds on the ring itself.
 ::::
 
+Ibuprofen has thirteen carbons of every kind met so far: chain ends, corners, ring corners and the carbon of a C=O. Click each in turn and give its hydrogen count, and the formula assembles once all thirteen are tagged:
+
+:::{chem-hydrogens} ibuprofen
+:::
+
 ## Rotation, rigidity, and the fats on the label
 
 At a Singapore room temperature, butter holds its shape and cooking oil never sets, two substances that are, chemically, near-identical chains of carbon.

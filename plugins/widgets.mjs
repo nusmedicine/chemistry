@@ -388,9 +388,22 @@ const steady = {
   },
 };
 
+const hydrogens = {
+  name: 'chem-hydrogens',
+  doc: 'Implied-hydrogen drill on a skeletal formula (assets from interactive/public/hydrogens/): click each carbon and say how many hydrogens it holds; the molecular formula assembles once every carbon is tagged. Arg: molecule key, e.g. "ibuprofen".',
+  arg: { type: String, doc: 'Molecule key: ibuprofen, citric-acid, isopropanol.', required: true },
+  run(data) {
+    const key = String(data.arg ?? '').trim();
+    const classes = ['chem-widget', 'chem-hydrogens', token('name', key)];
+    // No-JS fallback: point at the worked examples, which teach the same count.
+    const fallback = `<p>Hydrogen-counting drill (${key}) — with JavaScript off, work through the worked examples in this chapter instead: at each corner or line end, count the drawn bonds and fill the carbon up to four.</p>`;
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile, coupling, steady],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile, coupling, steady, hydrogens],
 };
 
 export default plugin;

@@ -20,7 +20,7 @@ param(
   [int] $Port = 8123
 )
 
-$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Continue'
 $root = Resolve-Path (Join-Path $PSScriptRoot '..')
 Set-Location $root
 

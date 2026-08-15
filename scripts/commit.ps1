@@ -14,7 +14,7 @@ param(
   [string[]] $Message
 )
 
-$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Continue'
 Set-Location (Join-Path $PSScriptRoot '..')
 
 $status = git status --porcelain
@@ -35,8 +35,8 @@ if (-not $msg) {
   exit 1
 }
 
-git add -A
-git commit -m $msg
+git add -A 2>&1 | ForEach-Object { "$_" }
+git commit -m $msg 2>&1 | ForEach-Object { "$_" }
 if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Write-Host ""

@@ -10,7 +10,7 @@
   scripts\commit.ps1). Watches the GitHub Actions run if the gh CLI is
   installed, then prints the live URL.
 #>
-$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Continue'
 Set-Location (Join-Path $PSScriptRoot '..')
 
 $site = 'https://nusmedicine.github.io/chemistry/'
@@ -29,8 +29,8 @@ if ($branch -ne 'master') {
 }
 
 Write-Host "Pushing master to origin ..." -ForegroundColor Cyan
-git push origin master
-if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+git push origin master 2>&1 | ForEach-Object { "$_" }
+if ($LASTEXITCODE -ne 0) { Write-Host "Push failed." -ForegroundColor Red; exit $LASTEXITCODE }
 
 # Watch the deploy if gh is available (PATH, or its default install location).
 $gh = Get-Command gh -ErrorAction SilentlyContinue

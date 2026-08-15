@@ -1,6 +1,8 @@
 # Isomerism and stereochemistry
 
-Chapter 11 read molecules as a skeleton plus its groups. But two molecules can share a formula — even share every group — and still be different substances. The differences come in grades, and the subtlest grade separates molecules identical in everything except handedness: different only as a left hand differs from a right.
+:::{chem-bridge} chapter 11
+A molecule reads as a skeleton plus its groups. But two molecules can share a formula — even share every group — and still be different substances. The differences come in grades, and the subtlest grade separates molecules identical in everything except handedness: different only as a left hand differs from a right.
+:::
 
 Spearmint leaves and caraway seeds owe their smells to the same molecule, carvone. The two plants build mirror-image copies of it, and your nose tells the copies apart instantly. Nothing in a formula distinguishes them; your body does.
 

@@ -1,6 +1,8 @@
 # Equilibrium
 
-Chapter 4 introduced reversible reactions, running forwards and backwards at once; chapter 5 gave concentration as the measure of how much is present. Put together, they raise a question: where does a reaction that runs both ways end up?
+:::{chem-bridge} chapters 4 and 5
+Reversible reactions run forwards and backwards at once, and concentration measures how much of each substance is present. Put together, the two raise a question: where does a reaction that runs both ways end up?
+:::
 
 A capped bottle of sparkling water keeps its fizz for years — yet the same drink, uncapped, is flat by tomorrow. Nothing in the liquid changed when the cap came off. What changed is which balance the drink was allowed to reach.
 

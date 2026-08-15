@@ -27,21 +27,21 @@ pass the checklist at the bottom before it is committed.
   this chapter is about the chemistry that pins it there"). Sections likewise start
   concrete: a lab value, a drug, a number. Never open with a definition of the
   field or a survey of what the chapter will cover.
-- Chapters after the first **open with the bridge**: a two-or-three-sentence
-  paragraph, before the hook, stating what the previous chapter established and
-  pointing it at this chapter's question ("Chapter 3 ended with molecules left
-  intact. The other kind of change is the subject of this chapter."). The hook
-  follows as its own paragraph and lands the concrete opening fact. No
-  tour-guide narration ("Now that we have covered…", "In the last chapter we
-  learned…") — the subject is the chemistry, never the reader or the book.
-  The bridge and the hook must read as one continuous opening: write the
-  bridge so its last sentence sets up the hook's first, not as a
-  self-contained slot filled before a restart. Vary the shape — at most half
-  the book's bridges may open with the word "Chapter", and "This chapter…"
-  as the subject of the bridge's final sentence is a pattern to break, not a
+- Chapters after the first **open with the bridge**, written inside the
+  `{chem-bridge}` directive: the argument names what is being recapped
+  ("chapter 3", "chapters 6 and 7", "Part I") and renders as a small
+  "From …" kicker; the body is a two-or-three-sentence plain-text recap
+  (no MyST markup) that states what was established and points it at this
+  chapter's question. Because the kicker carries the attribution, the prose
+  refers to concepts by name and never opens with "Chapter N…". The hook
+  follows as the first full-voice paragraph and lands the concrete opening
+  fact; write the bridge so its last sentence sets up the hook's first. No
+  tour-guide narration ("Now that we have covered…") — the subject is the
+  chemistry, never the reader or the book — and "This chapter…" as the
+  subject of the bridge's final sentence is a pattern to break, not a
   default.
-- **Chapter numbers live in exactly two places**: the bridge, and the "Why this
-  matters" pointers. Everywhere else, refer to concepts by name — "dispersion
+- **Chapter numbers live in exactly two places**: the bridge (kicker or
+  prose), and the "Where this leads" pointers. Everywhere else, refer to concepts by name — "dispersion
   forces add up", never "chapter 3's dispersion forces add up". A term defined
   earlier is simply used; that is what the definition bought. Where a body
   sentence genuinely needs to gesture forward, name the topic ("their chemistry

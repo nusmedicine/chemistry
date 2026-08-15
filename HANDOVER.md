@@ -77,6 +77,7 @@ captures the whole stack recipe for reuse in other projects.
 
 | Directive | What it does | Chapter use |
 | --- | --- | --- |
+| `{chem-bridge}` | Chapter-opening bridge: "From …" kicker over a muted plain-text recap (prose directive, not a Svelte island; kicker = first `<p>`, styled by CSS the widget bundle injects post-load) | Every chapter after ch 1 |
 | `{chem-atom}` | Electron-shell viewer, H through Ca, valence highlighted | Ch 1 |
 | `{chem-bond}` | Electron-pair tug-of-war across the covalent–polar–ionic continuum | Ch 2 |
 | `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 16–18 |
@@ -153,7 +154,14 @@ reused tabs restore old slider/form state, which can look like a bug.
   with a 2–3 sentence bridge (before the hook) stating what the previous
   chapter established and pointing it at this chapter's question; the hook
   lands as its own second paragraph (rule in WRITING.md). Chapters 2–13 have
-  them.
+  them. **Later in August 2026 the bridge became the `{chem-bridge}`
+  directive** — a "From chapter N" kicker over slightly muted prose — after
+  a pedagogy review (user-driven): the bridge-to-hook seam read as
+  disjointed, and labelling the recap fixes the expectation without boxing
+  the hook (boxed hooks signal "skippable", and the hooks are load-bearing
+  anchors). Objectives stay after the hook (Gagné: attention before
+  objectives). Bridge prose no longer opens with "Chapter N"; the kicker
+  carries the attribution.
 - **Reference discipline** (August 2026, user-driven): chapter numbers only
   in bridges and Why-this-matters pointers; concepts by name everywhere
   else. Transactional and mixed metaphors are banned habits in WRITING.md.

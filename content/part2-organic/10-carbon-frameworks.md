@@ -1,6 +1,8 @@
 # Carbon frameworks
 
-Part I used carbon's compounds at every step — methane, glucose, ethanol — without asking why carbon is always the element at the centre. Chapter 2 gave carbon its four bonds and chapter 3 arranged them into a tetrahedron. The question now is what four bonds can build, and how chemists draw the results.
+:::{chem-bridge} Part I
+Methane, glucose, ethanol — carbon's compounds appeared at every step, without anyone asking why carbon is always the element at the centre. Its four bonds and their tetrahedral arrangement are already in hand. The question now is what four bonds can build, and how chemists draw the results.
+:::
 
 Chemists have catalogued more than two hundred million compounds, and most of them are carbon compounds — more than those of all other elements put together. Nearly every molecule in your body larger than water is on that list. The reason is a single property: carbon forms four strong bonds, to itself as readily as to anything else.
 

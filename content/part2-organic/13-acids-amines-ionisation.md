@@ -1,6 +1,8 @@
 # Carboxylic acids, amines, and ionisation
 
-Chapter 11 named the acid and base groups — carboxyl donates a proton, amine collects one — and chapter 8 built the machinery that says when: pH against p*K*{sub}`a`. Put together, they ask one question of every molecule: what charge does it carry at the body's pH of 7.4?
+:::{chem-bridge} chapters 8 and 11
+The functional groups supplied an acid and a base — carboxyl donates a proton, amine collects one — and the buffer chapter built the machinery that says when: pH against pKa. Put together, they ask one question of every molecule: what charge does it carry at the body's pH of 7.4?
+:::
 
 At this moment, nearly every aspirin molecule in your blood carries a negative charge, and nearly every adrenaline molecule a positive one. Neither is drawn that way anywhere — structures are drawn in their neutral forms, and the neutral form is usually not the one that lives in you.
 

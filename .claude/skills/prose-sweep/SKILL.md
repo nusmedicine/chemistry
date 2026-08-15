@@ -38,10 +38,12 @@ words, em-dashes at 5–10× budget, 53% of MCQ feedback strings semicolonised.
 
 ## 3. Furniture and template checks
 
-- **Bridge**: opens the chapter, 2–3 sentences, flows into the hook (last
-  bridge sentence sets up the hook's first). Not more than half the book's
-  bridges may open with the word "Chapter"; "This chapter…" as the final
-  sentence's subject is a pattern to break.
+- **Bridge**: opens the chapter inside a `{chem-bridge}` directive — kicker
+  argument names the source ("chapter 3", "chapters 6 and 7"), body is 2–3
+  sentences of plain text (no MyST markup) that flow into the hook (last
+  bridge sentence sets up the hook's first). The prose never opens with
+  "Chapter N" (the kicker carries the attribution); "This chapter…" as the
+  final sentence's subject is a pattern to break.
 - **Closing list**: heading is exactly `## Where this leads`, bullets 2–4,
   bold labels varied in shape (not all "X is Y"), **no lead-in sentence**.
   Retired verbatim: "Three previews of later chapters:".

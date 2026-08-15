@@ -1,6 +1,8 @@
 # Oxidation and reduction
 
-Protons changed hands throughout the last chapter. This chapter follows the electron instead — counted with chapter 2's electronegativity, driven downhill by chapter 7's ΔG. The body's largest energy releases are electron transfers.
+:::{chem-bridge} chapter 8
+Protons have changed hands; now the electron follows — counted with electronegativity, driven downhill by ΔG. The body's largest energy releases are electron transfers.
+:::
 
 You breathe in about half a kilogram of oxygen a day, and almost none of it stays. It arrives to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
 

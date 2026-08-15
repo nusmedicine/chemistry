@@ -1,6 +1,8 @@
 # Functional groups
 
-Chapter 10 built the skeletons and made their hydrogens silent, so what a skeletal drawing leaves visible — an OH here, a C=O there, a nitrogen in the chain — is exactly where the chemistry happens. Those visible parts have names, about ten of them, and each name comes with behaviour attached.
+:::{chem-bridge} chapter 10
+Skeletal drawings made the hydrogens silent, so what stays visible — an OH here, a C=O there, a nitrogen in the chain — is exactly where the chemistry happens. Those visible parts have names, about ten of them, and each name comes with behaviour attached.
+:::
 
 A single two-carbon skeleton can be a fuel, a drink, a poison or a food flavouring. As bare ethane it heats homes. Add one oxygen and it is ethanol, the alcohol in every drink. Take two hydrogens back and it is acetaldehyde, the molecule behind the hangover. Add one more oxygen and it is acetic acid, the sharpness of vinegar. The skeleton never changed; the small cluster of atoms bolted to it did, and that cluster decides what the molecule is.
 

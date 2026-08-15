@@ -80,6 +80,22 @@ function upgrade(root) {
   }
 }
 
+// Styling for the {chem-bridge} prose directive. MyST strips <style> tags and
+// per-element classes from content, so the div's class is the only hook: the
+// kicker is targeted structurally as the first paragraph. Injected here (after
+// hydration) rather than into the served <head>, which React would fight.
+const BRIDGE_CSS =
+  '.chem-bridge{margin:0 0 1rem}' +
+  '.chem-bridge p{margin:0}' +
+  '.chem-bridge p:first-child{font-size:0.75rem;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;color:#64748b;margin:0 0 0.25rem}' +
+  '.chem-bridge p:not(:first-child){color:#52525b;font-size:0.95em}' +
+  '.chem-bridge p:not(:first-child)+p{margin-top:0.5em}' +
+  'html.dark .chem-bridge p:first-child{color:#a8a29e}' +
+  'html.dark .chem-bridge p:not(:first-child){color:#d6d3d1}';
+const bridgeStyle = document.createElement('style');
+bridgeStyle.textContent = BRIDGE_CSS;
+document.head.appendChild(bridgeStyle);
+
 upgrade(document);
 new MutationObserver(() => upgrade(document)).observe(document, {
   childList: true,

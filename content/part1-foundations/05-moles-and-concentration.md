@@ -1,6 +1,8 @@
 # Amount of substance and concentration
 
-The equations of the last chapter count in molecules — two of these give one of those. A real flask holds far too many molecules to count one at a time; chemistry needs a unit that counts them in bulk.
+:::{chem-bridge} chapter 4
+Chemical equations count in molecules — two of these give one of those. A real flask holds far too many to count one at a time; chemistry needs a unit that counts in bulk.
+:::
 
 A glucose meter reads 5.5. The unit it never prints is **mmol/L**, and behind the unit is a count: about 3 × 10²¹ glucose molecules in every litre of blood. Counting molecules by weighing them is what the mole does, and nearly every number on a blood report is such a count per litre.
 

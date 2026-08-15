@@ -1,6 +1,8 @@
 # Chemical bonding
 
-Chapter 1 ended at the outer shell: atoms with full shells are settled, and atoms without them are not. Bonding is what the unsettled ones do about it, and it comes in two arrangements — transfer and sharing — that divide everything in your body between them.
+:::{chem-bridge} chapter 1
+Full outer shells are settled; unfilled ones are not. Bonding is what the unsettled atoms do about it, and it comes in two arrangements — transfer and sharing — that divide everything in your body between them.
+:::
 
 Salt shows the transfer side at full strength: a single grain is about 10¹⁸ sodium and chloride ions locked in one crystal, and prying them apart by heat takes 801 °C. The sharing side is everything else — water, sugars, fats, proteins, every molecule you contain. Which arrangement forms comes down to a tug-of-war over electrons.
 

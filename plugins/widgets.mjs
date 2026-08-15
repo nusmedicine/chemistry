@@ -165,6 +165,33 @@ const lechatelier = {
   },
 };
 
+function escapeHtml(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+const bridge = {
+  name: 'chem-bridge',
+  doc: 'Chapter-opening bridge: a "From …" kicker over a slightly muted recap paragraph, marking the recap as distinct from the hook that follows. Arg: what is being recapped ("chapter 3", "chapters 6 and 7", "Part I"). Body: plain-text prose — no MyST markup.',
+  arg: { type: String, doc: 'Kicker source label, e.g. "chapter 3".', required: true },
+  body: { type: String, required: true },
+  run(data) {
+    const paras = String(data.body ?? '')
+      .split(/\n\s*\n/)
+      .map((t) => t.replace(/\s+/g, ' ').trim())
+      .filter(Boolean);
+    // MyST strips per-element classes and <style> tags from raw HTML; only the
+    // div's class list survives. The kicker is therefore identified
+    // structurally (first <p>) by the CSS the widget bundle injects — see
+    // interactive/src/main.js.
+    const kicker = `From ${escapeHtml(String(data.arg ?? '').trim())}`;
+    const html =
+      `<div class="chem-bridge"><p>${kicker}</p>` +
+      paras.map((t) => `<p>${escapeHtml(t)}</p>`).join('') +
+      '</div>';
+    return [{ type: 'html', value: html }];
+  },
+};
+
 const ROADMAP_FALLBACKS = {
   1:
     '<p>The stages of foundational chemistry:</p><ol>' +
@@ -238,7 +265,7 @@ const superpose = {
 
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose],
 };
 
 export default plugin;

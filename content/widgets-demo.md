@@ -3,6 +3,17 @@
 This page exercises the Svelte-island widget pipeline (M1 spike). Each widget is a
 custom element compiled from a Svelte component, loaded from a single site-wide bundle.
 
+## Chapter bridge
+
+Not a Svelte island — a prose directive. It renders the chapter-opening
+recap under a small "From …" kicker, slightly muted, so the reader knows a
+recap is ending and the chapter proper starts at the next paragraph. The
+argument is the kicker label; the body is plain text (no MyST markup).
+
+:::{chem-bridge} chapter 6
+Equilibrium mapped where reactions come to rest. Two questions remain: which changes run on their own, and what decides how quickly they happen. Both answers are about energy.
+:::
+
 ## Ionisation explorer
 
 Drag the pH slider and watch the ionised fraction respond, computed with the

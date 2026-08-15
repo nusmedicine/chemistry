@@ -1,6 +1,8 @@
 # Molecular shape and intermolecular forces
 
-Molecules left chapter 2 as lists of bonds, some of them sharing unevenly — δ+ here, δ− there. A list hides what matters next: a molecule has a shape, and the shape decides what its charges can do to the neighbours.
+:::{chem-bridge} chapter 2
+Molecules so far are lists of bonds, some of them sharing unevenly — δ+ here, δ− there. A list hides what matters next: a molecule has a shape, and the shape decides what its charges can do to the neighbours.
+:::
 
 Water boils at 100 °C. Methane, a molecule of almost the same size and weight, boils at −162 °C. Nothing inside either molecule explains a gap of 262 degrees. The explanation sits *between* molecules, in forces that depend on a molecule's shape and on whether that shape leaves its charges showing.
 

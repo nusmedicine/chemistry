@@ -1,6 +1,8 @@
 # Reaction energy and rates
 
-Chapter 6 mapped where reactions come to rest. Two questions remain: which changes run on their own, and what decides how quickly they happen. Both answers are about energy.
+:::{chem-bridge} chapter 6
+Equilibrium mapped where reactions come to rest. Two questions remain: which changes run on their own, and what decides how quickly they happen. Both answers are about energy.
+:::
 
 A bowl of sugar keeps for years on the kitchen counter, sitting in the very oxygen it could burn in. Touch a flame to it and the same sugar burns fiercely, releasing everything it was holding back. Both questions hide in that bowl, and they have different answers.
 

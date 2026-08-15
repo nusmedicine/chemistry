@@ -1,6 +1,8 @@
 # Chemical reactions
 
-Chapter 3's changes were all physical: boiling, melting, dissolving, even the assembly of a membrane — every molecule came through intact. The other kind of change breaks the molecules themselves.
+:::{chem-bridge} chapter 3
+Every change so far was physical: boiling, melting, dissolving, even the assembly of a membrane — the molecules themselves came through intact. The other kind of change breaks them.
+:::
 
 Light a gas stove and methane vanishes — yet nothing is destroyed. Every carbon, hydrogen and oxygen atom that went into the flame comes out the other side, rearranged into carbon dioxide and water. That is a **chemical reaction**: a rearrangement, with the atoms conserved and only the partnerships changed.
 

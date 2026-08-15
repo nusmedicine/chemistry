@@ -116,7 +116,7 @@ This is the chemistry behind two words on every nutrition label. A **saturated**
 :::{chem-mcq}
 Carbon builds the skeleton of nearly every biological molecule because it:
 - is the most abundant element in the body || Oxygen outweighs it in the body; abundance is not the reason.
-* makes four strong bonds, including to other carbons, so structures can extend without limit || Four connections that include carbon-to-carbon links are what allow chains, branches and rings of any size.
+* makes four bonds, including bonds to other carbons || Four connections that include carbon-to-carbon links are what allow chains, branches and rings of any size to extend without limit.
 - forms the strongest bonds of any element || Some bonds are stronger; it is the number of carbon's bonds and their carbon-to-carbon option that matter.
 - is lighter than nitrogen and oxygen || The masses are close, and neither neighbour can chain to itself the way carbon does.
 :::
@@ -139,16 +139,16 @@ A zigzag line with five corners and ends in total, and no letters anywhere, is t
 
 :::{chem-mcq}
 Butter is solid and cooking oil liquid at the same room temperature because the oil's chains:
-- are much longer || The chain lengths are similar — the kinks are what differ.
-* carry double bonds whose rigid kinks stop the chains packing closely || Kinked chains cannot lie flat against their neighbours, so the dispersion forces between them stay weak and the fat stays liquid.
-- are polar and repel each other || Both are almost entirely nonpolar hydrocarbon; neither attracts water nor repels its own kind.
-- contain no hydrogen || Unsaturated chains still carry plenty of hydrogen — just two fewer per double bond.
+- are much longer than butter's chains || The chain lengths are similar — the kinks are what differ.
+* carry rigid double-bond kinks that stop close packing || Kinked chains cannot lie flat against their neighbours, so the dispersion forces between them stay weak and the fat stays liquid.
+- are polar and repel each other electrically || Both are almost entirely nonpolar hydrocarbon; neither attracts water nor repels its own kind.
+- contain no hydrogen along the chain || Unsaturated chains still carry plenty of hydrogen — just two fewer per double bond.
 :::
 
 :::{chem-mcq}
 In drug structures, a hexagon drawn with alternating double bonds (or a circle inside) is:
-* a benzene ring — six flat carbons sharing their electrons evenly around the loop || A rigid, stable unit; read it as one piece rather than six separate atoms.
-- a sugar ring || Sugar rings carry an oxygen as one of the six corners and OH groups around the rim; benzene is carbon only.
-- six carbons about to react || The even sharing makes benzene unusually stable — the ring normally travels through reactions intact.
+* a benzene ring, six carbons sharing electrons evenly || A rigid, stable unit; read it as one piece rather than six separate atoms.
+- a sugar ring drawn without its OH groups || Sugar rings carry an oxygen as one of the six corners and OH groups around the rim; benzene is carbon only.
+- six unstable carbons about to react || The even sharing makes benzene unusually stable — the ring normally travels through reactions intact.
 - a drawing shortcut with no chemical meaning || The hexagon states real structure: six carbons, flat, with electrons shared around the ring.
 :::

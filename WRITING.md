@@ -127,6 +127,12 @@ pass the checklist at the bottom before it is committed.
   paragraph's wording.
 - Every option carries feedback: the correct one explains why, and every
   distractor names the mistake it embodies.
+- Options are parallel in grammar and roughly equal in length — the correct
+  answer must never be the longest or the most carefully qualified option.
+  If one option needs a gloss, give all four a gloss, or give none and let
+  the feedback carry the explanation.
+- Every distractor is plausible: it embodies a specific, nameable mistake.
+  No throwaway options a student can eliminate without thinking.
 - Widget text is plain text — express maths as words or plain notation
   (10^0.3 ≈ 2), not LaTeX.
 

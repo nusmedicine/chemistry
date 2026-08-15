@@ -119,23 +119,23 @@ Molecules with lone pairs attack the carbon of a C=O group because that carbon:
 
 :::{chem-mcq}
 Ethanol's oxygen adds to the C=O of acetaldehyde, and the reaction stops after the addition. The product's central carbon holds:
-* an OH and an O–C link — a hemiacetal || The alcohol's oxygen makes the O–C link; the old carbonyl oxygen becomes the OH.
+* an OH and an O–C link || The hemiacetal: the alcohol's oxygen makes the O–C link, and the old carbonyl oxygen becomes the OH.
 - two OH groups || Two OH is the hydrate, water's product; an alcohol brings a carbon along with its oxygen.
 - two O–C links || That is the acetal, which needs a second alcohol and gives off water — a step further than plain addition.
-- a C=N double bond || Nitrogen's product; ethanol has no nitrogen to offer.
+- a C=N double bond || Nitrogen's product, the imine; ethanol has no nitrogen to offer.
 :::
 
 :::{chem-mcq}
 A six-membered ring contains one oxygen, and the carbon next to that oxygen carries an OH. That carbon is:
-* a hemiacetal corner — it can reopen to a carbonyl || An O–C link and an OH on one carbon is the hemiacetal signature; the ring is a carbonyl in storage.
-- an ordinary ether carbon with a nearby hydroxyl || Read separately the groups look ordinary; on the same carbon they mark the corner that can revert to C=O.
+* a hemiacetal corner || The O–C link and OH on one carbon is the hemiacetal signature; this corner can reopen to a carbonyl.
+- an ether carbon beside a hydroxyl || Read separately the groups look ordinary; on the same carbon they mark the corner that can revert to C=O.
 - a carboxyl carbon || A carboxyl shows an intact C=O beside its OH. This carbon has no double bond until the ring opens.
 - an acetal corner || An acetal carbon holds two O–C links and no OH; the free OH is exactly what keeps this corner openable.
 :::
 
 :::{chem-mcq}
 A structure shows a carbon double-bonded to a nitrogen, C=N. This group is:
-* an imine — an amine has replaced a carbonyl's oxygen, and water can undo it || C=N where C=O used to be is the imine; adding water back releases the amine and re-forms the carbonyl.
+* an imine || C=N where C=O used to be: an amine has replaced the carbonyl's oxygen, and adding water back undoes it.
 - an amide || An amide's nitrogen is single-bonded to a carbon that keeps its C=O; no C=N appears.
 - an amine || An amine's nitrogen makes single bonds only, with its spare pair showing.
 - a hemiacetal || A hemiacetal contains no nitrogen — it is the alcohol's product, all oxygen.

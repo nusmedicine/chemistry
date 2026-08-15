@@ -122,7 +122,7 @@ Aspirin last: the worked example above already told its two oxygen groups apart.
 :::{chem-mcq}
 Ibuprofen's structure shows a benzene ring, a branched hydrocarbon tail, and one oxygen-containing group: a C=O and an OH sharing one carbon. Expect ibuprofen to:
 * behave as a weak acid, donating that OH proton || C=O and OH on one carbon is a carboxyl, and same group, same behaviour: an acid wherever it appears.
-- smell strongly of fish || The fish smell belongs to small amines; ibuprofen has no nitrogen at all.
+- smell strongly of fish, like an amine || The fish smell belongs to small amines; ibuprofen has no nitrogen at all.
 - be split by water into two pieces || That is ester behaviour. A carboxyl's second oxygen holds a hydrogen, not a chain that water can cut.
 - dissolve in water as freely as glucose || One polar group against a large hydrocarbon skeleton leaves ibuprofen poorly water-soluble; glucose has six.
 :::
@@ -139,13 +139,13 @@ A structure shows C=O whose neighbouring oxygen is bonded onward to another carb
 An unfamiliar molecule in a formulary carries a carboxyl group. Before reading anything else about it, you can expect it to:
 * give up a proton in solution, behaving as a weak acid || Same group, same behaviour: a carboxyl is an acid wherever it appears.
 - pick up a proton, behaving as a base || Collecting protons is amine behaviour; a carboxyl donates.
-- smell of fish || The fish smell belongs to small amines, not acids.
-- be insoluble in water || A carboxyl hydrogen-bonds and ionises — it pulls a molecule towards water, not away.
+- smell of fish when it dissolves || The fish smell belongs to small amines, not acids.
+- be almost insoluble in water || A carboxyl hydrogen-bonds and ionises — it pulls a molecule towards water, not away.
 :::
 
 :::{chem-mcq}
 Amides and amines both contain nitrogen, yet only the amine behaves as a base, because in the amide:
-* the nitrogen's spare pair is drawn into the neighbouring C=O and is not available for a proton || The C=O draws the pair in, and that same sharing is what makes the amide rigid and stable.
+* the spare pair is drawn into the C=O, unavailable for protons || The neighbouring carbonyl draws the pair in, and that same sharing is what makes the amide rigid and stable.
 - the nitrogen has no spare pair to begin with || Nitrogen always brings a spare pair; the question is whether the C=O next door occupies it.
 - the nitrogen carries a permanent positive charge || Amides are neutral; no charge is involved.
 - amides fall apart in water before they can react || Amides are among the most stable groups in biology — proteins depend on that.
@@ -153,8 +153,8 @@ Amides and amines both contain nitrogen, yet only the amine behaves as a base, b
 
 :::{chem-mcq}
 DNA's backbone units and ATP's transferred group are both:
-* phosphates — charged at body pH, holding molecules in place and linking units || Phosphate's charge and its linking role are why it appears in both information storage and energy transfer.
-- carboxyls || The acid group belongs to vinegar and fatty acids, not DNA's backbone.
-- thiols || Sulfur staples proteins; it has no place in DNA's backbone.
-- esters of glucose || Sugars are in DNA's backbone, but phosphate is the group doing the linking.
+* phosphates, charged at body pH and built to link || Phosphate's charge and its linking role are why it appears in both information storage and energy transfer.
+- carboxyls, the proton-donating acid groups || The acid group belongs to vinegar and fatty acids, not DNA's backbone.
+- thiols, the sulfur-to-sulfur pairing groups || Sulfur staples proteins; it has no place in DNA's backbone.
+- esters formed from glucose's hydroxyls || Sugars are in DNA's backbone, but phosphate is the group doing the linking.
 :::

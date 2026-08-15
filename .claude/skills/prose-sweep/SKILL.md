@@ -54,6 +54,9 @@ words, em-dashes at 5–10× budget, 53% of MCQ feedback strings semicolonised.
   understanding". Feedback = plain single-clause sentences. "X is not the Y."
   dismissal at most once per chapter. Questions transfer (new numbers/
   molecule), never replay the worked example or an earlier chapter's MCQ.
+  Options are parallel in grammar and roughly length-matched — the correct
+  answer must not be the longest or most qualified option (glosses on all
+  four or on none); every distractor embodies a specific, nameable mistake.
 - **Headings**: plain nominal by default; at most one aphorism heading and
   one "Noun: gloss" heading per chapter; no section that is only a punchline.
 

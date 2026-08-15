@@ -1,6 +1,6 @@
 # Atoms and elements
 
-Of every hundred atoms in your body, sixty-two are hydrogen, twenty-four are oxygen, twelve are carbon and one is nitrogen. Everything else — the calcium in bones, the iron in blood — fits into the one atom left over. What all hundred do is decided by a single rule about electrons.
+Of every hundred atoms in your body, sixty-two are hydrogen, twenty-four are oxygen, twelve are carbon and one is nitrogen. Everything else, the calcium in bones and the iron in blood included, fits into the one atom left over. What all hundred do is decided by a single rule about electrons.
 
 ## Learning objectives
 
@@ -16,7 +16,7 @@ By the end of this chapter you can:
 
 An **atom** is a nucleus with electrons around it. The nucleus holds **protons** (charge +1) and **neutrons** (no charge); the **electrons** (charge −1) occupy the space around it, and that space is nearly all of the atom. A nucleus scaled up to the size of a marble would sit in an atom the size of a football stadium.
 
-The number of protons — the **atomic number** — is the atom's identity. Six protons is carbon, every time, anywhere in the universe. Eight is oxygen, eleven is sodium. An **element** is simply the collection of all atoms sharing one proton count. A neutral atom has as many electrons as protons, so the charges cancel.
+The number of protons, the **atomic number**, is the atom's identity. Six protons is carbon, every time, anywhere in the universe. Eight is oxygen, eleven is sodium. An **element** is simply the collection of all atoms sharing one proton count. A neutral atom has as many electrons as protons, so the charges cancel.
 
 Protons and neutrons weigh about the same; electrons weigh almost nothing (about 1/1800 as much). Adding protons and neutrons gives the **mass number**: carbon with 6 protons and 6 neutrons has a mass number of 12, written carbon-12.
 
@@ -35,17 +35,17 @@ Your atoms, counted. Four elements account for 99 of every 100.
 
 | Tier | Elements | Where you meet them |
 | --- | --- | --- |
-| The big six (**CHNOPS**) | carbon, hydrogen, nitrogen, oxygen, phosphorus, sulphur | water and every biological molecule — sugars, fats, proteins, DNA |
+| The big six (**CHNOPS**) | carbon, hydrogen, nitrogen, oxygen, phosphorus, sulphur | water and every biological molecule: sugars, fats, proteins, DNA |
 | Dissolved ions | sodium, potassium, calcium, magnesium, chlorine | sweat, sports drinks, bones and teeth, nerve signals |
-| Trace elements | iron, zinc, copper, iodine, selenium and a few more | red meat and blood (iron), iodised salt (iodine) — small amounts, specific jobs |
+| Trace elements | iron, zinc, copper, iodine, selenium and a few more | red meat and blood (iron), iodised salt (iodine), in small amounts with specific jobs |
 
 What sorts an element into its tier is its electrons.
 
 ## Electron shells
 
-Electrons do not orbit wherever they like. They occupy **shells** — layers at set distances from the nucleus, filled from the inside out. The first shell holds up to 2 electrons and the second up to 8; for the elements up to calcium, the third also holds 8, then a fourth begins.
+Electrons do not orbit wherever they like. They occupy **shells**, layers at set distances from the nucleus, filled from the inside out. The first shell holds up to 2 electrons and the second up to 8; for the elements up to calcium, the third also holds 8, then a fourth begins.
 
-Sodium has 11 electrons: 2 fill the first shell, 8 fill the second, and 1 is left in the third. Written out: 2, 8, 1. That final, outermost layer is the **outer shell**, and its electrons — **valence electrons** — are the only ones other atoms ever interact with. When two atoms meet, only the outer shells touch. Everything inside is buried.
+Sodium has 11 electrons: 2 fill the first shell, 8 fill the second, and 1 is left in the third. Written out: 2, 8, 1. That final, outermost layer is the **outer shell**, and its electrons, the **valence electrons**, are the only ones other atoms ever interact with. When two atoms meet, only the outer shells touch. Everything inside is buried.
 
 :::{chem-atom} Na
 :::
@@ -58,9 +58,9 @@ Helium (2) and neon (2, 8) have exactly full outer shells, and they react with n
 
 Every other element falls short of it, and there are only three ways to make up the difference:
 
-- **Lose the spares.** Sodium (2, 8, 1) sheds one electron, leaving the full 2, 8 beneath. Losing one negative charge leaves it positive: it is now an **ion** — a charged atom — written Na⁺.
+- **Lose the spares.** Sodium (2, 8, 1) sheds one electron, leaving the full 2, 8 beneath. Losing one negative charge leaves it positive: it is now an **ion**, a charged atom, written Na⁺.
 - **Fill the gaps.** Chlorine (2, 8, 7) takes one electron to complete its eight, gaining a negative charge: Cl⁻.
-- **Share.** Carbon (2, 4) is four short — too many to gain, too many to lose. It completes its shell by sharing electrons with neighbours, and sharing is a bond: the subject of the next chapter.
+- **Share.** Carbon (2, 4) is four short, too many to gain and too many to lose. It completes its shell by sharing electrons with neighbours, and sharing is a bond, the subject of the next chapter.
 
 Table salt is routes one and two meeting: every grain is Na⁺ and Cl⁻ ions packed together, each with a full outer shell. Dissolve the grain in water, or in you, and the ions drift apart and travel independently. The sodium, potassium, calcium and chloride on a sports-drink label are these travelling ions. The label calls them **electrolytes**.
 
@@ -73,13 +73,13 @@ Arrange the elements by atomic number and the outer-shell count repeats: 1, 2, �
 The first twenty elements, with the body's picks marked. Columns share an outer-shell count: sodium above potassium (both 1), magnesium above calcium (both 2).
 :::
 
-Potassium sits directly below sodium: both have one spare outer electron, and both form +1 ions that dissolve in body fluids. Calcium sits below magnesium and forms +2 ions the same way. Reading a column is reading a family resemblance — one glance at the table predicts the ion.
+Potassium sits directly below sodium: both have one spare outer electron, and both form +1 ions that dissolve in body fluids. Calcium sits below magnesium and forms +2 ions the same way. Reading a column is reading a family resemblance, and one glance at the table predicts the ion.
 
 ## Where this leads
 
 - **Electrolytes.** Na⁺, K⁺, Ca²⁺, Mg²⁺ and Cl⁻ appear on drip bags, blood tests and drink labels. Later chapters put them to work across cell membranes.
 - **From six elements to every biomolecule.** Part II assembles the CHNOPS six into sugars, fats, proteins and DNA.
-- **Bonding.** Every molecule in the rest of the book is held together by shared electrons — chapter 2 begins there.
+- **Bonding.** Every molecule in the rest of the book is held together by shared electrons, and chapter 2 begins there.
 
 ## Check your understanding
 

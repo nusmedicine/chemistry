@@ -5,9 +5,9 @@ The chapters ahead build in four stages: what the body is made of, how it change
 :::{chem-roadmap}
 :::
 
-**Structure.** Chapter 1 sets out the atoms the body is built from; their outermost electrons do everything that follows. Chapter 2 uses those electrons to join atoms into molecules, and shows that the joins share electrons unevenly. Chapter 3 turns the joins into three-dimensional shape, and uses the uneven sharing to explain which molecules attract one another and which do not — the difference between dissolving in water and dissolving in fat.
+**Structure.** Chapter 1 sets out the atoms the body is built from, whose outermost electrons do everything that follows. Chapter 2 uses those electrons to join atoms into molecules, and shows that the joins share electrons unevenly. Chapter 3 turns the joins into three-dimensional shape, and uses the uneven sharing to explain which molecules attract one another and which do not, the difference between dissolving in water and dissolving in fat.
 
-**Change.** Chapter 4 defines the chemical reaction: partnerships change, atoms are conserved, and some reactions run in both directions at once. Chapter 5 supplies the counting — how amounts of molecules are measured, in the units used on blood reports.
+**Change.** Chapter 4 defines the chemical reaction: partnerships change, atoms are conserved, and some reactions run in both directions at once. Chapter 5 supplies the counting, showing how amounts of molecules are measured in the units used on blood reports.
 
 **What governs change.** Chapter 6 follows chapter 4's two-way reactions to their resting point: a fixed ratio of amounts, reached and then held. Chapter 7 adds energy: which direction runs by itself, and what sets the speed.
 

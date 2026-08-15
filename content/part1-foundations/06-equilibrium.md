@@ -1,10 +1,8 @@
 # Equilibrium
 
 :::{chem-bridge} chapters 4 and 5
-Reversible reactions run forwards and backwards at once, and concentration measures how much of each substance is present. Put together, the two raise a question: where does a reaction that runs both ways end up?
+Reversible reactions run forwards and backwards at once, and concentration measures how much of each substance is present. Put together, the two raise a question: where does a reaction that runs both ways end up? That resting point is equilibrium, this chapter's subject.
 :::
-
-A capped bottle of sparkling water keeps its fizz for years — yet the same drink, uncapped, is flat by tomorrow. Nothing in the liquid changed when the cap came off. What changed is which balance the drink was allowed to reach.
 
 ## Learning objectives
 
@@ -17,7 +15,9 @@ By the end of this chapter you can:
 
 ## Two-way traffic that adds up to stillness
 
-Most reactions run in both directions at once. Inside a capped bottle, CO₂ crosses the liquid surface both ways every moment: gas molecules dissolve into the drink, dissolved molecules escape into the headspace. When the two rates are equal, the amounts on each side stop changing — while individual molecules keep crossing constantly. This is a **dynamic equilibrium**, and the apparent stillness is two busy processes cancelling.
+A capped bottle of sparkling water keeps its fizz for years, yet the same drink, uncapped, is flat by tomorrow. Nothing in the liquid changed when the cap came off; what changed is which balance the drink was allowed to reach.
+
+Inside the capped bottle, CO₂ crosses the liquid surface both ways every moment: gas molecules dissolve into the drink, dissolved molecules escape into the headspace. When the two rates are equal, the amounts on each side stop changing — while individual molecules keep crossing constantly. This is a **dynamic equilibrium**, and the apparent stillness is two busy processes cancelling.
 
 ## The equilibrium constant
 
@@ -70,10 +70,10 @@ The flat drink is this principle running to completion. With the cap off, escape
 
 :::{chem-mcq}
 A sealed bottle of sparkling water has sat untouched for a month. At the liquid surface:
-* CO₂ is dissolving and escaping at equal rates || Equilibrium is two-way traffic in balance — the amounts are steady precisely because both directions keep running.
 - all movement stopped once equilibrium was reached || Molecules never stop; only the *net* change is zero.
-- CO₂ is slowly escaping, which is why bottles eventually go flat || A sealed bottle is a closed system; nothing accumulates or drains, so the balance holds indefinitely.
-- CO₂ is slowly dissolving until the liquid is saturated || Saturation was reached long ago; a month is far past the settling time.
+* CO₂ is dissolving and escaping at equal rates || Equilibrium is two-way traffic in balance — the amounts are steady precisely because both directions keep running.
+- CO₂ is slowly escaping, so the bottle will go flat || A sealed bottle is a closed system; nothing accumulates or drains, so the balance holds indefinitely.
+- CO₂ is dissolving until the liquid is saturated || Saturation was reached long ago; a month is far past the settling time.
 :::
 
 :::{chem-mcq}
@@ -86,18 +86,18 @@ A mixture of A ⇌ B rests at its equilibrium ratio. You add extra A. The mixtur
 
 :::{chem-mcq}
 A reaction A ⇌ B rests with [A] = 2 mmol/L and [B] = 6 mmol/L. Its equilibrium constant is:
-* 3 — B outnumbers A three to one at rest || K = [B]/[A] = 6 ÷ 2. It is a ratio, so it has no units, and any amount of resting mixture gives the same 3.
 - 12 || That multiplies the two concentrations; K is the ratio of B to A.
 - 4 || That subtracts them; K compares by division, not by difference.
+* 3 || K = [B]/[A] = 6 ÷ 2, so B outnumbers A three to one at rest. It is a ratio with no units, and any amount of resting mixture gives the same 3.
 - 0.33 || That is [A]/[B], upside down. Products go on top.
 :::
 
 :::{chem-mcq}
 An opened bottle goes flat, and stays flat, because:
-* escaped CO₂ drifts away, so the balance is never reached || Return traffic cannot build up in open air, and conversion keeps draining dissolved CO₂ until none is left.
 - the equilibrium constant falls to zero in open air || K is a property of the reaction and temperature, not of the container.
-- CO₂ reacts with the oxygen in air || CO₂ is already fully burnt carbon; air leaves it untouched.
+- CO₂ reacts with the oxygen of the air || CO₂ is already fully burnt carbon; air leaves it untouched.
 - the drink warms up, and warm liquids hold no gas || Warmth shifts the balance somewhat, but a sealed warm bottle still keeps its fizz — the open top is the difference.
+* escaped CO₂ drifts away, so the balance is never reached || Return traffic cannot build up in open air, and conversion keeps draining dissolved CO₂ until none is left.
 :::
 
 :::{chem-mcq}

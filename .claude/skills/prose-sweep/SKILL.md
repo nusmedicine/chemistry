@@ -62,6 +62,13 @@ words, em-dashes at 5–10× budget, 53% of MCQ feedback strings semicolonised.
   Widget text is plain text: no `$...$` LaTeX in MCQ stems or options.
 - **Headings**: plain nominal by default; at most one aphorism heading and
   one "Noun: gloss" heading per chapter; no section that is only a punchline.
+- **Organisers (reading check, not a grep)**: list every run of three or
+  more sibling categories in the chapter (kinds of force, reaction, link,
+  case). Each run needs a table or short list naming all members and what
+  tells them apart *at the point they diverge*, before the prose walks
+  through them; a closing summary does not count. Headings must mirror the
+  hierarchy (siblings at one level, sub-cases subordinate). See "Hierarchy
+  made visible" in WRITING.md.
 
 ## 4. Voice sweeps (grep, then judge in context)
 

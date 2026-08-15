@@ -60,6 +60,20 @@ pass the checklist at the bottom before it is committed.
   closes each chapter as a bold-labelled enumeration of **two to four** items,
   one per clinical application. No lead-in sentence above the bullets, and
   the bold labels vary in shape.
+- **Hierarchy made visible.** Wherever a section walks through three or more
+  sibling categories (kinds of force, kinds of reaction, kinds of link, cases
+  of ionisation), the reader is given the map before the walk: a table or a
+  short list at the point where the categories diverge, naming every member
+  and what tells them apart. Prose then takes the members one at a time. A
+  summary at the end does not count — a reader who did not know how many
+  members were coming, or how they related, was lost before reaching it.
+  Headings carry the same hierarchy: siblings at the same level, sub-cases
+  visibly subordinate or folded into their parent's section, never a
+  sub-case dressed as a sibling. The organiser must add information — the
+  attributes that distinguish the members — so it is a table when members
+  are compared on the same attributes and a list when they are a sequence
+  or a set of rules; the ban on lists that only avoid a paragraph still
+  holds.
 - **No protagonist molecules.** A single example (glucose, aspirin) may
   anchor a section; it must not thread through the whole chapter as its
   running story. The chapter's spine is the chemistry named in its learning
@@ -276,10 +290,13 @@ chemical reaction is".
 9. Punctuation-density count on the diff: semicolons above ~1 per 300 words or
    em-dashes above ~1 per page (MCQ feedback included) mean a rewrite pass,
    not a trim.
-10. Furniture check: the bridge recaps and ends in a link to the chapter's
+10. Organiser check: for every run of three or more sibling categories, a
+    table or list names them all where they diverge, and the headings mirror
+    the hierarchy (see "Hierarchy made visible").
+11. Furniture check: the bridge recaps and ends in a link to the chapter's
     subject, with objectives directly after (no hook paragraph between); the
     closing list is 2–4 varied bullets directly under "Where this leads" with
     no lead-in sentence; no retired formulas ("Three previews of later
     chapters:", "A common error is…" as the every-time opener).
 
-The `/prose-sweep` skill automates the greps and counts for steps 2, 9, and 10.
+The `/prose-sweep` skill automates the greps and counts for steps 2, 9, and 11; step 10 is a reading check.

@@ -141,10 +141,17 @@ captures the whole stack recipe for reuse in other projects.
   ch 17's moves with paracetamol and NAPQI worked through, prodrugs,
   penicillin's β-lactam as the covalent exception, single-enantiomer
   medicines; five figures). All four drafted to the current standard and
-  browser-verified. Chapter 7's energy-coupling figure was audited
-  during ch 17 and is correct (reaction-level energies). Ch 19 is the
-  longest chapter in the book (about 2,230 words of prose against ch 16's
-  1,705) because it cashes eleven forward pointers from Parts I–III.
+  browser-verified. Ch 19 is the longest chapter in the book (about 2,230
+  words of prose against ch 16's 1,705) because it cashes eleven forward
+  pointers from Parts I–III.
+- **Chapter 7 was reworked in August 2026 and now carries two widgets.**
+  `{chem-profile}` separates ΔG from the activation barrier, and
+  `{chem-coupling}` replaced the old `energy-coupling.svg` outright. The
+  chapter also gained the kJ/mol unit (moved forward from ch 9) and the
+  share of collisions that clear a barrier. Two widgets is the most in
+  Part I; they do different jobs and sit in different sections, but worth
+  a look during the M5 read-through — if it reads as crowded, the profile
+  explorer is the one that could retreat to the demo page.
 - **RDKit legends must be plain ASCII.** RDKit draws legends in its own
   built-in font and silently drops glyphs it lacks: an em dash renders as
   a blank gap and a Greek letter vanishes. Seven ch 16 legends had shipped
@@ -256,6 +263,26 @@ reused tabs restore old slider/form state, which can look like a bug.
   in bridges and Why-this-matters pointers; concepts by name everywhere
   else. Transactional and mixed metaphors are banned habits in WRITING.md.
   Both rules were retro-applied book-wide — do not reintroduce.
+- **A profile cannot give a rate, and no widget may imply otherwise.**
+  Building `{chem-profile}` turned up a real hazard: the first draft
+  labelled barrier heights with timescales ("years at body temperature"),
+  which fails an Arrhenius check by orders of magnitude, and the proposed
+  repair (a speed-up factor from exp(ΔEa/RT)) was also wrong, since that
+  cancellation needs matched pre-exponential factors and a catalyst opens a
+  different route. Only exp(−Ea/RT), the share of collisions carrying
+  enough energy, follows from a profile alone. The widget states its own
+  limit on its face. Keep both rules if the widget is ever extended.
+- **Coupling is drawn as a shared intermediate, never as two arrows.**
+  The retired `energy-coupling.svg` put a climb beside a bigger ATP drop,
+  the form the education literature ties to the idea that ATP releases
+  energy for another reaction to collect (hydrolysis in isolation would
+  only warm the solution). Instructors who explain this well use phosphoryl
+  transfer through a common intermediate instead; experiment also shows
+  figures that write water and the formed bonds into the reaction improve
+  student answers. Ch 7 now names the phosphate as the thing that passes,
+  and ch 17's "coupling, performed in a single reaction" lands as a
+  continuation rather than a correction. Sources are in the commit message
+  (2fe183c).
 
 ## Open questions
 
@@ -266,55 +293,56 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. Standing checklist per chapter: widgets only where they earn their place;
-   static seaborn/RDKit figures otherwise (figure scripts in
-   `scripts/figures/`, one per chapter); every named transformation gets
-   its own scheme; five `{chem-mcq}` (length-matched options, correct
-   answer at varied positions — the widget renders authored order) + one
-   `{chem-progress}`; `/prose-sweep`; ledger sweep; full `npm run build`
-   plus fresh-tab browser check before committing. Note the browser
-   console buffer is cumulative per tab — an error may date from an
-   earlier page load, so check against the load sequence before debugging.
-2. **M5 agenda, in rough priority:** a whole-book read-through for
-   cross-chapter consistency and vocabulary drift, now that Part III has
-   settled what it inherits (the mechanical sweeps are done, so this is a
-   reading pass, not a grep pass); a check that ch 19's length (the longest
-   in the book) is acceptable or wants trimming; the ledger's Part III
-   entries checked against every earlier chapter's pointers to confirm all
-   promises were cashed; the three widget candidates below; then the PRD's
-   M5 items — question bank, clinical verification of every anchor number,
-   figure polish, external review.
-3. **Widget candidates from the August 2026 review.** The ch 7
-   energy-profile explorer and the ch 7 coupled-pathway widget are **built**
-   (`{chem-profile}`, `{chem-coupling}`). Still open, in order: a
-   steady-state vs equilibrium tank for ch 17; a click-a-vertex
+1. **Next widget: steady state vs equilibrium for ch 17** (`{chem-steady}`
+   or similar). The section "Steady state, not equilibrium" currently
+   carries a static figure (`steady-state.svg`: a sealed vessel beside an
+   open one). The concept is a documented top-five threshold concept in
+   biochemistry education and no downstream course teaches it as
+   chemistry, and it is the one place the book explains what "held away
+   from equilibrium" means. Design so far agreed only in outline: a tank
+   with adjustable inflow and outflow taps, the level holding while
+   material visibly streams through, and drifting the moment the taps
+   mismatch; a "seal it" toggle that stops both flows and lets the contents
+   settle to equilibrium instead. This also cashes ch 6's uncapped bottle in
+   motion. Follow the established sequence: read the ch 17 section and ch
+   6's open-system paragraph first, mock up in the scratchpad as a plain
+   HTML page, get the design approved, then build (component in
+   `interactive/src/`, `WIDGETS` entry in `main.js`, directive in
+   `plugins/widgets.mjs`, demo-page section, ledger check, full build,
+   fresh-tab verification). Decide up front whether the widget replaces
+   `steady-state.svg` or sits beside it; the coupling widget replaced its
+   figure outright and that read well.
+2. **After that**, the remaining shortlist: a click-a-vertex
    implicit-hydrogen drill for ch 10, reusing the `chem-groupspot`
-   machinery. Rejected as duplicative: a Kd slider for ch 18, a 3D
-   before-and-after for ch 14, an equation balancer for ch 4. An
-   auto-playing variant of `{chem-coupling}` (no clicking) was raised and
-   deferred; its step state is a single index with advance()/back(), so a
-   timer can drive it without restructuring.
-- **Coupling is drawn as a shared intermediate, never as two arrows.**
-  The retired `energy-coupling.svg` put a climb beside a bigger ATP drop,
-  the form the education literature ties to the idea that ATP releases
-  energy for another reaction to collect (hydrolysis in isolation would
-  only warm the solution). Instructors who explain this well use phosphoryl
-  transfer through a common intermediate instead; experiment also shows
-  figures that write water and the formed bonds into the reaction improve
-  student answers. Ch 7 now names the phosphate as the thing that passes,
-  and ch 17's "coupling, performed in a single reaction" lands as a
-  continuation rather than a correction. Sources are in the git log for
-  this change.
-- **A profile cannot give a rate, and no widget may imply otherwise.**
-  Building `{chem-profile}` turned up a real hazard: the first draft
-  labelled barrier heights with timescales ("years at body temperature"),
-  which fails an Arrhenius check by orders of magnitude, and the proposed
-  repair (a speed-up factor from exp(ΔEa/RT)) was also wrong, since that
-  cancellation needs matched pre-exponential factors and a catalyst opens a
-  different route. Only exp(−Ea/RT), the share of collisions carrying
-  enough energy, follows from a profile alone. Ch 7 now teaches that share
-  and the kJ/mol unit (moved forward from ch 9); the widget states its own
-  limit on its face. Keep both rules if the widget is ever extended.
-   The deferred roadmap ideas (per-chapter MCQ progress on roadmaps, an
-   end-of-part concept web, a book-wide "threads" map) become live once
-   the text is stable.
+   machinery (build-time RDKit SVG plus clickable hit regions). Deferred:
+   an auto-playing variant of `{chem-coupling}` with no clicking; its step
+   state is a single index with advance()/back(), so a timer can drive it
+   without restructuring, but it must respect the reduced-motion query
+   already wired for the phosphate's transition. Rejected as duplicative: a
+   Kd slider for ch 18, a 3D before-and-after for ch 14, an equation
+   balancer for ch 4.
+3. **M5 agenda, in rough priority, once the widget queue is drained:** a
+   whole-book read-through for cross-chapter consistency and vocabulary
+   drift, now that Part III has settled what it inherits (the mechanical
+   sweeps are done, so this is a reading pass, not a grep pass; ch 7 with
+   its two widgets is a place to look); a check that ch 19's length (the
+   longest in the book) is acceptable or wants trimming; the ledger's Part
+   III entries checked against every earlier chapter's pointers to confirm
+   all promises were cashed; then the PRD's M5 items — question bank,
+   clinical verification of every anchor number, figure polish, external
+   review. The deferred roadmap ideas (per-chapter MCQ progress on
+   roadmaps, an end-of-part concept web, a book-wide "threads" map) become
+   live once the text is stable.
+4. Standing checklist per chapter or widget change: widgets only where
+   they earn their place; static seaborn/RDKit figures otherwise (figure
+   scripts in `scripts/figures/`, one per chapter); every named
+   transformation gets its own scheme; five `{chem-mcq}` (length-matched
+   options, correct answer at varied positions — the widget renders
+   authored order) + one `{chem-progress}`; `/prose-sweep`; ledger sweep;
+   full `npm run build` plus fresh-tab browser check before committing.
+   Note the browser console buffer is cumulative per tab — an error may
+   date from an earlier page load, so check against the load sequence
+   before debugging. When driving a Svelte widget from `javascript_tool`,
+   wait two animation frames after each synthetic event before reading
+   the DOM; Svelte 5 flushes asynchronously and a synchronous read shows
+   stale state, which looks like a broken widget and is not.

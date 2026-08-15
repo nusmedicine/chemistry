@@ -16,14 +16,14 @@ By the end of this chapter you can:
 
 ## Four families, one way of reading
 
-A packet of nasi lemak holds the four families in bulk: the rice is sugar, the coconut milk and the fried chicken bring the fat, the egg and the fish are protein, and every cell of all of them carries DNA. Each family is small units joined by one kind of link and read by one convention, and the sections that follow take the families in this order:
+A packet of nasi lemak holds the four families in bulk: the rice is sugar, the coconut milk and the fried chicken bring the fat, the egg and the fish are protein, and every cell of all of them carries DNA. Each family is small units joined by one kind of link and read by one convention, and the sections that follow take them in this order:
 
-| Family | Unit | Link between units | Reading convention |
-| --- | --- | --- | --- |
-| sugars (carbohydrates) | D-sugars | glycosidic (an acetal) | anomers: α down, β up |
-| lipids (fats and relatives) | glycerol + fatty acids (cholesterol stands alone) | ester (none in cholesterol) | shorthand C16:0 (carbons : double bonds) |
-| proteins | L-amino acids | peptide bond (an amide) | sequence read N → C |
-| DNA and RNA | nucleotides | phosphodiester | strand read 5′ → 3′ |
+- sugars, rings of carbon and oxygen joined through the acetal link
+- fats and their relatives, hydrocarbon chains hung on glycerol through esters, with cholesterol the odd one out
+- proteins, amino acids joined through the peptide bond
+- DNA and RNA, nucleotides joined through phosphate bridges.
+
+A table at the end sets the four side by side.
 
 ## Sugars, one ring at a time
 
@@ -73,21 +73,27 @@ The open-chain share, small as it is, has a clinical consequence. Free glucose, 
 
 Lectures group fats and their relatives as **lipids**, a family defined by behaviour rather than by any one group: molecules that dissolve in oil, not water. Three lipid anatomies cover most of what medicine meets: the fatty acid, glycerol carrying fatty acids (the triglyceride and the phospholipid), and cholesterol.
 
-The first is the fatty acid and its shorthand. A fatty acid is nearly all repetition (a hydrocarbon chain ending in one carboxyl), so lectures compress it to two numbers: carbons, then double bonds. **C16:0** is palmitic acid, sixteen carbons, saturated. **C18:1** is oleic acid, eighteen carbons with one cis double bond, and so one kink; C18:2 has two.
+### Fatty acids
+
+A fatty acid is nearly all repetition (a hydrocarbon chain ending in one carboxyl), so lectures compress it to two numbers: carbons, then double bonds. **C16:0** is palmitic acid, sixteen carbons, saturated. **C18:1** is oleic acid, eighteen carbons with one cis double bond, and so one kink; C18:2 has two.
 
 :::{figure} figures/fatty-acids.svg
 :alt: Skeletal structures of two fatty acids with the carboxyl group highlighted in amber. Palmitic acid, labelled C16 colon 0, is a straight sixteen-carbon chain. Oleic acid, labelled C18 colon 1, is an eighteen-carbon chain with one cis double bond, highlighted in blue, that bends the chain.
 Fatty-acid shorthand unpacked: carbons first, double bonds second. The cis double bond (blue) is the kink that stops chains packing.
 :::
 
-The second anatomy is glycerol's. A triglyceride is glycerol with a fatty acid on each of its three hydroxyls: three esters, the storage fat. A **phospholipid** keeps two fatty acids and gives glycerol's third position to a phosphate, which continues on to a small polar **head group**. The result is the amphipathic shape met with soap: two oily tails and one charged head.
+### Glycerol's fats
+
+A triglyceride is glycerol with a fatty acid on each of its three hydroxyls: three esters, the storage fat. A **phospholipid** keeps two fatty acids and gives glycerol's third position to a phosphate, which continues on to a small polar **head group**. The result is the amphipathic shape met with soap: two oily tails and one charged head.
 
 :::{figure} figures/fats-anatomy.svg
 :alt: Skeletal structures of a triglyceride and a phospholipid. The triglyceride shows glycerol joined to three short chains through ester links highlighted in amber. The phospholipid shows glycerol with two chains on ester links, also amber, and a phosphate group highlighted in blue continuing to a two-carbon head group ending in an amine.
 Two glycerol anatomies, with chains shortened for clarity and molecules drawn uncharged. Amber marks the ester links, blue the phospholipid's phosphate.
 :::
 
-The third is **cholesterol**, which resembles neither: four fused rings, a short tail, and a single hydroxyl as its only functional group. Nearly all skeleton, it lodges among membrane tails, and the body remodels it into steroid hormones and bile salts.
+### Cholesterol
+
+**Cholesterol** resembles neither: four fused rings, a short tail, and a single hydroxyl as its only functional group. Nearly all skeleton, it lodges among membrane tails, and the body remodels it into steroid hormones and bile salts.
 
 :::{figure} figures/cholesterol.svg
 :alt: The skeletal structure of cholesterol: four fused rings with a branched hydrocarbon tail and one hydroxyl group, highlighted in amber.
@@ -142,6 +148,15 @@ Two DNA units. Each base (blue) rides its own sugar; the amber phosphate bridge 
 Each bridging phosphate makes two ester links, one to each neighbouring sugar: a **phosphodiester** bridge, joining one unit's 3′ carbon to the next unit's 5′. A strand therefore has direction, with a free 5′ at one end and a free 3′ at the other, and sequences are read **5′ → 3′**, the convention every genetics lecture assumes. The ribose-built version of the same chain is **RNA**; the grammar is identical.
 
 The backbone never varies; the sequence of bases is the information. How two strands find each other and pair, base against base, involves no covalent bonds at all. The molecular-recognition chapter takes it up.
+
+## The four families at a glance
+
+| Family | Unit | Link between units | Reading convention |
+| --- | --- | --- | --- |
+| sugars (carbohydrates) | D-sugars | glycosidic (an acetal) | anomers: α down, β up |
+| lipids (fats and relatives) | glycerol + fatty acids (cholesterol stands alone) | ester (none in cholesterol) | shorthand C16:0 (carbons : double bonds) |
+| proteins | L-amino acids | peptide bond (an amide) | sequence read N → C |
+| DNA and RNA | nucleotides | phosphodiester | strand read 5′ → 3′ |
 
 ## Where this leads
 

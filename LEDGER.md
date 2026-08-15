@@ -81,7 +81,7 @@ BH⁺ shorthand.
 ## Chapter 9 — Oxidation and reduction
 
 Terms: oxidation, reduction, redox, oxidising agent, reducing agent,
-oxidation state, the carbon oxidation ladder (H-loss/O-gain shortcut),
+the carbon oxidation ladder (H-loss/O-gain shortcut),
 kilojoule, electron carrier, NAD⁺/NADH, FAD (named), redox couple,
 electron transport chain (named), final electron acceptor.
 Notation: e⁻ (a bare electron in a half-equation), kJ.

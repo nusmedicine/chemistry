@@ -1,8 +1,8 @@
 # Oxidation and reduction
 
-Chapter 8 followed the proton from molecule to molecule; this chapter follows the electron. The accounting rests on chapter 2's electronegativity, and the energetics on chapter 7's ΔG: the body's largest energy releases are electron transfers.
+Protons changed hands throughout the last chapter. This chapter follows the electron instead — counted with chapter 2's electronegativity, driven downhill by chapter 7's ΔG. The body's largest energy releases are electron transfers.
 
-You breathe in about half a kilogram of oxygen a day, and almost none of it stays. Its job is to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
+You breathe in about half a kilogram of oxygen a day, and almost none of it stays. It arrives to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
 
 ## Learning objectives
 
@@ -21,7 +21,7 @@ $$
 \mathrm{4\,Fe + 3\,O_2 \rightarrow 2\,Fe_2O_3}
 $$
 
-What changes hands is electrons. Each iron atom gives up three, becoming Fe³⁺; each oxygen atom takes two, becoming O²⁻. **Oxidation** is loss of electrons; **reduction** is gain. The school mnemonic OIL RIG — oxidation is loss, reduction is gain — still applies. The names are older than the electron: "oxidation" was coined for reactions with oxygen, like rusting and burning, and "reduction" for smelting, where ore is reduced to bare metal; the electron definition covers both and more.
+What changes hands is electrons: each iron atom gives up three, becoming Fe³⁺, and each oxygen atom takes two, becoming O²⁻. **Oxidation** is loss of electrons; **reduction** is gain. The school mnemonic OIL RIG — oxidation is loss, reduction is gain — still applies. The names are older than the electron: "oxidation" was coined for reactions with oxygen, like rusting and burning, and "reduction" for smelting, where ore is reduced to bare metal. The electron definition covers both and more.
 
 An electron given up must land somewhere, so every oxidation is paired with a reduction — one word, redox, covers the pair. The sodium and chlorine of ionic bonding were a redox pair before you had the word:
 
@@ -35,9 +35,9 @@ Two working names complete the kit. The substance that takes the electrons — c
 
 ## Keeping count when nothing fully transfers
 
-Rust is the easy case: the electrons transfer outright, and the charges (Fe³⁺, O²⁻) do the bookkeeping. But most of the body's redox happens between covalent molecules, where electrons are shared, not surrendered — burning methane to CO₂ forms no ions at all. The electronegativity tug-of-war settles the accounts: count each shared pair as belonging entirely to the more electronegative atom, and the charge an atom would then carry is its **oxidation state**. In CH₄, carbon narrowly out-pulls hydrogen and keeps its electron share; in CO₂, oxygen drags the shared pairs away. Between the two, carbon's electrons have moved from its own neighbourhood to oxygen's — carbon has been oxidised, no ions required.
+Rust is the easy case: the electrons transfer outright, and the ionic charges (Fe³⁺, O²⁻) make the counting easy. But most of the body's redox happens between covalent molecules, where electrons are shared, not surrendered — burning methane to CO₂ forms no ions at all. Electronegativity settles the count: watch which way each shared pair leans. In CH₄, carbon narrowly out-pulls hydrogen and keeps its electron share; in CO₂, oxygen drags the shared pairs away. Between the two, carbon's electrons have moved from its own neighbourhood to oxygen's — carbon has been oxidised, no ions required.
 
-For carbon compounds, a shortcut nearly always suffices: **losing hydrogen or gaining oxygen is oxidation; gaining hydrogen or losing oxygen is reduction.** The shortcut is the same bookkeeping in disguise. A C–H bond leaves the shared electrons sitting close to carbon; a C–O bond hauls them away towards oxygen. Swap an H for an O and carbon's share of electrons falls — an oxidation, without a single formal count.
+For carbon compounds, a shortcut nearly always suffices: **losing hydrogen or gaining oxygen is oxidation; gaining hydrogen or losing oxygen is reduction.** The shortcut is the same count in disguise. A C–H bond leaves the shared electrons sitting close to carbon, while a C–O bond hauls them away towards oxygen. Swap an H for an O and carbon's share of electrons falls — an oxidation, without a single formal count.
 
 ## The carbon ladder
 
@@ -45,26 +45,26 @@ A nutrition label credits fat with 37 kilojoules per gram and carbohydrate with 
 
 :::{figure} figures/carbon-ladder.svg
 :alt: Five rungs descending from left to right, each a carbon compound: methane CH4, methanol CH3OH, formaldehyde HCHO, formic acid HCOOH, and carbon dioxide CO2. The vertical axis is the energy held in the carbon's electrons. Arrows between rungs are labelled: each step down loses two hydrogens or gains one oxygen — an oxidation that releases energy. Annotations mark that fat carbons start near the top rung, carbohydrate carbons one rung lower, and that carbon dioxide at the bottom is fully oxidised, the carbon you exhale.
-One carbon, five states of oxidation. Every step down trades hydrogen for oxygen and releases energy; CO₂ is the bottom rung, with nothing left to give.
+The same carbon at five heights. Each step down swaps hydrogen for oxygen and releases energy; CO₂ is the bottom rung, fully oxidised — the carbon you exhale.
 :::
 
-A single carbon atom can carry anywhere from four hydrogens (methane, CH₄) to none (CO₂), and each rung between them is one oxidation apart. Height on the ladder is stored energy: electrons shared with hydrogen sit high, electrons captured by oxygen sit low, and every step down is a downhill reaction, releasing the difference.
+A single carbon atom can hold anywhere from four hydrogens (methane, CH₄) to none (CO₂), and each rung between them is one oxidation apart. Height on the ladder is stored energy: electrons shared with hydrogen sit high, electrons captured by oxygen sit low, and every step down is a downhill reaction, releasing the difference.
 
-Food energy follows the ladder. The carbons of a fat are almost all CH₂ units — hydrogen-rich, near the top rung. The carbons of a carbohydrate each already carry an oxygen — one rung down before you start. Burnt to CO₂, a fat carbon simply has further to fall, and 37 against 17 kJ per gram is that extra height, printed on the packet.
+Food energy follows the ladder. The carbons of a fat are almost all CH₂ units — hydrogen-rich, near the top rung. The carbons of a carbohydrate each already bear an oxygen — one rung down before you start. Burnt to CO₂, a fat carbon simply has further to fall, and 37 against 17 kJ per gram is that extra height, printed on the packet.
 
 :::{note} Worked example: what your liver does to a drink
 **Alcohol is cleared in two steps: ethanol (C₂H₅OH) is converted to acetaldehyde (CH₃CHO), then to acetate (CH₃COO⁻). Are these steps oxidations or reductions?**
 
 Count hydrogens and oxygens. Step one: ethanol has six hydrogens, acetaldehyde four, and the oxygen count is unchanged — two hydrogens lost, an oxidation. Step two: acetaldehyde gains an oxygen — oxidation again. Each step is run by a liver enzyme, and the electrons removed are handed to a carrier you will meet in the next section.
 
-A common error is reading step two as a reduction because the molecule gains something. What it gains is oxygen, and gain of oxygen is oxidation; it is gain of *hydrogen* that signals reduction.
+Step two is easily misread as a reduction because the molecule gains something. What it gains is oxygen, and gain of oxygen is oxidation; it is gain of *hydrogen* that signals reduction.
 
 The facial flush many East Asians get from a single drink is step two running slowly: a common variant of the second enzyme lets acetaldehyde — the harsher chemical of the three — accumulate.
 :::
 
 ## Electron carriers: burning without fire
 
-A catalyst changes the route, never the destination — and your cells oxidise glucose to CO₂ and water with exactly the ΔG of an open flame, but along a managed route of dozens of enzyme-run steps, so the energy comes out in usable instalments rather than one hot flash.
+Your cells oxidise glucose to CO₂ and water with exactly the ΔG of an open flame, but along a route of dozens of enzyme-catalysed steps, so the energy comes out in usable instalments rather than one hot flash.
 
 The electrons stripped out along the way are not handed straight to oxygen. Most are loaded onto a carrier molecule, **NAD⁺**, which accepts two electrons (with a proton) and becomes **NADH**. Loading electrons reduces NAD⁺ to NADH; unloading them oxidises NADH back to NAD⁺. A substance's electron-poor and electron-rich forms, taken together, are called a **redox couple** — and the NAD⁺/NADH couple is recycled continuously, the way ATP/ADP is. A second carrier, FAD, does the same job for certain steps.
 
@@ -73,14 +73,12 @@ The electrons stripped out along the way are not handed straight to oxygen. Most
 NAD⁺ collects electrons from food reactions and, as NADH, delivers them towards oxygen — then returns empty for the next load.
 :::
 
-NADH hands its electrons to the **electron transport chain**, a relay of proteins that passes the electrons downhill to oxygen, capturing energy along the way to recharge ADP back to ATP. The relay's workings belong to your biochemistry course; the chemical point is the destination. Oxygen takes the electrons, picks up protons, and leaves as water — it is the final electron acceptor, and keeping it supplied is what breathing is for. Half a kilogram a day, collected four electrons at a time.
+NADH passes its electrons to the **electron transport chain**, a relay of proteins that moves them downhill to oxygen, capturing energy along the way to recharge ADP back to ATP. Oxygen takes the electrons, picks up protons, and leaves as water: it is the **final electron acceptor**, and keeping it supplied is what breathing is for. The half kilogram a day is collected four electrons at a time.
 
-## Why this matters for medicine
+## Where this leads
 
-Three previews of later chapters:
-
-- **Metabolism is a chain of small oxidations.** Food carbons walk down the ladder step by enzyme-run step, handing electrons to NAD⁺ at each one; Part III follows the carriers into the biomolecules.
-- **Drug clearance is mostly oxidation.** The liver's main chemical treatment of foreign molecules — ethanol included — is enzyme-run oxidation, the subject of chapter 18.
+- **Metabolism.** Food carbons descend the ladder step by enzyme-catalysed step, handing electrons to NAD⁺ at each one; Part III follows the carriers into the biomolecules.
+- **Drug clearance.** The liver's main chemical treatment of foreign molecules — ethanol included — is enzymatic oxidation, the subject of chapter 18.
 - **Oxidants cut both ways.** Immune cells kill microbes with deliberate bursts of oxidising agents, and red blood cells need constant protection from the same chemistry — G6PD deficiency, common in Singapore, is a gap in that protection.
 
 ## Check your understanding
@@ -90,17 +88,17 @@ Three previews of later chapters:
 
 :::{chem-mcq}
 A rusting iron railing is being converted to iron oxide, with each iron atom becoming Fe³⁺. The iron is:
-* oxidised — each atom has lost three electrons to oxygen || Loss of electrons is oxidation, whatever else is going on; the positive charge is the receipt.
-- reduced — it has gained oxygen atoms || Gaining oxygen is a sign of oxidation, not reduction; the electron count is what defines it, and iron's has fallen.
+* oxidised — each atom has lost three electrons to oxygen || Loss of electrons is oxidation, whatever else is going on; the positive charge is the evidence.
+- reduced — it has gained oxygen atoms || Gaining oxygen signals oxidation. The electron count is what defines it, and iron's has fallen.
 - neither — rusting is a physical change || The atoms have rearranged into a new compound with new bonds; a physical change would have left the molecules intact.
-- both — it loses electrons and gains oxygen at once || Those are two descriptions of the same event, oxidation; the partner that gets reduced is the oxygen.
+- both — it loses electrons and gains oxygen at once || Those are two descriptions of the same event, oxidation. The partner that is reduced is the oxygen.
 :::
 
 :::{chem-mcq}
-In your liver, ethanol (C₂H₅OH, six hydrogens) is converted to acetaldehyde (CH₃CHO, four hydrogens). The ethanol has been:
-- reduced, because it lost part of itself || Losing atoms is not reduction; losing hydrogen is oxidation, because the electrons shared with those hydrogens go too.
-* oxidised — it lost two hydrogens, and their electron share went with them || Loss of hydrogen is the carbon-chemistry signature of oxidation; the electrons end up on the carrier NAD⁺.
-- neither — no oxygen was involved || Oxygen the element need not appear; the definition runs on electrons, and hydrogen loss moves them.
+On the carbon ladder, methanol (CH₃OH, four hydrogens) is converted to formaldehyde (HCHO, two hydrogens). The methanol has been:
+* oxidised — it lost two hydrogens, and their electron share went with them || Loss of hydrogen is the carbon-chemistry signature of oxidation: one rung down the ladder.
+- reduced, because it lost part of itself || Losing atoms is not reduction. Losing hydrogen is oxidation, because the electrons shared with those hydrogens go too.
+- neither — its oxygen count did not change || Either signal suffices: the oxygen count held, but two hydrogens left, and hydrogen loss is oxidation.
 - dissolved — this is a physical change || A new molecule with different bonds has formed; dissolving leaves the molecule intact.
 :::
 
@@ -108,22 +106,22 @@ In your liver, ethanol (C₂H₅OH, six hydrogens) is converted to acetaldehyde 
 When NAD⁺ picks up two electrons from a food molecule and becomes NADH, the NAD⁺ is:
 - oxidised, because it is doing the oxidising || The agent causing an oxidation is itself reduced — it is the one receiving the electrons.
 * reduced — and the food molecule it took the electrons from is oxidised || Gain of electrons is reduction, and every gain is paired with a loss; the two always come as a couple.
-- unchanged — carriers only hold electrons, they do not react || Accepting electrons is a reaction; NADH is a different species from NAD⁺, which is the whole point of the shuttle.
+- unchanged — carriers only hold electrons, they do not react || Accepting electrons is a reaction. NADH is a different species from NAD⁺, and that difference is what makes it a carrier.
 - destroyed and rebuilt each time || Nothing is destroyed; the same molecule cycles between its two forms, like ATP and ADP.
 :::
 
 :::{chem-mcq}
 Per gram, fat stores about twice the energy of carbohydrate because its carbons:
 - are heavier || Energy per gram already accounts for weight; the difference lies in the state of the electrons, not the mass.
-- burn faster in the body || Speed is a matter of enzymes and barriers; energy content is set by start and finish, not by rate.
-* are more hydrogen-rich, so they sit higher on the oxidation ladder with further to fall to CO₂ || Fat carbons are mostly CH₂; carbohydrate carbons already carry an oxygen each, one rung down, so each gram yields less on the way to CO₂.
-- contain more oxygen || The opposite: carbohydrate carbons carry more oxygen, which is why they start part-way down the ladder.
+- burn faster in the body || Speed is a matter of enzymes and barriers. Energy content is set by start and finish, not by rate.
+* are more hydrogen-rich, so they sit higher on the oxidation ladder with further to fall to CO₂ || Fat carbons are mostly CH₂; carbohydrate carbons already bear an oxygen each, one rung down, so each gram yields less on the way to CO₂.
+- contain more oxygen || The opposite: carbohydrate carbons hold more oxygen, which is why they start part-way down the ladder.
 :::
 
 :::{chem-mcq}
 The oxygen you breathe is needed as:
 - a fuel that releases energy when burnt || Oxygen is not the fuel; it is electron-poor. The energy is in your food's electron-rich carbons — oxygen is what they fall towards.
-- a building block for making glucose || Your body does not build glucose from thin air; the oxygen you inhale leaves mostly as water and CO₂ within hours.
+- a building block for making glucose || Your body does not build glucose from thin air. The oxygen you inhale leaves mostly as water and CO₂ within hours.
 * the final acceptor for the electrons stripped from food || Every electron taken from food carbons must land somewhere; oxygen takes them, picks up protons, and leaves as water.
 - a carrier that shuttles electrons between reactions || Shuttling is NAD⁺/NADH's job; oxygen is the destination, not the carrier.
 :::

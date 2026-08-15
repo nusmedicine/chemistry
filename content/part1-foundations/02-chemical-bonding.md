@@ -1,10 +1,8 @@
 # Chemical bonding
 
 :::{chem-bridge} chapter 1
-Full outer shells are settled; unfilled ones are not. Bonding is what the unsettled atoms do about it, and it comes in two arrangements — transfer and sharing — that divide everything in your body between them.
+Full outer shells are settled; unfilled ones are not. What unsettled atoms do about it is bonding, and it comes in two arrangements — transfer and sharing — that divide everything in your body between them. Which bond forms, and how unevenly it shares its electrons, is this chapter's subject.
 :::
-
-Salt shows the transfer side at full strength: a single grain is about 10¹⁸ sodium and chloride ions locked in one crystal, and prying them apart by heat takes 801 °C. The sharing side is everything else — water, sugars, fats, proteins, every molecule you contain. Which arrangement forms comes down to a tug-of-war over electrons.
 
 ## Learning objectives
 
@@ -25,7 +23,7 @@ Sodium (2, 8, 1) sheds its spare electron; chlorine (2, 8, 7) takes it. Both end
 Sodium's spare electron (amber) completes chlorine's outer shell, and both atoms leave as ions with full shells.
 :::
 
-The attraction has no direction and no partner limit, so ions stack rather than pairing up. A grain of salt is a single continuous lattice of Na⁺ and Cl⁻, each ion held by six neighbours of the opposite charge — the arrangement behind that 801 °C melting point.
+The attraction has no direction and no partner limit, so ions stack rather than pairing up. A grain of salt is a single continuous lattice of about 10¹⁸ Na⁺ and Cl⁻ ions, each held by six neighbours of the opposite charge, and prying a lattice like that apart by heat alone takes 801 °C.
 
 :::{figure} figures/nacl-lattice.svg
 :alt: A grid of alternating circles: large blue chloride ions and smaller amber sodium ions, arranged so every ion's nearest neighbours all carry the opposite charge. A caption notes this is one layer of a stack that repeats in every direction.
@@ -46,7 +44,7 @@ Water takes the lattice apart. Drop the grain into a glass and the ions drift fr
 
 ## Covalent bonding
 
-Two hydrogen atoms meet, each one electron short of a full first shell. Neither can take from the other, because equal atoms pull equally, so they share: both electrons orbit both nuclei, and each atom counts the pair towards its shell. That shared pair is a **covalent bond**, and the bonded unit is a **molecule**: H₂.
+Two hydrogen atoms meet, each one electron short of a full first shell. Neither can take from the other, because equal atoms pull equally, so they share: both electrons orbit both nuclei, and each atom counts the pair towards its shell. That shared pair is a **covalent bond**, and the bonded unit is a **molecule**: H₂. Water, sugars, fats, proteins — everything in you that is not a dissolved ion — is built this way.
 
 Sharing can go further. Two oxygen atoms (2, 6) each need two more electrons, so they share two pairs — a **double bond**, written O=O. Two nitrogen atoms (2, 5) each need three, so they share three pairs: a **triple bond**, N≡N. The more pairs shared, the harder the bond is to break, and N≡N is one of the strongest bonds known. Nearly four-fifths of every breath you take is nitrogen gas, and every molecule of it comes back out untouched; body temperature does not begin to loosen a triple bond.
 
@@ -107,17 +105,17 @@ A charged face can hold an ion, and that is how water dismantles the salt lattic
 
 :::{chem-mcq}
 Calcium forms Ca²⁺ and chlorine forms Cl⁻. The formula of calcium chloride is:
-* CaCl₂ || One +2 needs two −1s: the charges cancel at one calcium per two chlorides.
 - CaCl || One of each leaves a spare positive charge — this copies NaCl instead of counting charges.
+* CaCl₂ || One +2 needs two −1s: the charges cancel at one calcium per two chlorides.
 - Ca₂Cl || Two calciums against one chloride leaves +3 uncancelled. The imbalance is worse, not better.
 - CaCl₃ || Three chlorides overshoot to −1 overall; compounds come out neutral.
 :::
 
 :::{chem-mcq}
 Carbon's electrons arrange as 2, 4. In molecules, carbon forms:
-* four bonds || Four short of a full eight, carbon shares four times — the basis of every carbon skeleton to come.
 - two bonds || Two bonds would leave carbon's shell two electrons short of eight. Two is oxygen's number.
 - eight bonds || The shell holds eight in total, but four are already carbon's own.
+* four bonds || Four short of a full eight, carbon shares four times — the basis of every carbon skeleton to come.
 - one bond || One is hydrogen's number — a single shared pair fills hydrogen's small first shell.
 :::
 
@@ -131,16 +129,16 @@ Using the pulling order (H 2.20, C 2.55, O 3.44), the most polar of these bonds 
 
 :::{chem-mcq}
 A spoonful of salt dissolves in a glass of water. The sodium and chloride now exist as:
-* separate Na⁺ and Cl⁻ ions, each moving independently || Water's charged faces pried the lattice apart, and the freed ions travel alone.
 - NaCl molecules floating in the water || Salt never contained molecules. The lattice was ions all along, and dissolving frees them.
 - neutral Na and Cl atoms || The electron transferred when the ions formed and stays transferred in solution.
 - a new compound, NaOH || Dissolving is a separation, not a reaction; the water molecules are left unchanged.
+* separate Na⁺ and Cl⁻ ions || Water's charged faces pried the lattice apart, and the freed ions travel independently.
 :::
 
 :::{chem-mcq}
 About 78% of every breath is nitrogen gas, and all of it leaves your lungs unchanged, because:
-* the N≡N triple bond is too strong to break at body temperature || Three shared pairs make one of the strongest bonds known, and your body has nothing that can open it.
 - nitrogen has a full outer shell, like neon || Each nitrogen atom is three electrons short, which is why the molecule shares so many pairs.
 - the lungs cannot absorb gases other than oxygen || Lungs absorb many gases, which is how inhaled anaesthetics work. Nitrogen resists chemistry, not absorption.
-- nitrogen is too light to react || Mass does not decide reactivity. Hydrogen is lighter and reacts eagerly.
+* the triple bond resists breaking at 37 °C || Three shared pairs make one of the strongest bonds known, and your body has nothing that can open it.
+- nitrogen is too light a molecule to react || Mass does not decide reactivity. Hydrogen is lighter and reacts eagerly.
 :::

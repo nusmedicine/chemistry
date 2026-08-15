@@ -128,8 +128,8 @@ page).
 Terms: typical pKa ranges (carboxyl ≈ 2–5; amine ≈ 8–11, quoted for the
 protonated form per chapter 8's convention), the ionised form (acid:
 deprotonated and negative; base: protonated and positive), zwitterion,
-hydrochloride salt (named, from medicine labels), amino acid transport
-channels (named), the neutral-form-crosses-membranes rule.
+hydrochloride salt (named only in the Formulation pointer), amino acid
+transport channels (named), the neutral-form-crosses-membranes rule.
 Notation: COO⁻ and NH₃⁺ charged-group formulas.
 
 ## Chapter 14 — Reactions of the carbonyl group

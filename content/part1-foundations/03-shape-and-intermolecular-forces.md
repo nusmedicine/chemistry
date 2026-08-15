@@ -1,10 +1,8 @@
 # Molecular shape and intermolecular forces
 
 :::{chem-bridge} chapter 2
-Molecules so far are lists of bonds, some of them sharing unevenly — δ+ here, δ− there. A list hides what matters next: a molecule has a shape, and the shape decides what its charges can do to the neighbours.
+Molecules so far are lists of bonds, some of them sharing unevenly — δ+ here, δ− there. A list hides what matters next: a molecule has a shape, and the shape decides what its charges can do to the neighbours. Those forces between molecules, and the shapes that set them, are this chapter's subject.
 :::
-
-Water boils at 100 °C. Methane, a molecule of almost the same size and weight, boils at −162 °C. Nothing inside either molecule explains a gap of 262 degrees. The explanation sits *between* molecules, in forces that depend on a molecule's shape and on whether that shape leaves its charges showing.
 
 ## Learning objectives
 
@@ -56,7 +54,7 @@ Put two water molecules near each other. One molecule's δ+ hydrogen is attracte
 Every water molecule can form hydrogen bonds in four directions — two through its hydrogens, two through its oxygen's lone pairs. Liquid water is this network, constantly breaking and re-forming.
 :::
 
-A hydrogen bond is roughly one-twentieth the strength of a covalent bond: weak enough to break and re-form constantly at body temperature, strong enough to add up in bulk. Boiling water means tearing every molecule out of the hydrogen-bond network, and that takes energy — 100 °C of it. Methane has no δ+ hydrogens and no network to tear, so it boils at −162 °C, as soon as the faintest attractions give way. The 262-degree gap is the network.
+A hydrogen bond is roughly one-twentieth the strength of a covalent bond: weak enough to break and re-form constantly at body temperature, strong enough to add up in bulk. Boiling water means tearing every molecule out of the hydrogen-bond network, and that takes energy — 100 °C of it. Methane, a molecule of almost the same size and weight, has no δ+ hydrogens and no network to tear, so it boils at −162 °C, as soon as the faintest attractions give way. Nothing inside either molecule explains the 262-degree gap; the network between them is the whole difference.
 
 Boiling is all that happens, though: the O–H bonds inside each molecule never break, and steam is still H₂O. Changes like boiling, melting and dissolving, which rearrange molecules without altering them, are **physical changes**.
 
@@ -98,10 +96,10 @@ A molecule with a hydrophilic end and a hydrophobic end is called **amphipathic*
 
 :::{chem-mcq}
 Water is bent rather than straight because:
-* oxygen's two lone pairs occupy two corners of the tetrahedron || Four electron pairs spread to four corners; hydrogens take only two of them, so the visible molecule is bent.
 - the two hydrogens attract each other and pull inwards || Both hydrogens are δ+, and like charges push apart.
+* oxygen's lone pairs occupy two corners of the tetrahedron || Four electron pairs spread to four corners; hydrogens take only two of them, so the visible molecule is bent.
 - oxygen is heavier than hydrogen and sags in the middle || Atomic mass has no say in geometry. Electron-pair repulsion does.
-- the O–H bonds are different lengths || The two bonds are identical. The bend comes from the lone pairs.
+- the two O–H bonds are of different lengths || The two bonds are identical. The bend comes from the lone pairs.
 :::
 
 :::{chem-mcq}
@@ -114,18 +112,18 @@ Both C=O bonds in carbon dioxide are strongly polar, yet the molecule is nonpola
 
 :::{chem-mcq}
 Glucose dissolves superbly in water. The best explanation is:
+- its molecules are small enough to slip between water molecules || Methane is smaller still and barely dissolves. Joining water's network is what counts.
+- it is sweet, and sweet substances are water-soluble || Taste is a biological response, not a chemical force.
 * its many O–H groups hydrogen-bond with water || Water accepts the sugar into its network because the sugar can join the network.
-- glucose molecules are small enough to slip between water molecules || Methane is smaller still and barely dissolves. Joining water's network is what counts.
-- glucose is sweet, and sweet substances are water-soluble || Taste is a biological response, not a chemical force.
-- water breaks glucose into carbon and water || Dissolving leaves the molecule intact; sweet tea still contains glucose.
+- water breaks it down into carbon and water || Dissolving leaves the molecule intact; sweet tea still contains glucose.
 :::
 
 :::{chem-mcq}
 When water boils, what breaks?
-* the hydrogen bonds between molecules — each H₂O leaves intact || Boiling is molecules escaping the network; steam is still water.
-- the O–H bonds inside each molecule || That would turn water into hydrogen and oxygen gas — a chemical decomposition, not boiling.
+- the O–H bonds inside each molecule || That would turn water into hydrogen and oxygen gas — a chemical decomposition, not boiling. Each H₂O leaves intact.
 - both kinds of bond at once || The covalent bonds are about twenty times stronger and untouched at 100 °C.
-- neither — heat just speeds the molecules up || Speeding up is most of it, but escaping the liquid still means breaking the hydrogen bonds first.
+* the hydrogen bonds between molecules || Boiling is molecules escaping the network; steam is still water.
+- neither kind of bond || Heat speeds the molecules up, but escaping the liquid still means breaking the hydrogen bonds first.
 :::
 
 :::{chem-mcq}

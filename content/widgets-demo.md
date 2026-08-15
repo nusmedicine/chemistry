@@ -33,6 +33,18 @@ Amphetamine, a weak base (primary amine):
 :kind: base
 :::
 
+## Zwitterion explorer
+
+Two Henderson–Hasselbalch curves at once: an amino acid's carboxyl and amine
+each change state around their own pKa as the pH slides, and the widget shows
+the per-group states, the four-form population bar, and the average net
+charge.
+
+:::{chem-zwitterion} alanine
+:acid: 2.3
+:base: 9.7
+:::
+
 ## Titration curve explorer
 
 A weak acid–strong base titration curve computed exactly from the charge balance,

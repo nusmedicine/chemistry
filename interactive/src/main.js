@@ -13,6 +13,7 @@ import './LeChatelier.svelte';
 import './Roadmap.svelte';
 import './GroupSpot.svelte';
 import './Superpose.svelte';
+import './Zwitterion.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -41,6 +42,7 @@ const WIDGETS = {
   'chem-roadmap': ['part'],
   'chem-groupspot': ['name'],
   'chem-superpose': ['src', 'labels', 'center', 'hl', 'height', 'zoom'],
+  'chem-zwitterion': ['label', 'acid', 'base'],
 };
 
 const upgraded = new WeakSet();

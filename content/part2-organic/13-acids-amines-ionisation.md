@@ -64,6 +64,13 @@ Alanine, the amino acid from the enantiomer viewer, has both groups — carboxyl
 Alanine across the pH scale. At every pH the body uses, the middle form dominates: both groups charged, net zero.
 :::
 
+The three drawings are populations, and pH slides the balance between them. Drag it yourself — each group changes state around its own p*K*{sub}`a`, and the net charge passes through zero in the long stretch between the two:
+
+:::{chem-zwitterion} alanine
+:acid: 2.3
+:base: 9.7
+:::
+
 A zwitterion is neutral only in arithmetic: chemically it behaves like a salt. Amino acids bear this out — glycine is a crystalline solid that dissolves freely in water and melts above 200 °C, nothing like the small oily molecules its size would suggest. Every free amino acid in your body is a zwitterion, and the +/− pair returns later as the charge pattern on protein surfaces.
 
 ## Charge decides what crosses
@@ -88,7 +95,7 @@ Aspirin's carboxyl has pKa 3.5. In blood at pH 7.4, aspirin is mostly:
 * deprotonated, carrying a negative charge || Almost four units above the pKa means about 8000 charged molecules for every neutral one.
 - protonated and neutral || That is the picture below the pKa — in stomach acid, not blood.
 - an even mixture of both forms || The even split happens only at pH = pKa, which blood is far above.
-- positively charged || A carboxyl can lose a proton or keep it; it has no way to become positive.
+- carrying a positive charge instead || A carboxyl can lose a proton or keep it; it has no way to become positive.
 :::
 
 :::{chem-mcq}
@@ -101,24 +108,24 @@ Adrenaline's amine has pKa 8.7. At blood pH, most adrenaline molecules are:
 
 :::{chem-mcq}
 At pH 7.4, the amino acid alanine carries:
-* one negative charge and one positive charge — a zwitterion, net zero || The carboxyl (pKa 2.3) has donated and the amine (pKa 9.7) has collected — both charged, cancelling.
-- no charges at all || Both of its groups are far past their pKa values at 7.4, each fully in its charged form.
+* one negative and one positive charge, net zero || The zwitterion: the carboxyl (pKa 2.3) has donated and the amine (pKa 9.7) has collected — both charged, cancelling.
+- no charges on either of its groups || Both groups are far past their pKa values at 7.4, each fully in its charged form.
 - a single negative charge || That counts the carboxyl and forgets the protonated amine.
 - a single positive charge || That counts the amine and forgets the deprotonated carboxyl.
 :::
 
 :::{chem-mcq}
 Glycine, a molecule of just ten atoms, is a water-soluble crystalline solid melting above 200 °C because it:
-* exists as a zwitterion — effectively a salt, held by charge attractions || Full + and − charges hold neighbouring molecules the way an ionic lattice does, and water pries them apart as it does any salt's.
+* exists as a zwitterion, effectively an ionic salt || Full + and − charges hold neighbouring molecules the way an ionic lattice does, and water pries them apart as it does any salt's.
 - forms unusually strong covalent bonds || Its bonds are ordinary; the difference is between molecules, not within them.
 - is a chain of many glycines joined together || Free glycine is a single small molecule; no joining is involved.
-- contains no carbon || It is an organic molecule; carbon is not the issue.
+- contains no carbon in its structure || It is an organic molecule; carbon is not the issue.
 :::
 
 :::{chem-mcq}
 Aspirin is absorbed across the stomach lining (pH about 1.5) more readily than many drugs because there it is:
-* below its pKa, so neutral — and neutral molecules can cross the oily membrane || In acid the carboxyl keeps its proton; the uncharged form slips through the oily interior.
-- above its pKa, so charged || Stomach pH is two units below aspirin's pKa; the charged form dominates in blood, not the stomach.
+* below its pKa, so neutral and able to cross || In acid the carboxyl keeps its proton, and the uncharged form slips through the membrane's oily interior.
+- above its pKa, so charged and held back || Stomach pH is two units below aspirin's pKa; the charged form dominates in blood, not the stomach.
 - dissolved faster by stomach acid || Dissolving happens either way; the crossing of the membrane is what charge controls.
 - pumped across by dedicated channels || Channels are how zwitterions like amino acids get in; aspirin's neutral form needs no help.
 :::

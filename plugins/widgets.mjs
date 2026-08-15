@@ -263,9 +263,31 @@ const superpose = {
   },
 };
 
+const zwitterion = {
+  name: 'chem-zwitterion',
+  doc: 'Two-group ionisation explorer: both groups of an amino acid change state as pH slides, with per-group percentages, the four-form population bar, and the average net charge.',
+  arg: { type: String, doc: 'Label for the molecule, e.g. "alanine".' },
+  options: {
+    acid: { type: String, doc: 'pKa of the carboxyl group.', required: true },
+    base: { type: String, doc: 'pKa of the protonated amine.', required: true },
+  },
+  run(data) {
+    const classes = [
+      'chem-widget',
+      'chem-zwitterion',
+      token('label', data.arg ?? 'an amino acid'),
+      token('acid', data.options?.acid ?? '2.3'),
+      token('base', data.options?.base ?? '9.7'),
+    ];
+    const fallback =
+      '<p>Interactive two-group ionisation explorer — with JavaScript off, the three-forms figure above tells the same story.</p>';
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion],
 };
 
 export default plugin;

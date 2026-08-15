@@ -69,7 +69,7 @@ The bilayer with its machinery. The channel's lining is polar, and the receptor'
 
 ## Binding is an equilibrium
 
-Binding is written like any reversible reaction: ligand + protein ⇌ complex. Its strength is quoted as **Kd**, the equilibrium constant of the *dissociation* direction, d for the complex falling apart. The harder the complex is to pull apart, the smaller the constant: **small Kd, tight binding**. And at a ligand concentration equal to Kd, half the sites are occupied, the balance point of the see-saw, as pH equal to pKa gives half-protonation.
+Binding is written like any reversible reaction: ligand + protein ⇌ complex. Its strength is quoted as **Kd**, the equilibrium constant of the *dissociation* direction, d for the complex falling apart. The harder the complex is to pull apart, the smaller the constant: **small Kd, tight binding**. And at a ligand concentration equal to Kd, half the sites are occupied, the balance point of the see-saw, as pH equal to p*K*{sub}`a` gives half-protonation.
 
 :::{figure} figures/binding-curve.svg
 :alt: A graph of fraction of sites occupied against ligand concentration on a logarithmic axis running from one hundredth of Kd to one hundred times Kd. The curve is an S shape rising from near zero to near one, crossing one half exactly where the concentration equals Kd, marked with a dashed line.

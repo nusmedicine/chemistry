@@ -1,7 +1,7 @@
 # Condensation and hydrolysis
 
 :::{chem-bridge} chapter 14
-Two of the carbonyl's reactions finished by giving off water: the step that sealed the acetal, and the step that formed the imine. Joining two molecules with loss of water is condensation, and splitting a link with water is hydrolysis. The links made and broken this way — esters, amides, phosphate bridges — hold the body's large molecules together, and making and breaking them is this chapter's subject.
+Two of the carbonyl's reactions finished by giving off water: the step that sealed the acetal, and the step that formed the imine. Joining two molecules with loss of water is condensation, and splitting a link with water is hydrolysis. The links made and broken this way, esters, amides and phosphate bridges, hold the body's large molecules together, and making and breaking them is this chapter's subject.
 :::
 
 ## Learning objectives

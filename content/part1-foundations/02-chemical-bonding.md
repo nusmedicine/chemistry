@@ -23,7 +23,7 @@ Sodium (2, 8, 1) sheds its spare electron and chlorine (2, 8, 7) takes it. Both 
 Sodium's spare electron (amber) completes chlorine's outer shell, and both atoms leave as ions with full shells.
 :::
 
-The attraction has no direction and no partner limit, so ions stack rather than pairing up. A grain of salt is a single continuous lattice of about 10¹⁸ Na⁺ and Cl⁻ ions, each held by six neighbours of the opposite charge, and prying a lattice like that apart by heat alone takes 801 °C.
+The attraction has no direction and no partner limit, so ions stack rather than pairing up. A grain of salt is a single continuous **lattice**, a repeating stack, of about 10¹⁸ (a 1 followed by eighteen zeros) Na⁺ and Cl⁻ ions, each held by six neighbours of the opposite charge, and prying a lattice like that apart by heat alone takes 801 °C.
 
 :::{figure} figures/nacl-lattice.svg
 :alt: A grid of alternating circles: large blue chloride ions and smaller amber sodium ions, arranged so every ion's nearest neighbours all carry the opposite charge. A caption notes this is one layer of a stack that repeats in every direction.

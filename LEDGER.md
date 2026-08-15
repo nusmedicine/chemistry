@@ -22,17 +22,16 @@ plain language. Keep it term-free when editing.
 
 Terms: atom, nucleus, proton, neutron, electron, charge (+/−), atomic number,
 element, mass number, isotope, shell, outer shell, valence electrons, ion,
-electrolyte, CHNOPS, trace element, periodic table, group/column.
+chloride (chlorine's ion, named), electrolyte, CHNOPS, trace element, periodic table, column.
 Notation: element symbols (H, C, Na…), shell configurations "2, 8, 1",
-ion charges Na⁺ / Cl⁻ / Ca²⁺, carbon-12 style isotope names, 10²¹-style powers
-of ten (large counts).
+ion charges Na⁺ / Cl⁻ / Ca²⁺, carbon-12 style isotope names.
 
 ## Chapter 2 — Chemical bonding
 
-Terms: ionic bond, lattice, covalent bond, molecule, shared pair, double bond,
+Terms: ionic bond, lattice (a repeating stack), covalent bond, molecule, shared pair, double bond,
 triple bond, electronegativity, polar/nonpolar bond, dipole, partial charge.
 Notation: chemical formulas (H₂O, CO₂, CH₄, NaCl, MgCl₂ — subscripts as
-identity), bond lines (O=O, N≡N), δ+ / δ−, ΔEN.
+identity), bond lines (O=O, N≡N), δ+ / δ−, the electronegativity "gap" (ΔEN in other books, never written so here), 10¹⁸-style powers of ten (glossed as a 1 followed by zeros).
 
 ## Chapter 3 — Molecular shape and intermolecular forces
 

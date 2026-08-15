@@ -87,7 +87,7 @@ Cooking oil does not dissolve. An oil molecule is almost entirely C–H bonds: n
 
 ## The hydrophobic effect, and soap
 
-Oil in water does something stronger than not dissolving: it gathers into droplets and stands apart. The pushing comes from the water, not the oil. Water molecules at an oil surface cannot hydrogen-bond into the oil, so the network rearranges to touch as little oil as possible, and the oil ends up squeezed into the smallest surface available. Nonpolar molecules forced together by excluded water is the **hydrophobic effect** ("water-fearing", and its opposite is **hydrophilic**).
+Oil in water does something stronger than not dissolving: it gathers into droplets and stands apart. The pushing comes from the water, not the oil. Water molecules at an oil surface cannot hydrogen-bond into the oil, so the network rearranges to touch as little oil as possible, and the oil ends up squeezed into the smallest surface available. Nonpolar molecules forced together by excluded water is the **hydrophobic effect**: **hydrophobic** means water-fearing, and its opposite is **hydrophilic**.
 
 A soap molecule satisfies both rules at once:
 
@@ -96,7 +96,7 @@ A soap molecule satisfies both rules at once:
 A soap molecule has two ends: a charged, water-loving head and a nonpolar, water-fearing tail. Around grease, the tails bury inward and the heads face the water, and the parcel, a micelle, rinses away.
 :::
 
-A molecule with a hydrophilic end and a hydrophobic end is called **amphipathic**, and washing-up is the least of what such molecules do. Cell membranes are built from them: two back-to-back sheets, a **bilayer**, with the tails buried inward away from water and the charged heads facing out. Every cell in your body is wrapped in a wall whose interior is oil, and that interior decides which molecules can pass through.
+A molecule with a hydrophilic end and a hydrophobic end is called **amphipathic**, the parcel it forms around grease is a **micelle**, and washing-up is the least of what such molecules do. Cell membranes are built from them: two back-to-back sheets, a **bilayer**, with the tails buried inward away from water and the charged heads facing out. Every cell in your body is wrapped in a wall whose interior is oil, and that interior decides which molecules can pass through.
 
 ## Where this leads
 

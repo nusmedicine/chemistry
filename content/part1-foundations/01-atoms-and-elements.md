@@ -62,7 +62,7 @@ Every other element falls short of it, and there are only three ways to make up 
 - Fill the gaps. Chlorine (2, 8, 7) takes one electron to complete its eight, gaining a negative charge: Cl⁻.
 - Share. Carbon (2, 4) is four short, too many to gain and too many to lose. It completes its shell by sharing electrons with neighbours, and sharing is a bond, the subject of the next chapter.
 
-Table salt is the first two of those ways meeting: every grain is Na⁺ and Cl⁻ ions packed together, each with a full outer shell. Dissolve the grain in water, or in you, and the ions drift apart and travel independently. The sodium, potassium, calcium and chloride on a sports-drink label are these travelling ions. The label calls them **electrolytes**.
+Table salt is the first two of those ways meeting: every grain is Na⁺ and Cl⁻ ions packed together, each with a full outer shell. Dissolve the grain in water, or in you, and the ions drift apart and travel independently. The sodium, potassium, calcium and chloride (chlorine's ion, Cl⁻, takes that name) on a sports-drink label are these travelling ions. The label calls them **electrolytes**.
 
 ## The periodic table
 

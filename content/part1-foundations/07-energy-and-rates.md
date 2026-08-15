@@ -78,7 +78,7 @@ The body's catalysts are **enzymes**: proteins, each shaped to catalyse one part
 
 Uphill reactions do run in the body, with proteins built and ions pumped, but never alone. **Couple** an uphill reaction to a steeper downhill one, so the pair share a step, and the combined slope is downhill overall: the drop outweighs the climb.
 
-Sharing a step is meant literally. The downhill reaction does not release energy into the surroundings for the uphill one to collect, since energy loose in a solution only warms it. What passes between them is a **phosphate group**, and the body's standard supplier of one is **ATP**, a molecule carrying three phosphates in a row. Its outer phosphate leaves (what remains is **ADP**, one phosphate shorter), lands on the starting material, and the molecule that results is the one that goes on to the product. Step through the route:
+Sharing a step is meant literally. The downhill reaction does not release energy into the surroundings for the uphill one to collect, since energy loose in a solution only warms it. What passes between them is a **phosphate group**, and the body's standard supplier of one is **ATP**, a molecule carrying three phosphates in a row. Its outer phosphate leaves (what remains is **ADP**, one phosphate shorter), lands on the starting material, and the molecule that results, the shared **intermediate**, is the one that goes on to the product. Step through the route:
 
 :::{chem-coupling}
 :::

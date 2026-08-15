@@ -22,7 +22,7 @@ But molecules differ in mass, so equal masses hide unequal counts. A gram of wat
 
 ## The mole
 
-A **mole** is a count, the way a dozen is a count: a dozen is 12 of anything, and a mole is 6.022 × 10²³ of anything: molecules, ions, atoms. The number is chosen to make mass numbers do double duty: one atom of carbon-12 has mass number 12, and one mole of carbon-12 weighs exactly 12 g. The number printed under each symbol on the periodic table is the element's **relative atomic mass**, its mass number averaged over the isotopes found in nature (which is why chlorine's reads 35.5 rather than a whole number), and that number read in grams contains one mole of atoms.
+A **mole** is a count, the way a dozen is a count: a dozen is 12 of anything, and a mole is 6.022 × 10²³ of anything, a 6 followed by twenty-three more digits: molecules, ions, atoms. The number is chosen to make mass numbers do double duty: one atom of carbon-12 has mass number 12, and one mole of carbon-12 weighs exactly 12 g. The number printed under each symbol on the periodic table is the element's **relative atomic mass**, its mass number averaged over the isotopes found in nature (which is why chlorine's reads 35.5 rather than a whole number), and that number read in grams contains one mole of atoms.
 
 The **molar mass** of a molecule follows by addition. Water, H₂O: 1 + 1 + 16 = 18 g per mole. Glucose, C₆H₁₂O₆: (6 × 12) + (12 × 1) + (6 × 16) = 180 g per mole. Sodium chloride: 23 + 35.5 = 58.5 g per mole of NaCl, one Na⁺ counted with one Cl⁻.
 

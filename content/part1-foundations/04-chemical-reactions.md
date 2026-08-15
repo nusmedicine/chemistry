@@ -1,10 +1,8 @@
 # Chemical reactions
 
 :::{chem-bridge} chapter 3
-Every change so far was physical: boiling, melting, dissolving, even the assembly of a membrane — the molecules themselves came through intact. The other kind of change breaks them.
+Every change so far was physical: boiling, melting, dissolving, even the assembly of a membrane — the molecules themselves came through intact. The other kind of change breaks the molecules and builds new ones from their atoms. That is the chemical reaction, this chapter's subject.
 :::
-
-Light a gas stove and methane vanishes — yet nothing is destroyed. Every carbon, hydrogen and oxygen atom that went into the flame comes out the other side, rearranged into carbon dioxide and water. That is a **chemical reaction**: a rearrangement, with the atoms conserved and only the partnerships changed.
 
 ## Learning objectives
 
@@ -18,7 +16,7 @@ By the end of this chapter you can:
 
 ## A reaction rearranges atoms
 
-In the stove flame, methane and oxygen molecules collide hard enough for bonds to break — the C–H bonds of methane, the O=O bonds of oxygen — and the freed atoms form new bonds in new combinations: C=O bonds making carbon dioxide, O–H bonds making water. The substances going in are the **reactants**; the substances coming out are the **products**. Products are genuinely different materials — CO₂ and steam share nothing but atoms with the gas that entered the flame.
+Light a gas stove and methane vanishes — yet nothing is destroyed. In the flame, methane and oxygen molecules collide hard enough for bonds to break — the C–H bonds of methane, the O=O bonds of oxygen — and the freed atoms form new bonds in new combinations: C=O bonds making carbon dioxide, O–H bonds making water. That is a **chemical reaction**: a rearrangement, with the atoms conserved and only the partnerships changed. The substances going in are the **reactants**; the substances coming out are the **products**. Products are genuinely different materials — CO₂ and steam share nothing but atoms with the gas that entered the flame.
 
 Atoms are never created in a reaction, and never destroyed. A reaction is a change of partners, not of participants — the same atoms, rebonded. This is the **conservation of atoms**.
 
@@ -65,7 +63,9 @@ The coefficients are a recipe: two hydrogen molecules *per* oxygen molecule, in 
 
 Breaking a bond takes energy; forming one releases it. The balance between the two decides whether a reaction gives energy out or takes it in.
 
-The stove flame is the giving kind — **exothermic**: the new bonds in CO₂ and water are stronger than the old ones broken, and the surplus leaves as heat and light. Your body burns glucose by the same arithmetic, releasing the surplus in controlled steps rather than a flame. The taking kind — **endothermic** — absorbs energy from the surroundings: an instant cold pack turns cold because the reaction inside it pulls heat from the pack's own contents, and photosynthesis stores sunlight by pushing CO₂ and water back uphill into sugar.
+The stove flame is the giving kind — **exothermic**: the new bonds in CO₂ and water are stronger than the old ones broken, and the surplus leaves as heat and light. Your body burns glucose by the same arithmetic, releasing the surplus in controlled steps rather than a flame.
+
+The taking kind — **endothermic** — absorbs energy from the surroundings. An instant cold pack turns cold because the reaction inside it pulls heat from the pack's own contents, and photosynthesis stores sunlight by pushing CO₂ and water back uphill into sugar.
 
 ## Some reactions run in both directions
 
@@ -92,26 +92,26 @@ $$
 
 :::{chem-mcq}
 In every chemical reaction, the atoms involved are:
-* rearranged into new partnerships, with none created or destroyed || The particles are conserved; only the bonds between them change.
 - partly destroyed to release the energy || The energy comes from bond changes, not from destroying matter. Every atom is still there in the products.
-- created in the products as the reactants disappear || Reactants vanish as substances, but their atoms are all present in the products.
+- created in the products as reactants disappear || Reactants vanish as substances, but their atoms are all present in the products.
+* rearranged into new partnerships, unchanged || The particles are conserved; only the bonds between them change.
 - changed into atoms of different elements || Changing one element into another needs nuclear reactions — chemistry only rearranges.
 :::
 
 :::{chem-mcq}
 In "2 H₂O", what do the 2s mean?
-* the coefficient 2 counts molecules; the subscript 2 counts hydrogens inside each one || Two water molecules, each built of two hydrogens and one oxygen — the numbers do different jobs.
-- both count hydrogen atoms || The front 2 counts whole molecules, whatever they contain.
-- both count molecules || The subscript is part of water's identity, not a count of molecules.
-- the subscript can be changed to balance an equation || Changing a subscript renames the substance; balancing only ever adjusts coefficients.
+* the front 2 counts molecules, the subscript counts hydrogens || Two water molecules, each built of two hydrogens and one oxygen. The numbers do different jobs.
+- both of the 2s count hydrogen atoms || The front 2 counts whole molecules, whatever they contain.
+- both of the 2s count water molecules || The subscript is part of water's identity, not a count of molecules.
+- either 2 can be adjusted when balancing || Changing a subscript renames the substance; balancing only ever adjusts coefficients.
 :::
 
 :::{chem-mcq}
-Is $\mathrm{CH_4 + O_2 \rightarrow CO_2 + 2\,H_2O}$ balanced?
-* no — the left has 2 oxygens but the right has 4; it needs 2 O₂ || Audit each element: carbon and hydrogen match, oxygen does not. Two O₂ molecules supply the four oxygens the products contain.
+Is the equation CH₄ + O₂ → CO₂ + 2 H₂O balanced?
 - yes — there is one of each formula on both sides || Balance is counted in atoms, not formulas. The oxygen audit fails.
-- no — it should make 4 H₂O to use up the oxygen || Four waters would need eight hydrogens; methane only brings four.
-- yes — because it is the equation for a real reaction || Nature always balances; a written equation describes the reaction correctly only when the audit passes.
+- no — it should make 4 H₂O to use the oxygen || Four waters would need eight hydrogens; methane only brings four.
+- yes — it describes a reaction that really happens || Nature always balances; a written equation describes the reaction correctly only when the audit passes.
+* no — oxygen counts 2 on the left, 4 on the right || Audit each element: carbon and hydrogen match, oxygen does not. Two O₂ molecules supply the four oxygens the products contain.
 :::
 
 :::{chem-mcq}
@@ -123,9 +123,9 @@ Which of these is a chemical reaction?
 :::
 
 :::{chem-mcq}
-The double arrow in $\mathrm{CO_2 + H_2O \rightleftharpoons dissolved\ CO_2}$ means:
-* both the forward and reverse reactions happen, in the same container at once || Two-way traffic: dissolving and escaping run simultaneously, in the same glass.
-- the reaction can go either way, but only one direction at a time || Both directions run together, continuously. The mixture does not take turns.
+The double arrow in "CO₂ + H₂O ⇌ dissolved CO₂" means:
+- the reaction goes either way, one direction at a time || Both directions run together, continuously. The mixture does not take turns.
+* both directions happen in the same container at once || Two-way traffic: dissolving and escaping run simultaneously, in the same glass.
 - chemists are unsure which direction is correct || The double arrow is a statement of fact about the reaction, not of doubt.
-- the reaction has finished || Finished would mean nothing happening; ⇌ means plenty is happening in both directions.
+- the reaction has finished and nothing more happens || Finished would mean nothing happening; ⇌ means plenty is happening in both directions.
 :::

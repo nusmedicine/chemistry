@@ -22,7 +22,7 @@ An oxygen atom makes two bonds and is full. Hydrogen makes one; nitrogen three. 
 What each atom brings to a skeleton. Hydrogen ends a structure wherever it sits; oxygen and nitrogen link or branch; only carbon extends in four directions at once.
 :::
 
-The count decides each element's role. Hydrogen is a terminator: wherever it bonds, the molecule stops. Oxygen is a link, nitrogen a junction. Only carbon can extend a structure in four directions at once, so only carbon builds chains, branches and rings of any size. The C–C bond is strong, and — chapter 8's barriers again — a carbon skeleton is unreactive at body temperature until an enzyme brings a reaction to it. A molecule built on carbon keeps its shape and its identity in the crowded, watery interior of a cell.
+The count decides each element's role. Hydrogen is a terminator: wherever it bonds, the molecule stops. Oxygen is a link, nitrogen a junction. Only carbon can extend a structure in four directions at once, so only carbon builds chains, branches and rings of any size. The C–C bond is strong, and activation barriers keep a carbon skeleton unreactive at body temperature until an enzyme brings a reaction to it. A molecule built on carbon keeps its shape and its identity in the crowded, watery interior of a cell.
 
 Carbon chemistry is called **organic** chemistry — a name left over from the belief that its compounds could only be made by living organisms. The belief died in the 1820s; the name stayed. Molecules of carbon and hydrogen alone are **hydrocarbons**, and they are the skeleton at its plainest: petrol, candle wax, and the chains inside every fat.
 
@@ -44,7 +44,7 @@ The **skeletal formula** has three rules:
 The drawings are sparse because most of a biological molecule is carbon and hydrogen, and the rules make exactly those atoms silent. What remains visible is the frame and the parts that react.
 
 ::::{note} Worked example: reading lactic acid
-**Chapter 7 met lactic acid in sprinting muscle. From its skeletal drawing, what is its molecular formula?**
+**Lactic acid — last met in sprinting muscle — has the skeletal drawing below. What is its molecular formula?**
 
 :::{figure} figures/lactic-acid.svg
 :alt: The skeletal structure of lactic acid: a three-carbon chain with an OH on the middle carbon and a COOH group at one end, drawn as C double bond O and OH.
@@ -64,7 +64,7 @@ The fats in food store their carbons as straight chains, mostly sixteen or eight
 Six carbons three ways: an open chain, a closed ring, and the benzene ring, whose alternating-bond drawing stands for electrons shared evenly around all six carbons.
 :::
 
-A chain can branch wherever a carbon spends more than two bonds on other carbons, and it can close into a ring; rings of five or six dominate in biology because those close without straining the tetrahedral angles of chapter 3.
+A chain can branch wherever a carbon spends more than two bonds on other carbons, and it can close into a ring; rings of five or six dominate in biology because those close without straining the tetrahedral bond angle.
 
 The third structure above is a special case worth knowing on sight. **Benzene** is a ring of six carbons that share their fourth bonds evenly around the loop — drawn either as alternating double bonds or as a hexagon with a circle inside. The sharing makes the ring flat, rigid and unusually stable, so it travels through chemistry as a single unit. Paracetamol, aspirin, penicillin and adrenaline all carry one; read the hexagon as one piece and drug structures begin to open up.
 
@@ -72,7 +72,7 @@ The third structure above is a special case worth knowing on sight. **Benzene** 
 
 At a Singapore room temperature, butter holds its shape and cooking oil never sets — two substances that are, chemically, near-identical chains of carbon.
 
-The difference is rigidity. Every single bond in a chain rotates freely, so a saturated chain is floppy and, on average, straight: chains like that lie alongside one another, chapter 3's dispersion forces add up along their whole length, and the fat is solid. A C=C double bond cannot rotate. It holds its four neighbouring atoms in one flat arrangement, and in the middle of a chain it fixes a permanent kink.
+The difference is rigidity. Every single bond in a chain rotates freely, so a saturated chain is floppy and, on average, straight: chains like that lie alongside one another, dispersion forces add up along their whole length, and the fat is solid. A C=C double bond cannot rotate. It holds its four neighbouring atoms in one flat arrangement, and in the middle of a chain it fixes a permanent kink.
 
 :::{figure} figures/chain-kink.svg
 :alt: Two eighteen-carbon skeletal chains. The saturated chain is a regular zigzag, straight overall. The chain with one double bond bends sharply at the double bond, producing a kink.
@@ -101,7 +101,7 @@ Three previews of later chapters:
 
 - **Drug structures are now readable.** Every structure in chapter 18 — and on every data sheet you will ever see — is a skeletal drawing built from this chapter's rules.
 - **Membrane and fat chemistry is chain chemistry.** Saturated against unsaturated is a statement about double-bond kinks; Part III turns chain packing into cell membranes and cholesterol.
-- **Biomolecules are decorated skeletons.** Chapter 16's carbohydrates, fats and proteins are carbon frameworks carrying the small reactive groups that chapter 11 introduces next.
+- **Biomolecules are decorated skeletons.** The carbohydrates, fats and proteins of chapter 16 are carbon frameworks carrying small reactive groups — the subject of the next chapter.
 
 ## Check your understanding
 

@@ -15,7 +15,7 @@ By the end of this chapter you can:
 
 ## Downhill and uphill
 
-Equilibrium (chapter 6) answers *where* a reaction rests. The first question of this chapter is *which way it rolls to get there* — and reactions, like balls, roll downhill.
+Equilibrium answers *where* a reaction rests. The first question of this chapter is *which way it rolls to get there* — and reactions, like balls, roll downhill.
 
 The steepness and direction of the hill is written **ΔG** ("delta G", the Gibbs energy change). A reaction with **negative ΔG** is downhill: it releases energy and happens unaided. Positive ΔG is uphill: left to itself, it does not go. Burning glucose to CO₂ and water is steeply downhill — the reaction your body runs for a living. Building a protein from small molecules is uphill.
 
@@ -36,7 +36,7 @@ The spark is needed because no reaction goes straight downhill. Partway between 
 The route from glucose to CO₂ climbs before it drops. ΔG measures start against finish; the activation energy is the hump in between, and ΔG does not see it.
 :::
 
-Collisions supply that energy. Molecules are in constant motion — the same jostling that spreads chapter 5's dilution particles and keeps chapter 6's exchange running — and they collide constantly, but most collisions are too gentle to change anything. Only a collision carrying at least the activation energy pushes the colliding molecules over the hump; the rest bounce apart unchanged. How often such crossings happen is the reaction's **rate**: the amount of reactant becoming product per second.
+Collisions supply that energy. Molecules are in constant motion, and they collide constantly — but most collisions are too gentle to change anything. Only a collision carrying at least the activation energy pushes the colliding molecules over the hump; the rest bounce apart unchanged. How often such crossings happen is the reaction's **rate**: the amount of reactant becoming product per second.
 
 That settles the sugar bowl. Burning sugar has a high activation energy, and at room temperature almost no collision in the bowl covers it, so a steeply downhill reaction runs at no measurable rate. A flame changes the arithmetic locally: it heats one patch of sugar until collisions there do clear the barrier, and the energy those first reactions release heats the next patch. After ignition the burning supplies its own activation energy, which is why fires spread.
 
@@ -55,7 +55,7 @@ A catalyst offers the same drop over a lower pass. Start and finish are untouche
 
 A catalyst changes the route, never the destination. Reactants and products sit at the same energies as before, so ΔG is untouched — and so is the equilibrium, because *K* is a property of start and finish, not of the path between. The lowered barrier is lower from both sides: forward and reverse reactions speed up by the same factor, so equilibrium arrives sooner and sits where it always did.
 
-The body's catalysts are **enzymes**: proteins, each shaped to catalyse one particular reaction and little else. The speed-ups are enormous — reactions that would take years unaided finish in milliseconds — and the selectivity is what turns speed into control. A cell holds hundreds of possible downhill reactions, nearly all of them stalled behind their barriers; which ones run, and how fast, is decided by which enzymes are present and active. Glucose keeps for years in a jar, and the same glucose entering a cell is dismantled within seconds, one enzyme-managed step at a time. The dismantling was energetically allowed all along; enzymes decide that it happens now. How an enzyme's shape does the barrier-lowering is chapter 17's territory.
+The body's catalysts are **enzymes**: proteins, each shaped to catalyse one particular reaction and little else. The speed-ups are enormous — reactions that would take years unaided finish in milliseconds — and the selectivity is what turns speed into control. A cell holds hundreds of possible downhill reactions, nearly all of them stalled behind their barriers; which ones run, and how fast, is decided by which enzymes are present and active. Glucose keeps for years in a jar, and the same glucose entering a cell is dismantled within seconds, one enzyme-managed step at a time. The dismantling was energetically allowed all along; enzymes decide that it happens now. How an enzyme's shape does the barrier-lowering is Part III's territory.
 
 ## Coupled reactions and ATP
 

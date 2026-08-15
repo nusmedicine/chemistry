@@ -60,7 +60,7 @@ Every other element is chasing that state, and there are only three routes:
 
 - **Lose the spares.** Sodium (2, 8, 1) sheds one electron, leaving the full 2, 8 beneath. Losing one negative charge leaves it positive: it is now an **ion** — a charged atom — written Na⁺.
 - **Fill the gaps.** Chlorine (2, 8, 7) takes one electron to complete its eight, gaining a negative charge: Cl⁻.
-- **Share.** Carbon (2, 4) is four short — too many to grab, too many to shed. It completes its shell by sharing electrons with neighbours, and sharing is a bond. Chapter 2 is about what sharing builds.
+- **Share.** Carbon (2, 4) is four short — too many to grab, too many to shed. It completes its shell by sharing electrons with neighbours, and sharing is a bond. The next chapter is about what sharing builds.
 
 Table salt is routes one and two meeting: every grain is Na⁺ and Cl⁻ ions packed together, each with a full shell bought at the other's expense. Dissolve the grain in water — or in you — and the ions drift apart and travel independently. The sodium, potassium, calcium and chloride on a sports-drink label are exactly these travelling ions, and the label calls them **electrolytes**.
 

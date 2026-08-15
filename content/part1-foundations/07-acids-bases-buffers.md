@@ -22,7 +22,7 @@ $$
 \mathrm{pH} = -\log_{10}[\mathrm{H^+}]
 $$
 
-Two consequences follow. First, small pH differences are large concentration differences: one pH unit is a tenfold change in $[\mathrm{H^+}]$, so stomach acid at pH 1.5 (about 30 mmol/L of $\mathrm{H^+}$) is nearly a million times more acidic than blood at pH 7.4 (about 40 *nano*mol/L — the leftmost point on chapter 5's blood chart, five orders below sodium). Second, the scale runs backwards — more acid means a lower number. A fall from pH 7.4 to 7.1 sounds small; it is a doubling of hydrogen ion concentration.
+Two consequences follow. First, small pH differences are large concentration differences: one pH unit is a tenfold change in $[\mathrm{H^+}]$, so stomach acid at pH 1.5 (about 30 mmol/L of $\mathrm{H^+}$) is nearly a million times more acidic than blood at pH 7.4 (about 40 *nano*mol/L — five orders of magnitude below sodium on a blood report). Second, the scale runs backwards — more acid means a lower number. A fall from pH 7.4 to 7.1 sounds small; it is a doubling of hydrogen ion concentration.
 
 :::{figure} figures/ph-scale.svg
 :alt: A pH number line from 0 to 14 marking gastric acid at pH 1.5 to 2, typical urine at 6, pure water at 7, arterial blood highlighted in a narrow band at 7.35 to 7.45, and pancreatic secretions at 8.3.
@@ -41,7 +41,7 @@ $$
 \mathrm{HA \rightleftharpoons H^+ + A^-}
 $$
 
-settling into the dynamic equilibrium of chapter 6: both directions running, the amounts holding steady. The balance point is a fixed property of each acid, written as its own equilibrium constant:
+settling into a dynamic equilibrium: both directions running, the amounts holding steady. The balance point is a fixed property of each acid, written as its own equilibrium constant:
 
 $$
 K_\mathrm{a} = \frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}
@@ -73,7 +73,7 @@ $$
 
 The equation is a see-saw with the p*K*{sub}`a` at its pivot. When pH equals p*K*{sub}`a`, the log term is zero and the two forms are balanced. Each pH unit above the p*K*{sub}`a` multiplies the deprotonated share tenfold; each unit below multiplies the protonated share tenfold.
 
-The explorer below is chapter 6's two-pool picture with pH in charge of the balance point. Every circle is one molecule; the pools are the two forms. Drag the pH and the equilibrium shifts; hold still and the equal two-way trading carries on:
+The explorer below is a dynamic equilibrium drawn as two pools, with pH in charge of the balance point. Every circle is one molecule; the pools are the two forms. Drag the pH and the equilibrium shifts; hold still and the equal two-way trading carries on:
 
 :::{chem-ionisation} acetic acid (vinegar)
 :pka: 4.76
@@ -109,7 +109,7 @@ A common error is writing the ratio upside down, $10^{6.1-7.4}$, which concludes
 
 Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet blood pH barely moves. The reason is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
 
-Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is chapter 6's Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
+Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is the Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
 
 A buffer only works while both partners are present in quantity. Once the ratio passes about 10:1 in either direction — one pH unit either side of the p*K*{sub}`a` — the minority partner is nearly exhausted and resistance collapses:
 
@@ -133,7 +133,7 @@ $$
 \mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}
 $$
 
-This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the equilibrium chases the loss leftwards, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is chapter 6's opened bottle run under management — an *open* system with a vent and a refill line. That plumbing, not the chemistry alone, is what lets it hold pH at 7.4.
+This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the equilibrium chases the loss leftwards, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is an *open* system with a vent and a refill line — the uncapped bottle, run under management. That plumbing, not the chemistry alone, is what lets it hold pH at 7.4.
 
 ## Why this matters for medicine
 

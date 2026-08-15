@@ -18,14 +18,14 @@ By the end of this chapter you can:
 
 The electron pairs around an atom — bonding pairs and lone pairs alike — all carry negative charge, so they spread as far from each other as they can. Four pairs spread to the corners of a **tetrahedron**, a pyramid of four points with 109.5° between any two.
 
-Carbon in methane (CH₄) has four bonding pairs: four H corners, a perfect tetrahedron. Nitrogen in ammonia (NH₃) also has four pairs, but one is a **lone pair** — the pair nitrogen keeps for itself, drawn in chapter 2's sharing diagram. The lone pair takes a corner but bonds to nothing, so the molecule you see is a three-legged pyramid. Oxygen in water has two bonding pairs and two lone pairs: two corners occupied by invisible electrons, and the visible molecule is **bent**.
+Carbon in methane (CH₄) has four bonding pairs: four H corners, a perfect tetrahedron. Nitrogen in ammonia (NH₃) also has four pairs, but one is a **lone pair** — a pair the nitrogen keeps for itself instead of sharing. The lone pair takes a corner but bonds to nothing, so the molecule you see is a three-legged pyramid. Oxygen in water has two bonding pairs and two lone pairs: two corners occupied by invisible electrons, and the visible molecule is **bent**.
 
 :::{figure} figures/molecular-shapes.svg
 :alt: Four panels. Methane: carbon bonded to four hydrogens at 109.5 degrees, no lone pairs. Ammonia: nitrogen with three hydrogens and one shaded lone pair lobe, 107 degrees. Water: oxygen with two hydrogens and two lone pair lobes, 104.5 degrees. Carbon dioxide: two oxygens double bonded on opposite sides of carbon in a straight line at 180 degrees.
 Swap bonding pairs for lone pairs and the visible shape changes: tetrahedron, pyramid, bent. Lone pairs push slightly harder than bonding pairs, so the angle tightens down the series. Carbon dioxide has no lone pairs on carbon, and its two double bonds sit as far apart as possible: a straight line.
 :::
 
-Water is bent — as chapter 2 stated without explanation — because two of oxygen's four electron pairs are lone pairs. Flat drawings distort these shapes — rotate the real things:
+Water is bent — a fact stated earlier without explanation — because two of oxygen's four electron pairs are lone pairs. Flat drawings distort these shapes — rotate the real things:
 
 :::{chem-mol3d} methane — a regular tetrahedron
 :src: /structures/methane.sdf
@@ -64,7 +64,7 @@ Molecules with no polar bonds still attract each other weakly. Electrons are alw
 
 Whether two substances mix comes down to whether their molecules can attract each other as well as they attract themselves.
 
-Sugar vanishes into tea because glucose is studded with O–H groups: water hydrogen-bonds to them as happily as to itself. Salt dissolves because water's charged faces grip ions, as chapter 2 described. Alcohol mixes with water for the same O–H reason.
+Sugar vanishes into tea because glucose is studded with O–H groups: water hydrogen-bonds to them as happily as to itself. Salt dissolves because water's charged faces grip its ions. Alcohol mixes with water for the same O–H reason.
 
 Cooking oil refuses. An oil molecule is almost entirely C–H bonds — nonpolar, chargeless, nothing for water to grip. The rule that summarises all of this: **like dissolves like**. Polar dissolves polar and ions; nonpolar dissolves nonpolar.
 
@@ -87,7 +87,7 @@ Three previews of later chapters:
 
 - **Membranes.** Every cell is wrapped in a double layer of amphipathic molecules, tails inward — the hydrophobic effect holding your anatomy together at the smallest scale.
 - **Protein shape.** Proteins fold with hydrogen bonds and bury their nonpolar parts in hydrophobic cores; the forces of this chapter set the shapes of Part III.
-- **Which drugs dissolve where.** "Like dissolves like" plus chapter 7's ionisation decides whether a medicine dissolves in gut fluid and crosses a fatty membrane — chapter 18's central trade-off.
+- **Which drugs dissolve where.** "Like dissolves like", plus the ionisation of chapter 7, decides whether a medicine dissolves in gut fluid and crosses a fatty membrane — the central trade-off of chapter 18.
 
 ## Check your understanding
 

@@ -34,6 +34,14 @@ pass the checklist at the bottom before it is committed.
   follows as its own paragraph and lands the concrete opening fact. No
   tour-guide narration ("Now that we have covered…", "In the last chapter we
   learned…") — the subject is the chemistry, never the reader or the book.
+- **Chapter numbers live in exactly two places**: the bridge, and the "Why this
+  matters" pointers. Everywhere else, refer to concepts by name — "dispersion
+  forces add up", never "chapter 3's dispersion forces add up". A term defined
+  earlier is simply used; that is what the definition bought. Where a body
+  sentence genuinely needs to gesture forward, name the topic ("their chemistry
+  gets a chapter of its own", "the carbonyl chapter shows the reaction"), not a
+  number. A body full of "chapter X's Y" reads as a catalogue of chapters, not
+  a book.
 - One idea per paragraph. Vary paragraph length deliberately — a one-sentence
   paragraph is a legitimate emphasis tool.
 - Prose is the default. Bullet lists only for true enumerations (a set of named

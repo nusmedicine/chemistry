@@ -20,7 +20,7 @@ In the stove flame, methane and oxygen molecules collide hard enough for bonds t
 
 Two things never happen. Atoms are never created, and never destroyed. A reaction is a change of partners, not of participants — the same atoms, rebonded. This is the **conservation of atoms**, and it is the accounting rule behind everything in this chapter.
 
-Chapter 3 drew the line that matters here: boiling water breaks the hydrogen bonds *between* molecules, and steam is still H₂O — a physical change. A reaction breaks bonds *within* molecules and makes new substances. Melting, dissolving and boiling rearrange nothing inside a molecule; a flame does.
+Boiling water breaks the hydrogen bonds *between* molecules, and steam is still H₂O — a physical change. A reaction breaks bonds *within* molecules and makes new substances. Melting, dissolving and boiling rearrange nothing inside a molecule; a flame does.
 
 ## Reading the sentence
 
@@ -30,7 +30,7 @@ $$
 \mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O}
 $$
 
-The grammar has three parts. **Formulas** name each substance (chapter 2's molecules). The **arrow** means "become" — reactants on the left, products on the right. The large numbers in front — **coefficients** — count molecules: one methane meets *two* oxygen molecules and becomes one CO₂ and *two* waters.
+The grammar has three parts. **Formulas** name each substance. The **arrow** means "become" — reactants on the left, products on the right. The large numbers in front — **coefficients** — count molecules: one methane meets *two* oxygen molecules and becomes one CO₂ and *two* waters.
 
 Coefficients and subscripts do different jobs, and mixing them up is the commonest error in the topic. The subscript in H₂O is part of the molecule's identity — water *is* two H and one O, always. The coefficient in 2 H₂O just says "two of them". Change a coefficient and you change how many; change a subscript and you have named a different substance.
 
@@ -63,7 +63,7 @@ The coefficients are a recipe: two hydrogen molecules *per* oxygen molecule, in 
 
 Breaking bonds costs energy; forming bonds releases it. The balance between the two decides whether a reaction gives energy out or takes it in.
 
-The stove flame is the giving kind — **exothermic**: the new bonds in CO₂ and water are stronger than the old ones broken, and the surplus leaves as heat and light. Your body runs on the same arithmetic: the glucose you burn releases its surplus in controlled steps rather than a flame, but the equation balances the same way. The taking kind — **endothermic** — absorbs energy from the surroundings: the instant cold pack in a first-aid kit turns cold because the reaction inside it drinks heat from its surroundings, and photosynthesis stores sunlight by pushing CO₂ and water back uphill into sugar. How far uphill or downhill a reaction sits, and what that permits, is chapter 8's subject.
+The stove flame is the giving kind — **exothermic**: the new bonds in CO₂ and water are stronger than the old ones broken, and the surplus leaves as heat and light. Your body runs on the same arithmetic: the glucose you burn releases its surplus in controlled steps rather than a flame, but the equation balances the same way. The taking kind — **endothermic** — absorbs energy from the surroundings: the instant cold pack in a first-aid kit turns cold because the reaction inside it drinks heat from its surroundings, and photosynthesis stores sunlight by pushing CO₂ and water back uphill into sugar. How far uphill or downhill a reaction sits, and what that permits, gets a chapter of its own.
 
 ## Some reactions run in both directions
 
@@ -75,7 +75,7 @@ $$
 \mathrm{CO_2 + H_2O \rightleftharpoons\ dissolved\ CO_2}
 $$
 
-⇌ is a statement that *both* directions happen. What the mixture does when both directions run — where it settles, and what pushes it around — is chapter 6, and the ⇌ arrow appears in nearly every chapter after it.
+⇌ is a statement that *both* directions happen. What the mixture does when both directions run — where it settles, and what pushes it around — gets a chapter of its own, and the ⇌ arrow appears in nearly everything after it.
 
 ## Why this matters for medicine
 
@@ -117,14 +117,14 @@ Is $\mathrm{CH_4 + O_2 \rightarrow CO_2 + 2\,H_2O}$ balanced?
 :::{chem-mcq}
 Which of these is a chemical reaction?
 * a slice of bread toasting brown || Browning is new substances forming — the surface molecules are rebonded into different compounds, and no amount of cooling un-toasts it.
-- water boiling into steam || Steam is still H₂O; only the hydrogen bonds between molecules broke — chapter 3's territory.
+- water boiling into steam || Steam is still H₂O; only the hydrogen bonds between molecules broke — a physical change.
 - sugar dissolving in tea || The sugar molecules spread out intact; evaporate the tea and the sugar returns unchanged.
 - ice melting in a drink || Melting frees molecules from a lattice without touching a single bond inside them.
 :::
 
 :::{chem-mcq}
 The double arrow in $\mathrm{CO_2 + H_2O \rightleftharpoons dissolved\ CO_2}$ means:
-* both the forward and reverse reactions happen, in the same container at once || Two-way traffic: dissolving and escaping run simultaneously — the subject of chapter 6.
+* both the forward and reverse reactions happen, in the same container at once || Two-way traffic: dissolving and escaping run simultaneously, in the same glass.
 - the reaction can go either way, but only one direction at a time || Both directions run together, continuously; the mixture does not take turns.
 - chemists are unsure which direction is correct || The double arrow is a statement of fact about the reaction, not of doubt.
 - the reaction has finished || Finished would mean nothing happening; ⇌ means plenty is happening in both directions.

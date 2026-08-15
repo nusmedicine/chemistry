@@ -29,14 +29,14 @@ $$
 K = \frac{[\mathrm{B}]}{[\mathrm{A}]}\ \text{at rest}
 $$
 
-The square brackets mean concentration in mol/L — chapter 5's unit, now doing its main job. *K* — the **equilibrium constant** — does not depend on how much material there is or where it started; at a given temperature, the resting ratio always comes out the same. Start with pure A or pure B and the mixture converts its way to the same proportions:
+The square brackets mean concentration in mol/L. *K* — the **equilibrium constant** — does not depend on how much material there is or where it started; at a given temperature, the resting ratio always comes out the same. Start with pure A or pure B and the mixture converts its way to the same proportions:
 
 :::{figure} figures/approach-equilibrium.svg
 :alt: Amounts of A and B against time. Starting from pure A, the amount of A falls and B rises, both levelling off at one part A to two parts B. A shaded region marks equilibrium, labelled: amounts steady, exchange continues.
 Starting from pure A with K = 2, the mixture converts until B outnumbers A two to one — then holds there, still trading both ways.
 :::
 
-A large *K* means the balance rests far to the right (mostly products); a small *K*, far to the left. Every reversible reaction carries its own *K*, measured once and tabulated forever. The most medically important family of these constants belongs to acids, and chapter 7 is built on them.
+A large *K* means the balance rests far to the right (mostly products); a small *K*, far to the left. Every reversible reaction carries its own *K*, measured once and tabulated forever. The most medically important family of these constants belongs to acids — the next chapter is built on them.
 
 ## Pushing on an equilibrium
 
@@ -81,7 +81,7 @@ A mixture of A ⇌ B rests at its equilibrium ratio. You add extra A. The mixtur
 :::{chem-mcq}
 Reaction 1 has K = 100; reaction 2 has K = 0.01. At rest:
 * reaction 1's mixture is mostly products; reaction 2's is mostly starting material || K is the resting ratio of products to reactants: 100 to 1 one way, 1 to 100 the other.
-- reaction 1 runs a hundred times faster than reaction 2 || K says where the balance sits, not how quickly it is reached — speed is chapter 8's business.
+- reaction 1 runs a hundred times faster than reaction 2 || K says where the balance sits, not how quickly it is reached; the two are separate questions.
 - both mixtures are half-and-half, since both reach equilibrium || Reaching equilibrium means reaching the *ratio K*, which differs ten-thousand-fold between these two.
 - reaction 2 cannot happen at all || A small K means the balance rests far left, but the reaction still runs — and can be dragged forwards by an open system.
 :::

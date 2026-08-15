@@ -22,18 +22,18 @@ By the end of this chapter you can:
 One formula, two substances. Ethanol carries a hydroxyl; dimethyl ether carries an ether link. A formula alone does not name a molecule.
 :::
 
-C₂H₆O is both ethanol and dimethyl ether — a drink and a gas — because the oxygen can sit at the end of the chain or in the middle of it. Different connections make different groups, and chapter 11 says different groups mean different chemistry. Structural isomers are different substances in every ordinary sense; only the formula ties them together.
+C₂H₆O is both ethanol and dimethyl ether — a drink and a gas — because the oxygen can sit at the end of the chain or in the middle of it. Different connections make different groups, and different groups mean different chemistry. Structural isomers are different substances in every ordinary sense; only the formula ties them together.
 
 ## Same connections, locked in different positions: cis and trans
 
-Chapter 10's double bond cannot rotate, and a bond that cannot rotate can trap two arrangements of the same connections. When the chain continues on the same side of a C=C, the arrangement is called **cis**; on opposite sides, **trans**. Nothing can interconvert them short of breaking the double bond.
+A double bond cannot rotate, and a bond that cannot rotate can trap two arrangements of the same connections. When the chain continues on the same side of a C=C, the arrangement is called **cis**; on opposite sides, **trans**. Nothing can interconvert them short of breaking the double bond.
 
 :::{figure} figures/cis-trans-fats.svg
 :alt: Two eighteen-carbon fatty acid structures. Oleic acid has a cis double bond and bends sharply at it. Elaidic acid has a trans double bond and runs nearly straight despite having the same connections.
-The same eighteen-carbon acid, cis and trans. The cis form is chapter 10's kinked oil chain; the trans form packs nearly as well as a saturated chain.
+The same eighteen-carbon acid, cis and trans. The cis form is the kinked chain of every cooking oil; the trans form packs nearly as well as a saturated chain.
 :::
 
-Chapter 10's kinked oil chain is the cis form of exactly this pair. Industrial partial hydrogenation, used for a century to harden vegetable oil into margarine, converts some cis bonds to trans — and the **trans fat** chains, nearly straight, pack like saturated ones. They also raise the risk of heart disease enough that they are now banned or restricted in much of the world, Singapore included. One geometric label on one bond, printed on the nutrition panel.
+The kink that keeps cooking oil liquid is the cis form of exactly this pair. Industrial partial hydrogenation, used for a century to harden vegetable oil into margarine, converts some cis bonds to trans — and the **trans fat** chains, nearly straight, pack like saturated ones. They also raise the risk of heart disease enough that they are now banned or restricted in much of the world, Singapore included. One geometric label on one bond, printed on the nutrition panel.
 
 ## Mirror twins: chirality
 
@@ -74,15 +74,15 @@ It is also why pharmacology cares. Half of all drugs are chiral, and the twins c
 Thalidomide. One chiral centre, two enantiomers — and the two had different biology.
 :::
 
-Thalidomide, sold in the late 1950s as a sedative for morning sickness, caused severe limb malformations in thousands of babies; evidence later suggested the two enantiomers differed, one sedative and one harmful to the fetus. The full story is harsher than the textbook version — in the body the two forms interconvert, so a single-enantiomer product would not have prevented the tragedy — but the episode rebuilt drug regulation, and testing each enantiomer separately is now standard. Chapter 18 returns to the modern practice of selling a single twin.
+Thalidomide, sold in the late 1950s as a sedative for morning sickness, caused severe limb malformations in thousands of babies; evidence later suggested the two enantiomers differed, one sedative and one harmful to the fetus. The full story is harsher than the textbook version — in the body the two forms interconvert, so a single-enantiomer product would not have prevented the tragedy — but the episode rebuilt drug regulation, and testing each enantiomer separately is now standard.
 
 ## Why this matters for medicine
 
 Three previews of later chapters:
 
-- **Biology's raw materials are single-handed.** L-amino acids and D-sugars are fixed choices, and chapter 16's structures inherit them everywhere.
+- **Biology's raw materials are single-handed.** L-amino acids and D-sugars are fixed choices, and the structures of chapter 16 inherit them everywhere.
 - **Enantiomer pairs are separate drugs.** Regulators treat mirror twins as distinct compounds; chapter 18 looks at single-enantiomer medicines and why they are made.
-- **Fit decides everything downstream.** Chapter 17's receptor–ligand recognition is chapter 3's forces plus this chapter's handedness.
+- **Fit decides everything downstream.** Receptor–ligand recognition (chapter 17) is intermolecular forces plus handedness.
 
 ## Check your understanding
 

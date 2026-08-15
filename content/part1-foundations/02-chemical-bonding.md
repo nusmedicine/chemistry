@@ -90,7 +90,7 @@ Compare C–H with O–H. The gap in C–H (0.35) is small enough to call the bo
 
 Each O–H bond in water is polar, and the molecule is bent (the next chapter explains why), so the two δ+ hydrogens sit on one side and the δ− oxygen on the other. The whole molecule is a dipole: a tiny object with a positive face and a negative face.
 
-A charged face can grip an ion — which is how water dismantles a salt lattice: positive faces crowd the Cl⁻, negative faces the Na⁺, and each ion is escorted away. What else those charged faces can grip, and what happens to molecules that have none, is chapter 3.
+A charged face can grip an ion — which is how water dismantles a salt lattice: positive faces crowd the Cl⁻, negative faces the Na⁺, and each ion is escorted away. What else those charged faces can grip, and what happens to molecules that have none, is the next chapter.
 
 ## Why this matters for medicine
 

@@ -23,7 +23,7 @@ $$
 
 What changes hands is electrons. Each iron atom gives up three, becoming Fe³⁺; each oxygen atom takes two, becoming O²⁻. **Oxidation** is loss of electrons; **reduction** is gain. The school mnemonic OIL RIG — oxidation is loss, reduction is gain — still applies. The names are older than the electron: "oxidation" was coined for reactions with oxygen, like rusting and burning, and "reduction" for smelting, where ore is reduced to bare metal; the electron definition covers both and more.
 
-An electron given up must land somewhere, so every oxidation is paired with a reduction — one word, redox, covers the pair. Chapter 2's sodium and chlorine were a redox pair before you had the word:
+An electron given up must land somewhere, so every oxidation is paired with a reduction — one word, redox, covers the pair. The sodium and chlorine of ionic bonding were a redox pair before you had the word:
 
 $$
 \mathrm{Na \rightarrow Na^+ + e^-} \qquad\qquad \mathrm{Cl + e^- \rightarrow Cl^-}
@@ -35,7 +35,7 @@ Two working names complete the kit. The substance that takes the electrons — c
 
 ## Keeping count when nothing fully transfers
 
-Rust is the easy case: the electrons transfer outright, and the charges (Fe³⁺, O²⁻) do the bookkeeping. But most of the body's redox happens between covalent molecules, where electrons are shared, not surrendered — burning methane to CO₂ forms no ions at all. Chapter 2's electronegativity tug-of-war settles the accounts: count each shared pair as belonging entirely to the more electronegative atom, and the charge an atom would then carry is its **oxidation state**. In CH₄, carbon narrowly out-pulls hydrogen and keeps its electron share; in CO₂, oxygen drags the shared pairs away. Between the two, carbon's electrons have moved from its own neighbourhood to oxygen's — carbon has been oxidised, no ions required.
+Rust is the easy case: the electrons transfer outright, and the charges (Fe³⁺, O²⁻) do the bookkeeping. But most of the body's redox happens between covalent molecules, where electrons are shared, not surrendered — burning methane to CO₂ forms no ions at all. The electronegativity tug-of-war settles the accounts: count each shared pair as belonging entirely to the more electronegative atom, and the charge an atom would then carry is its **oxidation state**. In CH₄, carbon narrowly out-pulls hydrogen and keeps its electron share; in CO₂, oxygen drags the shared pairs away. Between the two, carbon's electrons have moved from its own neighbourhood to oxygen's — carbon has been oxidised, no ions required.
 
 For carbon compounds, a shortcut nearly always suffices: **losing hydrogen or gaining oxygen is oxidation; gaining hydrogen or losing oxygen is reduction.** The shortcut is the same bookkeeping in disguise. A C–H bond leaves the shared electrons sitting close to carbon; a C–O bond hauls them away towards oxygen. Swap an H for an O and carbon's share of electrons falls — an oxidation, without a single formal count.
 
@@ -48,7 +48,7 @@ A nutrition label credits fat with 37 kilojoules per gram and carbohydrate with 
 One carbon, five states of oxidation. Every step down trades hydrogen for oxygen and releases energy; CO₂ is the bottom rung, with nothing left to give.
 :::
 
-A single carbon atom can carry anywhere from four hydrogens (methane, CH₄) to none (CO₂), and each rung between them is one oxidation apart. Height on the ladder is stored energy: electrons shared with hydrogen sit high, electrons captured by oxygen sit low, and every step down is a downhill reaction in chapter 8's sense, releasing the difference.
+A single carbon atom can carry anywhere from four hydrogens (methane, CH₄) to none (CO₂), and each rung between them is one oxidation apart. Height on the ladder is stored energy: electrons shared with hydrogen sit high, electrons captured by oxygen sit low, and every step down is a downhill reaction, releasing the difference.
 
 Food energy follows the ladder. The carbons of a fat are almost all CH₂ units — hydrogen-rich, near the top rung. The carbons of a carbohydrate each already carry an oxygen — one rung down before you start. Burnt to CO₂, a fat carbon simply has further to fall, and 37 against 17 kJ per gram is that extra height, printed on the packet.
 
@@ -64,7 +64,7 @@ The facial flush many East Asians get from a single drink is step two running sl
 
 ## Electron carriers: burning without fire
 
-Chapter 8 said a catalyst changes the route, never the destination. Your cells oxidise glucose to CO₂ and water with exactly the ΔG of an open flame — but along a managed route of dozens of enzyme-run steps, so the energy comes out in usable instalments rather than one hot flash.
+A catalyst changes the route, never the destination — and your cells oxidise glucose to CO₂ and water with exactly the ΔG of an open flame, but along a managed route of dozens of enzyme-run steps, so the energy comes out in usable instalments rather than one hot flash.
 
 The electrons stripped out along the way are not handed straight to oxygen. Most are loaded onto a carrier molecule, **NAD⁺**, which accepts two electrons (with a proton) and becomes **NADH**. Loading electrons reduces NAD⁺ to NADH; unloading them oxidises NADH back to NAD⁺. A substance's electron-poor and electron-rich forms, taken together, are called a **redox couple** — and the NAD⁺/NADH couple is recycled continuously, the way ATP/ADP is. A second carrier, FAD, does the same job for certain steps.
 
@@ -92,7 +92,7 @@ Three previews of later chapters:
 A rusting iron railing is being converted to iron oxide, with each iron atom becoming Fe³⁺. The iron is:
 * oxidised — each atom has lost three electrons to oxygen || Loss of electrons is oxidation, whatever else is going on; the positive charge is the receipt.
 - reduced — it has gained oxygen atoms || Gaining oxygen is a sign of oxidation, not reduction; the electron count is what defines it, and iron's has fallen.
-- neither — rusting is a physical change || The atoms have rearranged into a new compound with new bonds; chapter 3's physical changes leave molecules intact.
+- neither — rusting is a physical change || The atoms have rearranged into a new compound with new bonds; a physical change would have left the molecules intact.
 - both — it loses electrons and gains oxygen at once || Those are two descriptions of the same event, oxidation; the partner that gets reduced is the oxygen.
 :::
 
@@ -115,7 +115,7 @@ When NAD⁺ picks up two electrons from a food molecule and becomes NADH, the NA
 :::{chem-mcq}
 Per gram, fat stores about twice the energy of carbohydrate because its carbons:
 - are heavier || Energy per gram already accounts for weight; the difference lies in the state of the electrons, not the mass.
-- burn faster in the body || Speed is a matter of enzymes and barriers (chapter 8); energy content is set by start and finish, not by rate.
+- burn faster in the body || Speed is a matter of enzymes and barriers; energy content is set by start and finish, not by rate.
 * are more hydrogen-rich, so they sit higher on the oxidation ladder with further to fall to CO₂ || Fat carbons are mostly CH₂; carbohydrate carbons already carry an oxygen each, one rung down, so each gram yields less on the way to CO₂.
 - contain more oxygen || The opposite: carbohydrate carbons carry more oxygen, which is why they start part-way down the ladder.
 :::

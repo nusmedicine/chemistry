@@ -31,11 +31,11 @@ What makes organic chemistry learnable is that a group behaves the same way wher
 The oxygen-carrying groups, each highlighted in a small molecule you have met or can smell.
 :::
 
-The **hydroxyl** group, OH on carbon, is chapter 3's hydrogen-bonding put to work: it grips water, and enough of them can drag even a large molecule into solution. The **ether** is an oxygen between two carbons — no OH, so no proton to give: a quiet link. Diethyl ether, the first surgical anaesthetic, is the one worth knowing by name.
+The **hydroxyl** group, OH on carbon, is hydrogen bonding put to work: it grips water, and enough of them can drag even a large molecule into solution. The **ether** is an oxygen between two carbons — no OH, so no proton to give: a quiet link. Diethyl ether, the first surgical anaesthetic, is the one worth knowing by name.
 
-The C=O pair comes next. A carbonyl at a chain end, with a hydrogen still attached, is an **aldehyde**; buried mid-chain between two carbons it is a **ketone** — acetone, the nail-varnish remover. Both are reactive centres, and chapter 14 works through what they do.
+The C=O pair comes next. A carbonyl at a chain end, with a hydrogen still attached, is an **aldehyde**; buried mid-chain between two carbons it is a **ketone** — acetone, the nail-varnish remover. Both are reactive centres, and their chemistry gets a chapter of its own.
 
-Two combined groups close the set. **Carboxyl** — C=O and OH sharing one carbon — is the acid group of chapter 7's vinegar and lactic acid, and it gives up its OH proton. An **ester** replaces that OH's hydrogen with a carbon: acids and alcohols join to make esters, water can split them again, and their small ones smell of fruit — ethyl acetate is the pear-drop note in nail varnish.
+Two combined groups close the set. **Carboxyl** — C=O and OH sharing one carbon — is the acid group of vinegar and of lactic acid, and it gives up its OH proton. An **ester** replaces that OH's hydrogen with a carbon: acids and alcohols join to make esters, water can split them again, and their small ones smell of fruit — ethyl acetate is the pear-drop note in nail varnish.
 
 ## Nitrogen, sulfur, phosphorus
 
@@ -44,15 +44,15 @@ Two combined groups close the set. **Carboxyl** — C=O and OH sharing one carbo
 The remaining groups: nitrogen's amine and amide, sulfur's thiol, and the phosphate.
 :::
 
-The **amine** is nitrogen with its spare electron pair showing: the base group, which picks up protons the way carboxyl gives them (chapter 13 pairs the two at body pH). Small amines smell of fish — the smell of fish is amines. Join a carbonyl straight to the nitrogen and you have the **amide**: the spare pair is drawn into the C=O, so it is no base at all, but rigid, stable, and hydrogen-bonding — the repeating unit that will hold proteins together in chapter 15.
+The **amine** is nitrogen with its spare electron pair showing: the base group, which picks up protons the way carboxyl gives them. Small amines smell of fish — the smell of fish is amines. Join a carbonyl straight to the nitrogen and you have the **amide**: the spare pair is drawn into the C=O, so it is no base at all, but rigid, stable, and hydrogen-bonding — the repeating unit that holds proteins together.
 
 The **thiol**, SH on carbon, is the sulfur cousin of hydroxyl: a modest group with a strong smell — ethanethiol is the stench deliberately added to LPG so that leaks announce themselves. Two thiols can also bond sulfur-to-sulfur, and Part III uses that bond to staple proteins into shape.
 
-The **phosphate** group — phosphorus in a cage of oxygens — carries negative charge at body pH, and charge is its job: it keeps molecules locked inside cells and makes backbones repel each other. It links the units of DNA, and it is the group ATP transfers when chapter 8's coupling is done chemically.
+The **phosphate** group — phosphorus in a cage of oxygens — carries negative charge at body pH, and charge is its job: it keeps molecules locked inside cells and makes backbones repel each other. It links the units of DNA, and it is the group ATP hands over when energy coupling is done chemically.
 
 ## Water or fat
 
-Groups decide solubility. Hydroxyls, carboxyls, amines, amides and phosphates all hydrogen-bond or carry charge, so they pull a molecule towards water; bare skeleton pulls it towards fat. Glucose, six carbons wearing five hydroxyls and an aldehyde, dissolves in water without limit; hexane, six carbons wearing nothing, floats on it. Molecules carrying both — a long bare tail and a charged head — are chapter 3's soap, rebuilt here group by group.
+Groups decide solubility. Hydroxyls, carboxyls, amines, amides and phosphates all hydrogen-bond or carry charge, so they pull a molecule towards water; bare skeleton pulls it towards fat. Glucose, six carbons wearing five hydroxyls and an aldehyde, dissolves in water without limit; hexane, six carbons wearing nothing, floats on it. Molecules carrying both — a long bare tail and a charged head — are soap, rebuilt here group by group.
 
 ## Reading real structures
 
@@ -63,7 +63,7 @@ Groups decide solubility. Hydroxyls, carboxyls, amines, amides and phosphates al
 :alt: The skeletal structure of aspirin with two highlighted regions: the ester in amber, where the C double bond O continues through an oxygen into the ring, and the carboxyl in blue, where a C double bond O and an OH share one carbon.
 :::
 
-Both contain C=O next to an oxygen; the difference is what that oxygen holds. In the carboxyl (blue) it holds a hydrogen — C=O and OH on one carbon, an acid. In the ester (amber) it holds another carbon, continuing the chain — no proton to give, but a link that water can split. Chapter 15 splits exactly this ester when aspirin is cleared by the body.
+Both contain C=O next to an oxygen; the difference is what that oxygen holds. In the carboxyl (blue) it holds a hydrogen — C=O and OH on one carbon, an acid. In the ester (amber) it holds another carbon, continuing the chain — no proton to give, but a link that water can split. The body splits exactly this ester when it clears aspirin.
 
 A common error is reading any C=O-plus-oxygen as a carboxyl; check what the second oxygen is bonded to before deciding.
 ::::
@@ -76,7 +76,7 @@ Now find the groups yourself. Every click answers — a wrong click names what y
 :::{chem-groupspot} adrenaline
 :::
 
-Adrenaline's nitrogen sits between two carbons but still holds a hydrogen and its spare pair — an amine, and the reason chapter 13 can make adrenaline charged. Alanine below is the first biomolecule of the set: an amino acid, carrying the two groups its name promises on one small skeleton.
+Adrenaline's nitrogen sits between two carbons but still holds a hydrogen and its spare pair — an amine, and the reason adrenaline carries a charge in the body. Alanine below is the first biomolecule of the set: an amino acid, carrying the two groups its name promises on one small skeleton.
 
 :::{chem-groupspot} alanine
 :::
@@ -84,7 +84,7 @@ Adrenaline's nitrogen sits between two carbons but still holds a hydrogen and it
 :::{chem-groupspot} glucose
 :::
 
-Glucose in its open-chain form shows its working parts plainly: one aldehyde at the end, hydroxyls everywhere else. The ring it usually lives in is chapter 14's story, and it is made by exactly these groups reacting with each other.
+Glucose in its open-chain form shows its working parts plainly: one aldehyde at the end, hydroxyls everywhere else. The ring it usually lives in is made by exactly these groups reacting with each other — the carbonyl chapter shows the reaction.
 
 :::{chem-groupspot} aspirin
 :::
@@ -93,7 +93,7 @@ Glucose in its open-chain form shows its working parts plainly: one aldehyde at 
 
 Three previews of later chapters:
 
-- **Groups are how you read a drug.** Chapter 18's structures stop being wallpaper once each cluster announces its behaviour — acid here, base there, ester waiting to be split by the liver.
+- **Groups are how you read a drug.** The structures in chapter 18 stop being wallpaper once each cluster announces its behaviour — acid here, base there, ester waiting to be split by the liver.
 - **The biomolecules are group combinations.** Sugars are hydroxyls plus a carbonyl; amino acids are an amine plus a carboxyl; fats are esters of long chains — chapter 16 builds all of them from this chapter's parts.
 - **Charge at body pH decides where drugs go.** The acid and base groups met here are what chapter 13 titrates against pH 7.4, and absorption and distribution follow.
 

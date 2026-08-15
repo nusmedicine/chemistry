@@ -53,9 +53,17 @@ By the end of the book a student can:
 15. **Condensation and hydrolysis** — esters, amides, phosphoesters/anhydrides; making and breaking biological polymers. *Bridge: peptide bonds, triglycerides, DNA backbone, ATP.*
 
 ### Part III — Bridge to biochemistry and pharmacology
-16. **The biomolecules** — carbohydrates, lipids, amino acids and proteins, nucleotides, viewed as applied functional-group chemistry.
-17. **Molecular recognition** — non-covalent binding, complementarity, affinity; receptor–ligand and enzyme–substrate interactions.
-18. **The chemistry of drugs** — ionisation and pKa in absorption, lipophilicity (logP), the chemistry of phase I/II drug metabolism, prodrugs; worked examples with common drugs (aspirin, paracetamol, penicillin, omeprazole).
+
+Part III is a bridge, not a compressed biochemistry or pharmacology course: it
+teaches the *reading and reasoning skills* med school lectures silently assume,
+never the content those courses will re-teach (pathway maps, enzyme catalogues,
+amino acid tables, cofactor structures). Detailed chapter briefs, with the
+evidence scan behind them, live in [PART3.md](PART3.md) until the part is drafted.
+
+16. **The biomolecules** — reading carbohydrates, lipids, amino acids and proteins, and nucleotides as applied functional-group chemistry: covalent anatomy only, plus the day-one structural vocabulary lectures assume (Haworth rings and α/β, D-sugars and L-amino acids, side-chain classes, fatty-acid shorthand, phospholipid and nucleotide anatomy). Folding, base pairing and membranes are deferred to chapter 18 (two-pass design). *Bridge: glycation/HbA1c, starch vs cellulose, disulfide staples.*
+17. **The chemical moves of metabolism** — the recurring reaction types of central metabolism as reprises of Parts I–II: phosphoryl transfer, the NAD⁺ oxidation ladder, thioester/acyl transfer, imines and transamination, carbonyl-adjacent C–C making and breaking, hydration/isomerisation/decarboxylation. Group-transfer molecules as kinetically stable but thermodynamically activated; the "high-energy bond" misconception corrected; steady state vs equilibrium. No pathway maps, intermediate names or enzyme catalogues. *Bridge: respiration; glycolysis/TCA/β-oxidation lectures landing on prepared ground.*
+18. **Molecular recognition** — the same molecules re-read through non-covalent forces: folding and hydrophobic cores, base pairing, membranes with receptors and channels; binding as forces + shape + handedness; affinity as an equilibrium (Kd), specificity vs affinity; behaviour under changing pH. *Bridge: receptor–ligand and enzyme–substrate interactions, dose–response.*
+19. **The chemistry of drugs** — ionisation read from structure first, then pKa arithmetic in absorption; pH partition and ion trapping taught as approximations with stated limits; lipophilicity (logP); phase I/II metabolism as chapter 17's moves reused; prodrugs; worked examples with common drugs (aspirin, paracetamol, penicillin, omeprazole).
 
 ## 6. Pedagogical requirements
 
@@ -101,8 +109,8 @@ Rules for any future adoption: permissive licence (BSD/MIT/Apache); heavy librar
 
 1. **M1 — Scaffold:** repo structure, `myst.yml` config, TOC stubs for all chapters, build pipeline working, and an interactivity spike — one Svelte custom-element widget rendering correctly in the built site.
 2. **M2 — Part I draft:** chapters 1–8 with objectives, content, worked examples, self-checks.
-3. **M3 — Part II draft:** chapters 9–14.
-4. **M4 — Part III draft:** chapters 15–17.
+3. **M3 — Part II draft:** chapters 10–15.
+4. **M4 — Part III draft:** chapters 16–19.
 5. **M5 — Review pass:** clinical correlates verified, question bank complete, figure polish, external review by colleagues.
 6. **M6 — Publish:** public hosting and student-facing release.
 

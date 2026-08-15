@@ -35,8 +35,19 @@ captures the whole stack recipe for reuse in other projects.
   chapters 16–18 are the remaining stubs.
 - **All three parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
-  Part III's acts are Assembly (16) / Recognition (17) / Drugs (18) with
-  one skip dependency (16 → 18).
+  Part III's acts are Assembly (16) / Transformation (17) / Recognition
+  (18) / Drugs (19), with two skip dependencies (16 → 18, 17 → 19).
+- **Part III was replanned to four chapters in August 2026** after an
+  evidence scan (biochem-education threshold concepts, chemical-logic-of-
+  metabolism literature, pharmacology teaching evidence) and an adversarial
+  review of the old three-chapter outline: metabolism had no home despite
+  ch 4 calling respiration "Part III's centrepiece". New: ch 17 "The
+  chemical moves of metabolism". Ch 16 is a covalent reading course and
+  ch 18 the non-covalent second pass (two-pass design — both user
+  decisions). **[PART3.md](PART3.md) holds the chapter briefs, the do/don't
+  evidence, and pending audit actions; read it before drafting any Part III
+  chapter, and delete it when Part III is done.** The PRD outline carries
+  the condensed version.
 - **The writing law hardened again in the August 2026 style audit**
   (AUDIT.md is retired — every finding is either fixed or codified in
   WRITING.md): punctuation
@@ -59,7 +70,8 @@ captures the whole stack recipe for reuse in other projects.
   "Two particles run the body" = acids + redox). Current Part I order:
   1 atoms · 2 bonding · 3 shape/forces · 4 chemical reactions ·
   5 moles/concentration · 6 equilibrium · **7 reaction energy and rates ·
-  8 acids/bases/buffers** · 9 redox. The book is 18 chapters.
+  8 acids/bases/buffers** · 9 redox. The book is 19 chapters (Part III
+  grew to four in the August 2026 replan — see below).
 - **[LEDGER.md](LEDGER.md) is the defence against recurrence**: every term and
   notation each chapter introduces, with a mandatory pre-commit sweep (rule in
   WRITING.md). Keep it current in the same commit as any chapter change.
@@ -164,7 +176,7 @@ reused tabs restore old slider/form state, which can look like a bug.
   Part I's four acts: Structure / Change / What governs change / Two
   particles run the body. Deferred by explicit decision: per-chapter MCQ
   progress dots on the roadmap; a Novak-style concept web as an end-of-part
-  look-back; a "threads" map of anchoring ideas across all 18 chapters
+  look-back; a "threads" map of anchoring ideas across all 19 chapters
   (revisit once Part II exists).
 - **Bridge paragraphs** (August 2026): every chapter after the first *opens*
   with a 2–3 sentence bridge (before the hook) stating what the previous
@@ -202,16 +214,17 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 16, The biomolecules**, opens Part III — carbohydrates,
-   lipids, amino acids and proteins, nucleotides, read as applied
-   functional-group chemistry. Ch 14–15 planted its hooks: sugar rings
-   and acetal links, glycation/HbA1c, the link-family table, ATP's
-   anhydrides. Part III may finally teach the deferred medical material
-   (the scaffold-before-medicine rule loosens here — check WRITING.md's
-   examples policy for what still holds). Write to the current standard:
-   `{chem-bridge}` opener, "Where this leads" close (2–4 bullets), five
-   transfer MCQs, figure script `ch16_*.py`, `/prose-sweep` pass, ledger
-   sweep.
+1. **Chapter 16, The biomolecules**, opens Part III. Its brief is in
+   PART3.md: a covalent *reading course* (day-one structural vocabulary,
+   families decomposed into Part II groups and links), strictly excluding
+   folding/pairing/membranes (ch 18's material) and target-course facts.
+   Ch 14–15 planted its hooks: sugar rings and acetal links,
+   glycation/HbA1c, the link-family table. Part III may finally teach the
+   deferred medical material (the scaffold-before-medicine rule loosens
+   here — check WRITING.md's examples policy for what still holds). Write
+   to the current standard: `{chem-bridge}` opener, "Where this leads"
+   close (2–4 bullets), five transfer MCQs, figure script `ch16_*.py`,
+   `/prose-sweep` pass, ledger sweep (large vocabulary batch — sweep hard).
 2. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets

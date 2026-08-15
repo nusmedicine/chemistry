@@ -7,7 +7,7 @@ This book takes you from minimal chemistry background (roughly O-level) to the w
 ## How to use this book
 
 - Work through the parts in order — later chapters build strictly on earlier ones.
-- Each chapter opens with a clinical hook and learning objectives, and ends with *Where this leads* and self-check questions.
+- Each chapter opens with a short bridge from the previous one and its learning objectives, and ends with *Where this leads* and self-check questions.
 - If you have A-level or H2 chemistry, skim Part I and slow down from Part II.
 
 ## The three parts

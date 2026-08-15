@@ -22,24 +22,24 @@ pass the checklist at the bottom before it is committed.
 
 ## Structure
 
-- Open every chapter with a **brief factual hook** — a striking fact or number, not
-  a narrative patient vignette ("your arterial pH moves by less than 0.05 all day;
-  this chapter is about the chemistry that pins it there"). Sections likewise start
-  concrete: a lab value, a drug, a number. Never open with a definition of the
-  field or a survey of what the chapter will cover.
-- Chapters after the first **open with the bridge**, written inside the
-  `{chem-bridge}` directive: the argument names what is being recapped
-  ("chapter 3", "chapters 6 and 7", "Part I") and renders as a small
-  "From …" kicker; the body is a two-or-three-sentence plain-text recap
-  (no MyST markup) that states what was established and points it at this
-  chapter's question. Because the kicker carries the attribution, the prose
-  refers to concepts by name and never opens with "Chapter N…". The hook
-  follows as the first full-voice paragraph and lands the concrete opening
-  fact; write the bridge so its last sentence sets up the hook's first. No
-  tour-guide narration ("Now that we have covered…") — the subject is the
-  chemistry, never the reader or the book — and "This chapter…" as the
-  subject of the bridge's final sentence is a pattern to break, not a
-  default.
+- **Chapters open with the bridge alone — no scene-setting hook paragraph.**
+  The opening is a recap plus a link (next bullet), and the learning
+  objectives follow directly. Striking facts belong inside the sections that
+  teach them, where their detail is controlled; a fact placed before the
+  objectives inflates into a distractor. Sections still start concrete — a
+  number, a substance, a measurement — never with a definition of the field
+  or a survey of coverage. The book's first chapter, having nothing to
+  recap, opens directly with a concrete fact.
+- The bridge is written inside the `{chem-bridge}` directive: the argument
+  names what is being recapped ("chapter 3", "chapters 6 and 7", "Part I")
+  and renders as a small "From …" kicker; the body is a two-or-three-
+  sentence plain-text recap (no MyST markup) of what the previous chapter
+  established, **ending in a plain link that names this chapter's subject**
+  ("…and the most reactive centre among them is the carbonyl. Its reactions
+  are the subject of this chapter."). Because the kicker carries the
+  attribution, the prose refers to concepts by name and never opens with
+  "Chapter N…". No tour-guide narration ("Now that we have covered…") — the
+  subject is the chemistry, never the reader or the book.
 - **Chapter numbers live in exactly two places**: the bridge (kicker or
   prose), and the "Where this leads" pointers. Everywhere else, refer to concepts by name — "dispersion
   forces add up", never "chapter 3's dispersion forces add up". A term defined
@@ -212,9 +212,9 @@ cross-reference ("as chapter 2 described").
   If the sentence works with "is" or "because", write it that way.
 - Applause lines: "That is the whole X", "That settles the Y", verbless
   fragments dropped as punchlines, chiasmus flourishes ("amines smell of
-  fish — the smell of fish is amines"). An ending that returns to the
-  chapter's opening hook is allowed in at most a third of chapters, and only
-  where the return adds information the opening could not carry.
+  fish — the smell of fish is amines"). An ending that returns to an
+  example from early in the chapter is allowed in at most a third of
+  chapters, and only where the return adds information.
 - The numeral-fragment template in captions and openers ("One skeleton, four
   substances."; "Two consequences follow.") — each shape at most once per
   chapter, never as the default caption voice.
@@ -262,9 +262,10 @@ chemical reaction is".
 9. Punctuation-density count on the diff: semicolons above ~1 per 300 words or
    em-dashes above ~1 per page (MCQ feedback included) mean a rewrite pass,
    not a trim.
-10. Furniture check: the bridge flows into the hook; the closing list is 2–4
-    varied bullets directly under "Where this leads" with no lead-in sentence;
-    no retired formulas ("Three previews of later chapters:", "A common error
-    is…" as the every-time opener).
+10. Furniture check: the bridge recaps and ends in a link to the chapter's
+    subject, with objectives directly after (no hook paragraph between); the
+    closing list is 2–4 varied bullets directly under "Where this leads" with
+    no lead-in sentence; no retired formulas ("Three previews of later
+    chapters:", "A common error is…" as the every-time opener).
 
 The `/prose-sweep` skill automates the greps and counts for steps 2, 9, and 10.

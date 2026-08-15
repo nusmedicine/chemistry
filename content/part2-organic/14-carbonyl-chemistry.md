@@ -1,10 +1,8 @@
 # Reactions of the carbonyl group
 
 :::{chem-bridge} chapter 13
-Charge at body pH sorted the proton-passing groups: carboxyls negative, amines positive. The carbonyl took no part — it neither donates protons nor collects them. Its chemistry is of a different kind, and it happens at its carbon.
+Charge at body pH sorted the proton-passing groups: carboxyls negative, amines positive. Groups can also react with one another — bonds forming and breaking, not protons changing hands — and the most reactive centre among them is the carbonyl. Its reactions are the subject of this chapter.
 :::
-
-Dissolve formaldehyde, the simplest aldehyde, in water and measure what is present: more than 99.9% of it is no longer formaldehyde. Each molecule has added a water across its C=O and become CH₂(OH)₂. None of the other functional groups reacts with plain water at all. The difference sits in the C=O bond itself.
 
 ## Learning objectives
 
@@ -39,7 +37,7 @@ The reaction they all perform is **nucleophilic addition**, and it always has th
 
 Nothing has left the molecule: the newcomer added *across* the double bond. And the reaction is reversible — the newcomer can detach and the C=O re-form.
 
-Water's own addition gives the **hydrate**, the CH₂(OH)₂ of the opening measurement. Hydrates lead nowhere in biology, but they show the pattern at its barest, and the attackers that matter follow it step for step.
+Water's own addition gives the **hydrate**. Dissolve formaldehyde, the simplest aldehyde, in water, and more than 99.9% of it adds a water across its C=O to become CH₂(OH)₂ — no other functional group reacts with plain water at all. Hydrates lead nowhere in biology, but they show the pattern at its barest, and the attackers that matter follow it step for step.
 
 ## One reaction, three products
 

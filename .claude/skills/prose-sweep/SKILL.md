@@ -40,10 +40,11 @@ words, em-dashes at 5–10× budget, 53% of MCQ feedback strings semicolonised.
 
 - **Bridge**: opens the chapter inside a `{chem-bridge}` directive — kicker
   argument names the source ("chapter 3", "chapters 6 and 7"), body is 2–3
-  sentences of plain text (no MyST markup) that flow into the hook (last
-  bridge sentence sets up the hook's first). The prose never opens with
-  "Chapter N" (the kicker carries the attribution); "This chapter…" as the
-  final sentence's subject is a pattern to break.
+  sentences of plain text (no MyST markup): a recap of the previous chapter
+  ending in a plain link that names this chapter's subject. Learning
+  objectives follow directly — **no separate hook paragraph** (opening facts
+  live inside sections). The prose never opens with "Chapter N" (the kicker
+  carries the attribution).
 - **Closing list**: heading is exactly `## Where this leads`, bullets 2–4,
   bold labels varied in shape (not all "X is Y"), **no lead-in sentence**.
   Retired verbatim: "Three previews of later chapters:".

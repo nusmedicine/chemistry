@@ -37,7 +37,7 @@ A group behaves the same way wherever it sits. A carboxyl donates its proton whe
 | amine | N with its lone pair showing | the base: collects protons |
 | amide | N beside an intact C=O | no base, but a rigid, stable link |
 | thiol | SH on carbon | can pair sulfur-to-sulfur |
-| phosphate | P in a cage of oxygens | charged at body pH, and links backbones |
+| phosphate | P in a cage of oxygens | charged at body pH, and links chains |
 
 ## The oxygen groups
 
@@ -63,7 +63,7 @@ Nitrogen bonded into a skeleton with its lone pair showing is an **amine**: the 
 
 An SH in place of the OH makes a **thiol**, hydroxyl's sulfur cousin, a modest group with a strong smell. Ethanethiol is the stench deliberately added to LPG so that a leak can be smelt at once. Two thiols can also bond sulfur-to-sulfur, and The molecular-recognition chapter uses that bond to staple proteins into shape.
 
-Phosphorus in a cage of oxygens is the **phosphate** group. It is negatively charged at body pH, and the charge does the work: it keeps molecules locked inside cells and makes backbones repel each other. Phosphate links the units of DNA, and it is the group transferred from ATP when energy coupling is done chemically.
+Phosphorus in a cage of oxygens is the **phosphate** group. It is negatively charged at body pH, and the charge does the work: it keeps molecules locked inside cells and makes the long chains it links repel each other. Phosphate links the units of DNA, and it is the group transferred from ATP when energy coupling is done chemically.
 
 ## Water or fat
 
@@ -150,9 +150,9 @@ Amides and amines both contain nitrogen, yet only the amine behaves as a base, b
 :::
 
 :::{chem-mcq}
-DNA's backbone units and ATP's transferred group are both:
+DNA's linking units and ATP's transferred group are both:
 * phosphates, charged at body pH and built to link || Phosphate's charge and its linking role are why it appears in both information storage and energy transfer.
-- carboxyls, the proton-donating acid groups || The acid group belongs to vinegar and fatty acids, not DNA's backbone.
-- thiols, the sulfur-to-sulfur pairing groups || Sulfur staples proteins, and it has no place in DNA's backbone.
-- esters formed from glucose's hydroxyls || Sugars are in DNA's backbone, but phosphate is the group doing the linking.
+- carboxyls, the proton-donating acid groups || The acid group belongs to vinegar and fatty acids, not DNA's chain.
+- thiols, the sulfur-to-sulfur pairing groups || Sulfur staples proteins, and it has no place in DNA's chain.
+- esters formed from glucose's hydroxyls || Sugars are in DNA's chain, but phosphate is the group doing the linking.
 :::

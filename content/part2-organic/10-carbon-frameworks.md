@@ -37,7 +37,7 @@ Carbon chemistry is called **organic** chemistry, a name left over from the beli
 
 ## The shorthand: skeletal formulas
 
-Ethanol has nine atoms, and drawn in full, six of the nine are hydrogens. Structures the size of glucose or aspirin are unreadable that way, so chemists strip the drawing down in two steps.
+Ethanol has nine atoms, and drawn in full, six of the nine are hydrogens. Structures the size of glucose or aspirin are unreadable that way, so chemists strip the drawing down in two steps: first to a **condensed formula** such as CH₃CH₂OH, which lists the atoms in order without drawing bonds, then to the skeletal drawing.
 
 :::{figure} figures/skeletal-convention.svg
 :alt: Ethanol drawn three ways. First with every atom and bond shown, including all six hydrogens. Second condensed to the formula CH3CH2OH. Third as a skeletal drawing: a bent line whose two ends are carbons, joined to the letters OH.
@@ -50,7 +50,7 @@ The **skeletal formula** has three rules:
 - hydrogens on carbon are not drawn, and each carbon has however many it needs to reach four bonds
 - every other atom (O, N, and their hydrogens) is written out with its letter.
 
-The drawings are sparse because most of a biological molecule is carbon and hydrogen, and the rules make exactly those atoms silent. What remains visible is the frame and the parts that react.
+The drawings are sparse because most of a biological molecule is carbon and hydrogen, and the rules make exactly those atoms silent. What remains visible is the frame and the parts that react. The count of each element behind a drawing, written C₃H₆O₃, is the **molecular formula**, and reading one off a skeletal drawing is the skill the two worked examples practise.
 
 ::::{note} Worked example: reading lactic acid
 **Lactic acid, last met in sprinting muscle, has the skeletal drawing below. What is its molecular formula?**

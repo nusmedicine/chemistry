@@ -56,7 +56,7 @@ Between amino acids that amide has its own name. An amino acid contains both par
 Glycine and alanine condensing. The amide between them is a peptide bond. Both molecules are drawn uncharged here, though at body pH each is a zwitterion.
 :::
 
-The product is longer but still ends in a free amine at one end and a free carboxyl at the other. A third amino acid can condense onto either end, then a fourth, and the chain has no chemical stopping point. A protein is this link repeated. Each of haemoglobin's four chains is about 140 amino acids long.
+The product is longer but still ends in a free amine at one end and a free carboxyl at the other. A third amino acid can condense onto either end, then a fourth, and the chain has no chemical stopping point. A protein is this link repeated. Each of the four chains of haemoglobin, the oxygen-carrying protein of red blood cells, is about 140 amino acids long.
 
 ## Phosphate's links
 
@@ -67,7 +67,7 @@ A phosphate group condenses with a hydroxyl the way a carboxyl does: OH meets OH
 A hydroxyl condensing with a phosphate. The bridging oxygen makes the link a phosphoester.
 :::
 
-Two phosphates can also condense with each other, acid joining acid with no alcohol involved. A link made from two acids is an **anhydride**: the name means "without water", after the molecule removed in forming it.
+Two phosphates can also condense with each other, acid joining acid with no alcohol involved. A link made from two acids is an **anhydride** (a **phosphoanhydride**, in full, when both are phosphates): the name means "without water", after the molecule removed in forming it.
 
 :::{figure} figures/anhydride-scheme.svg
 :alt: Reaction scheme. Two separate phosphate groups condense into one molecule with a phosphate-to-phosphate bridge, plus water.
@@ -88,7 +88,7 @@ The phosphoester builds backbones. In DNA, each phosphate forms ester links to t
 ## Reading the links in a molecule
 
 ::::{note} Worked example: a sweetener's links
-**Aspartame, the sweetener in many diet soft drinks, is two amino acids joined by a peptide bond, with a methyl group condensed onto the free carboxyl as an ester. What is left of it after digestion?**
+**Aspartame, the sweetener in many diet soft drinks, is two amino acids joined by a peptide bond, with a methyl group (a one-carbon CH₃) condensed onto the free carboxyl as an ester. What is left of it after digestion?**
 
 Count the links water can split: one amide, one ester. The gut hydrolyses both, leaving two free amino acids and a little methanol. The amino acids are absorbed alongside those from the meal's protein, and the sweetness, which belonged to the intact molecule, is gone after the first cut.
 

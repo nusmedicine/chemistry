@@ -49,7 +49,7 @@ Spearmint leaves and caraway seeds owe their smells to the same molecule, carvon
 
 Your two hands have the same parts, connected the same way, and no rotation will ever turn one into the other. Objects like that are **chiral**: different from their mirror image.
 
-A carbon becomes a **chiral centre** when its four attachments are all different. Swap any two and you get the mirror arrangement, and with four different neighbours no rotation can undo the swap. The two resulting molecules are **enantiomers**: a mirror-image pair with the same formula, the same connections, the same groups, and no way to superimpose one on the other.
+A carbon becomes a **chiral centre** when its four attachments are all different. Swap any two and you get the mirror arrangement, and with four different neighbours no rotation can undo the swap. The two resulting molecules are **enantiomers**: a mirror-image pair with the same formula, the same connections, the same groups, and no way to **superimpose** one on the other, to lay one over the other so that every atom coincides.
 
 ::::{note} Worked example: finding the chiral centre
 **Lactic acid, CH₃–CH(OH)–COOH, appeared in the carbon-frameworks worked example. Which of its three carbons is a chiral centre?**
@@ -77,18 +77,18 @@ A flat drawing can only assert the difference; rotating the real shapes shows it
 
 However the pair is turned, that highlighted mismatch survives. It cannot be rotated away, and that is what chirality means.
 
-Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**, while biology mostly keeps an older pair, **D** and **L**. Both are assigned by rules that need not be worked through to read the result. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your ribosomes use are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
+Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**, while biology mostly keeps an older pair, **D** and **L**. Both are assigned by rules that need not be worked through to read the result. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your cells build proteins from are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
 
 ## One-handed biology
 
-How does an enzyme "see" handedness? By touch, at several places at once. An enzyme's surface holds a fixed arrangement of **contact points**: a patch that attracts a COO⁻ here, one that holds an NH₃⁺ there, a nook that fits a CH₃ beside them. A molecule binds by landing its groups on their matching points simultaneously.
+How does an enzyme "see" handedness? By touch, at several places at once. An enzyme's surface holds a fixed arrangement of **contact points**: a patch that attracts a COO⁻ (a carboxyl that has given up its proton) here, one that holds an NH₃⁺ (an amine that has taken one) there, a nook that fits a CH₃ beside them. A molecule binds by landing its groups on their matching points simultaneously.
 
 :::{figure} figures/three-point.svg
 :alt: Two panels. In each, an enzyme surface carries three coloured sites: one that binds COO minus, one that binds NH3 plus, one that holds CH3. Above the surface floats alanine, drawn as a central carbon with three groups facing the surface and one pointing away. Left panel, L-alanine: each group sits over its matching site, with three dashed contact lines. Right panel, D-alanine in its best orientation: the COO minus and NH3 plus land on their sites, but the third site is faced by the H, marked with a cross, while the CH3 points away from the surface.
 Three-point contact. L-alanine lands all three groups on their sites at once. Turn D-alanine however you like: at best two groups reach their sites, and the third site faces the wrong group.
 :::
 
-Three simultaneous contacts are what make the surface handed. One or two contact points cannot tell left from right, since the mirror form could always rotate to satisfy them, but with three only one enantiomer can complete the set. Enzymes and receptors make at least that many contacts with anything they bind, so they treat enantiomers as different molecules. The carvone pair smells different for the same reason: the receptors in your nose are chiral surfaces, and the two mirror forms make different contacts.
+Three simultaneous contacts are what make the surface handed. One or two contact points cannot tell left from right, since the mirror form could always rotate to satisfy them, but with three only one enantiomer can complete the set. Enzymes, and the **receptors** on cell surfaces that bind a molecule and respond to it, make at least that many contacts with anything they bind, so they treat enantiomers as different molecules. The carvone pair smells different for the same reason: the receptors in your nose are chiral surfaces, and the two mirror forms make different contacts.
 
 It is also why pharmacology cares. Half of all drugs are chiral, and the two forms can behave as differently as two unrelated compounds: one binds the target, and the other may do nothing, or something else entirely.
 

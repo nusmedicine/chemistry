@@ -68,7 +68,7 @@ The **acetal** is the hemiacetal's sealed form: a second alcohol replaces the OH
 The second step. The hemiacetal's OH is replaced by another alcohol, leaving the central carbon with two O–C links, an acetal, and releasing water.
 :::
 
-Unlike the hemiacetal, an acetal does not reopen in water on its own, and splitting it needs acid or an enzyme. Acetals are the links that join sugars to each other: lactose, milk's sugar, is two rings connected through one, and digesting it means an enzyme splitting that link (the enzyme most adults in Singapore stop making, which is what lactose intolerance is).
+Unlike the hemiacetal, an acetal does not reopen in water on its own, and splitting it needs acid or an enzyme. Acetals are the links that join sugars to each other: lactose, milk's sugar, is two rings connected through one, and digesting it means an enzyme splitting that link (**lactase**, the enzyme most adults in Singapore stop making, which is what lactose intolerance is).
 
 ::::{note} Worked example: reading a ring
 **A six-membered ring in a biomolecule contains one oxygen, and the carbon beside that oxygen bears an OH. What is that corner?**
@@ -80,7 +80,7 @@ The misreading is to file the two oxygens under their separate names, an ether i
 
 ## Glucose's ring is a hemiacetal
 
-Open-chain glucose carries both halves of the reaction in one molecule: an aldehyde at C1 and a hydroxyl on C5, four bonds down the chain. A tethered nucleophile needs no lucky meeting of two molecules, so the balance that disfavoured free hemiacetals reverses, and the chain closes into a six-cornered ring of five carbons plus the old hydroxyl oxygen.
+Open-chain glucose carries both halves of the reaction in one molecule: an aldehyde at C1 (carbons are numbered from the aldehyde end) and a hydroxyl on C5, four bonds down the chain. A tethered nucleophile needs no lucky meeting of two molecules, so the balance that disfavoured free hemiacetals reverses, and the chain closes into a six-cornered ring of five carbons plus the old hydroxyl oxygen.
 
 :::{figure} figures/glucose-ring.svg
 :alt: Two skeletal structures of glucose without stereochemistry. Left, the open chain with the aldehyde carbon highlighted in blue and the C5 hydroxyl oxygen highlighted in amber. Right, the six-membered ring, in which the amber oxygen has become the ring oxygen bridging to the blue carbon, which now also bears an OH.

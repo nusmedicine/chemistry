@@ -117,10 +117,10 @@ condensed formulas (CH₃CH₂OH).
 ## Chapter 11 — Functional groups
 
 Terms: functional group, hydroxyl, ether, carbonyl as aldehyde vs ketone,
-carboxyl, ester, amine (fish smell; lone pair), amide (no base;
+carboxyl, ester, alcohol (as a class: any molecule whose working group is a hydroxyl on carbon), amine (fish smell; lone pair), amide (no base;
 rigid, protein unit), thiol, sulfur–sulfur pairing (named, not yet
 "disulfide"), phosphate (charged at body pH), "same group, same
-behaviour".
+behaviour", amino acid (first defined here: an amine and a carboxyl on one skeleton), protein (named as the amide-linked chain; defined by structure in ch 15).
 Notation: group highlighting in figures; SH; the P-in-oxygens phosphate
 drawing.
 
@@ -128,12 +128,12 @@ drawing.
 
 Terms: isomer, structural isomer, cis, trans, trans fat, partial
 hydrogenation (named), chiral/chirality, chiral centre, enantiomer,
-superimpose, D/L and R/S (read as fixed labels; assignment rules out of
+superimpose (lay one over the other so every atom coincides), receptor (a cell-surface protein that binds a molecule and responds; glossed here, developed in ch 18), D/L and R/S (read as fixed labels; assignment rules out of
 scope), three-point contact (an enzyme surface touching three groups at
 once; only one enantiomer completes the set), single-enantiomer drug
 (named in pointer).
 Notation: wedge (bond towards the viewer) and dash (bond behind the
-page).
+page); COO⁻ and NH₃⁺ glossed in passing (ch 13 develops them).
 
 ## Chapter 13 — Carboxylic acids, amines, and ionisation
 

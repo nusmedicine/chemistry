@@ -1,8 +1,8 @@
 # Carbon frameworks
 
-Part I used carbon's compounds at every step — methane, glucose, ethanol — without asking why carbon is always the element at the centre. Chapter 2 gave carbon its four bonds and chapter 3 arranged them into a tetrahedron. This chapter is about what four bonds can build, and about the shorthand chemists use to draw the results.
+Part I used carbon's compounds at every step — methane, glucose, ethanol — without asking why carbon is always the element at the centre. Chapter 2 gave carbon its four bonds and chapter 3 arranged them into a tetrahedron. The question now is what four bonds can build, and how chemists draw the results.
 
-Chemists have catalogued more than two hundred million compounds, and most of them are carbon compounds — more than those of all other elements put together. Nearly every molecule in your body larger than water is on that list. One element carries almost the whole of biology, and the reason is a single feature: carbon forms four strong bonds, to itself as readily as to anything else.
+Chemists have catalogued more than two hundred million compounds, and most of them are carbon compounds — more than those of all other elements put together. Nearly every molecule in your body larger than water is on that list. The reason is a single property: carbon forms four strong bonds, to itself as readily as to anything else.
 
 ## Learning objectives
 
@@ -15,7 +15,7 @@ By the end of this chapter you can:
 
 ## Four bonds
 
-An oxygen atom makes two bonds and is full. Hydrogen makes one; nitrogen three. Carbon makes four — and each of the four can go to another carbon, which brings four of its own.
+An oxygen atom makes two bonds and is full; hydrogen makes one, nitrogen three. Carbon makes four, and each of the four can go to another carbon, which brings four of its own.
 
 :::{figure} figures/carbon-connectors.svg
 :alt: Four atoms drawn with their bonding stubs: hydrogen with one bond, oxygen with two, nitrogen with three, and carbon with four pointing in four directions.
@@ -38,7 +38,7 @@ Ethanol three ways. The skeletal drawing keeps only the bonds: line ends and cor
 The **skeletal formula** has three rules:
 
 - every corner and every end of the line is a carbon atom;
-- hydrogens on carbon are not drawn — each carbon carries however many it needs to reach four bonds;
+- hydrogens on carbon are not drawn — each carbon has however many it needs to reach four bonds;
 - every other atom (O, N, and their hydrogens) is written out with its letter.
 
 The drawings are sparse because most of a biological molecule is carbon and hydrogen, and the rules make exactly those atoms silent. What remains visible is the frame and the parts that react.
@@ -52,7 +52,7 @@ The drawings are sparse because most of a biological molecule is carbon and hydr
 
 Count the carbons: one chain end, one corner, and the carbon of the C=O — three. Now fill each to four bonds: the end carbon has one drawn bond, so it carries three hydrogens; the corner has three drawn bonds (two chain bonds and the OH), so it carries one; the C=O carbon has all four bonds drawn. With the two OH hydrogens, the total is C₃H₆O₃.
 
-A common error is missing the single hydrogen on a corner that already shows three bonds — a corner is only hydrogen-free when four bonds are drawn.
+Easily missed: the single hydrogen on a corner that already shows three bonds. A corner is only hydrogen-free when four drawn bonds account for it.
 ::::
 
 ## Chains, branches and rings
@@ -64,9 +64,21 @@ The fats in food store their carbons as straight chains, mostly sixteen or eight
 Six carbons three ways: an open chain, a closed ring, and the benzene ring, whose alternating-bond drawing stands for electrons shared evenly around all six carbons.
 :::
 
-A chain can branch wherever a carbon spends more than two bonds on other carbons, and it can close into a ring; rings of five or six dominate in biology because those close without straining the tetrahedral bond angle.
+A chain can branch wherever a carbon uses more than two of its bonds on other carbons, and it can close into a ring; rings of five or six dominate in biology because those close without straining the tetrahedral bond angle.
 
-The third structure above is a special case worth knowing on sight. **Benzene** is a ring of six carbons that share their fourth bonds evenly around the loop — drawn either as alternating double bonds or as a hexagon with a circle inside. The sharing makes the ring flat, rigid and unusually stable, so it travels through chemistry as a single unit. Paracetamol, aspirin, penicillin and adrenaline all carry one; read the hexagon as one piece and drug structures begin to open up.
+The third structure above follows rules of its own. **Benzene** is a ring of six carbons that share their fourth bonds evenly around the loop — drawn either as alternating double bonds or as a hexagon with a circle inside. The sharing makes the ring flat, rigid and unusually stable, so it passes through reactions as a single unit. Paracetamol, aspirin, penicillin and adrenaline all contain one. Read the hexagon as one piece and a drug structure shrinks to a few readable parts.
+
+::::{note} Worked example: paracetamol
+**The structure printed on a paracetamol data sheet is below. How many carbons, and what is the molecular formula?**
+
+:::{figure} figures/paracetamol.svg
+:alt: The skeletal structure of paracetamol: a benzene ring with an OH at one corner and, at the opposite corner, an N H group joined to a C double bond O carrying a CH3.
+:::
+
+The hexagon contributes six carbons; the C=O and the chain-end carbon make eight in all. Each unmarked corner of the ring carries one hydrogen (its three ring bonds leave room for exactly one) — four such corners here. Add the three hydrogens on the chain-end carbon, one on the nitrogen, one on the OH: C₈H₉NO₂.
+
+The ring corners are the trap: they get one hydrogen each, not two, because inside a benzene ring each carbon already uses three bonds on the ring itself.
+::::
 
 ## Rotation, rigidity, and the fats on the label
 
@@ -79,29 +91,13 @@ The difference is rigidity. Every single bond in a chain rotates freely, so a sa
 The same chain with and without a double bond. Kinked chains cannot lie flat against their neighbours, so the attractions between them stay weak.
 :::
 
-This is the chemistry behind two words on every nutrition label. A **saturated** fat has no double bonds — its chains carry the full count of hydrogens and pack closely, so it is solid like butter. An **unsaturated** fat has one or more C=C kinks; its chains pack badly, the dispersion forces stay weak, and it pours. Part III returns to these chains when they become cell membranes.
+This is the chemistry behind two words on every nutrition label. A **saturated** fat has no double bonds — its chains hold the full count of hydrogens and pack closely, so it is solid like butter. An **unsaturated** fat has one or more C=C kinks; its chains pack badly, the dispersion forces stay weak, and it pours. Part III returns to these chains when they become cell membranes.
 
-## Reading a real structure
-
-::::{note} Worked example: paracetamol
-**The structure printed on a paracetamol data sheet is below. How many carbons, and what is the molecular formula?**
-
-:::{figure} figures/paracetamol.svg
-:alt: The skeletal structure of paracetamol: a benzene ring with an OH at one corner and, at the opposite corner, an N H group joined to a C double bond O carrying a CH3.
-:::
-
-The hexagon contributes six carbons; the C=O and the chain-end carbon make eight in all. Each unmarked corner of the ring carries one hydrogen (its three ring bonds leave room for exactly one) — four such corners here. Add the three hydrogens on the chain-end carbon, one on the nitrogen, one on the OH: C₈H₉NO₂.
-
-A common error is giving the ring corners two hydrogens each, as if they were chain corners; inside a benzene ring, each carbon already spends three bonds on the ring itself.
-::::
-
-## Why this matters for medicine
-
-Three previews of later chapters:
+## Where this leads
 
 - **Drug structures are now readable.** Every structure in chapter 18 — and on every data sheet you will ever see — is a skeletal drawing built from this chapter's rules.
-- **Membrane and fat chemistry is chain chemistry.** Saturated against unsaturated is a statement about double-bond kinks; Part III turns chain packing into cell membranes and cholesterol.
-- **Biomolecules are decorated skeletons.** The carbohydrates, fats and proteins of chapter 16 are carbon frameworks carrying small reactive groups — the subject of the next chapter.
+- **Membranes and fats.** Saturated against unsaturated is a statement about double-bond kinks; Part III turns chain packing into cell membranes and cholesterol.
+- **Decorated skeletons.** The carbohydrates, fats and proteins of chapter 16 are carbon frameworks bearing small reactive groups — the subject of the next chapter.
 
 ## Check your understanding
 
@@ -113,7 +109,7 @@ Carbon builds the skeleton of nearly every biological molecule because it:
 - is the most abundant element in the body || Oxygen outweighs it in the body; abundance is not the reason.
 * makes four strong bonds, including to other carbons, so structures can extend without limit || Four connections that include carbon-to-carbon links are what allow chains, branches and rings of any size.
 - forms the strongest bonds of any element || Some bonds are stronger; it is the number of carbon's bonds and their carbon-to-carbon option that matter.
-- is lighter than nitrogen and oxygen || The masses are close, and weight is beside the point — neither neighbour can chain to itself the way carbon does.
+- is lighter than nitrogen and oxygen || The masses are close, and neither neighbour can chain to itself the way carbon does.
 :::
 
 :::{chem-mcq}
@@ -134,9 +130,9 @@ A zigzag line with five corners and ends in total, and no letters anywhere, is t
 
 :::{chem-mcq}
 Butter is solid and cooking oil liquid at the same room temperature because the oil's chains:
-- are much longer || The chain lengths are similar; length is not the difference.
+- are much longer || The chain lengths are similar — the kinks are what differ.
 * carry double bonds whose rigid kinks stop the chains packing closely || Kinked chains cannot lie flat against their neighbours, so the dispersion forces between them stay weak and the fat stays liquid.
-- are polar and repel each other || Both are almost entirely nonpolar hydrocarbon; polarity is not the difference.
+- are polar and repel each other || Both are almost entirely nonpolar hydrocarbon; neither attracts water nor repels its own kind.
 - contain no hydrogen || Unsaturated chains still carry plenty of hydrogen — just two fewer per double bond.
 :::
 

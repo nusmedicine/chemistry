@@ -124,9 +124,9 @@ Lasting is a question of rate, not of equilibrium. An amide in neutral water tak
 
 :::{chem-mcq}
 One of glycerol's hydroxyls condenses with a fatty acid's carboxyl. The link formed is:
-* an ester || Carboxyl plus hydroxyl gives an ester, in a fat just as in ethyl acetate.
 - an amide || An amide needs an amine's nitrogen, and neither partner here has one.
 - an acetal || An acetal joins a carbonyl to two O–C links. It is the sugar link, not the fat link.
+* an ester || Carboxyl plus hydroxyl gives an ester, in a fat just as in ethyl acetate.
 - an anhydride || An anhydride joins two acids to each other, and here only one partner is an acid.
 :::
 
@@ -140,8 +140,8 @@ A peptide bond sits in water with no enzyme present. Given unlimited time, equil
 
 :::{chem-mcq}
 Proteins survive for years in the cell's watery interior because:
-* uncatalysed hydrolysis is extremely slow || Equilibrium favours splitting, but the activation energy keeps the rate near zero until an enzyme intervenes.
 - equilibrium favours the intact chain || Equilibrium favours the pieces. The chain is preserved by slowness, not by the balance.
+* uncatalysed hydrolysis is extremely slow || Equilibrium favours splitting, but the activation energy keeps the rate near zero until an enzyme intervenes.
 - water cannot reach the peptide bonds || Folding buries some bonds, but unfolded chains survive in water as well.
 - ATP re-forms each bond as it breaks || Cells do not maintain proteins bond by bond. The bonds simply almost never break.
 :::
@@ -156,8 +156,8 @@ When ATP becomes ADP, the link hydrolysed is:
 
 :::{chem-mcq}
 An enzyme hydrolyses the amide link in paracetamol. The two fragments now end in:
-* a carboxyl and an amine || Hydrolysis gives back the groups condensation joined: the acid on one fragment, the amine on the other.
 - a hydroxyl and an amine || A hydroxyl returns when an ester splits. An amide's carbon keeps its C=O and becomes a carboxyl.
 - two separate carboxyls || Only one fragment keeps the C=O carbon. The other fragment takes the nitrogen.
 - a carboxyl and an amide || The amide was the link itself, so after the split no amide remains.
+* a carboxyl and an amine || Hydrolysis gives back the groups condensation joined: the acid on one fragment, the amine on the other.
 :::

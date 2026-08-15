@@ -109,24 +109,24 @@ Aspirin's carboxyl has pKa 3.5. In blood at pH 7.4, aspirin is mostly:
 
 :::{chem-mcq}
 Adrenaline's amine has pKa 8.7. At blood pH, most adrenaline molecules are:
-* protonated, carrying a positive charge || Blood pH is 1.3 units below the pKa, so the protonated form outnumbers the neutral one about 20 to 1.
 - deprotonated and negative || An amine gains or lacks a proton; neither state is negative.
+* protonated, carrying a positive charge || Blood pH is 1.3 units below the pKa, so the protonated form outnumbers the neutral one about 20 to 1.
 - neutral, since adrenaline is not an acid || Bases ionise too — by collecting protons rather than donating them.
 - unable to ionise at any pH || The amine's spare pair takes a proton readily; only the amide lacks that option.
 :::
 
 :::{chem-mcq}
 At pH 7.4, the amino acid alanine carries:
-* one negative and one positive charge, net zero || The zwitterion: the carboxyl (pKa 2.3) has donated and the amine (pKa 9.7) has collected — both charged, cancelling.
 - no charges on either of its groups || Both groups are far past their pKa values at 7.4, each fully in its charged form.
 - a single negative charge || That counts the carboxyl and forgets the protonated amine.
 - a single positive charge || That counts the amine and forgets the deprotonated carboxyl.
+* one negative and one positive charge, net zero || The zwitterion: the carboxyl (pKa 2.3) has donated and the amine (pKa 9.7) has collected — both charged, cancelling.
 :::
 
 :::{chem-mcq}
 Glycine, a molecule of just ten atoms, is a water-soluble crystalline solid melting above 200 °C because it:
-* exists as a zwitterion, effectively an ionic salt || Full + and − charges hold neighbouring molecules the way an ionic lattice does, and water pries them apart as it does any salt's.
 - forms unusually strong covalent bonds || Its bonds are ordinary; the difference is between molecules, not within them.
+* exists as a zwitterion, effectively an ionic salt || Full + and − charges hold neighbouring molecules the way an ionic lattice does, and water pries them apart as it does any salt's.
 - is a chain of many glycines joined together || Free glycine is a single small molecule; no joining is involved.
 - contains no carbon in its structure || It is an organic molecule; carbon is not the issue.
 :::

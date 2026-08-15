@@ -129,26 +129,26 @@ Ibuprofen's structure shows a benzene ring, a branched hydrocarbon tail, and one
 
 :::{chem-mcq}
 A structure shows C=O whose neighbouring oxygen is bonded onward to another carbon. The group is:
-* an ester — the oxygen continues the chain instead of holding a proton || C=O plus O-to-carbon is the ester link, made from an acid and an alcohol.
 - a carboxyl — any C=O next to an oxygen is an acid || A carboxyl's second oxygen holds a hydrogen; this one holds a carbon.
 - an ether — an oxygen between two carbons || An ether has no C=O beside its oxygen; the carbonyl is what makes this an ester.
+* an ester — the oxygen continues the chain instead of holding a proton || C=O plus O-to-carbon is the ester link, made from an acid and an alcohol.
 - a ketone — a C=O in the middle of a chain || A ketone's C=O sits between two carbons with no oxygen neighbour at all.
 :::
 
 :::{chem-mcq}
 An unfamiliar molecule in a formulary carries a carboxyl group. Before reading anything else about it, you can expect it to:
-* give up a proton in solution, behaving as a weak acid || Same group, same behaviour: a carboxyl is an acid wherever it appears.
 - pick up a proton, behaving as a base || Collecting protons is amine behaviour; a carboxyl donates.
+* give up a proton in solution, behaving as a weak acid || Same group, same behaviour: a carboxyl is an acid wherever it appears.
 - smell of fish when it dissolves || The fish smell belongs to small amines, not acids.
 - be almost insoluble in water || A carboxyl hydrogen-bonds and ionises — it pulls a molecule towards water, not away.
 :::
 
 :::{chem-mcq}
 Amides and amines both contain nitrogen, yet only the amine behaves as a base, because in the amide:
-* the spare pair is drawn into the C=O, unavailable for protons || The neighbouring carbonyl draws the pair in, and that same sharing is what makes the amide rigid and stable.
 - the nitrogen has no spare pair to begin with || Nitrogen always brings a spare pair; the question is whether the C=O next door occupies it.
 - the nitrogen carries a permanent positive charge || Amides are neutral; no charge is involved.
 - amides fall apart in water before they can react || Amides are among the most stable groups in biology — proteins depend on that.
+* the spare pair is drawn into the C=O, unavailable for protons || The neighbouring carbonyl draws the pair in, and that same sharing is what makes the amide rigid and stable.
 :::
 
 :::{chem-mcq}

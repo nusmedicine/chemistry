@@ -115,17 +115,17 @@ Ethanol and dimethyl ether share the formula C₂H₆O. They are:
 
 :::{chem-mcq}
 Cis and trans isomers exist only where a molecule has:
-* a bond that cannot rotate, such as C=C || Free rotation would interconvert the two arrangements instantly; the locked bond is what traps them.
 - a chiral centre somewhere in the molecule || A chiral centre makes enantiomers, not cis/trans pairs.
+* a bond that cannot rotate, such as C=C || Free rotation would interconvert the two arrangements instantly; the locked bond is what traps them.
 - an oxygen atom somewhere in the skeleton || Geometry, not any particular element, is what cis and trans describe.
 - more than ten carbons in its longest chain || Size is irrelevant — 2-butene, four carbons, has a cis and a trans form.
 :::
 
 :::{chem-mcq}
 In adrenaline, one carbon is bonded to an H, an OH, a benzene ring, and a CH₂ chain. That carbon is:
-* a chiral centre — its four attachments are all different || Swapping any two makes the unmatchable mirror arrangement, so adrenaline exists as two enantiomers.
 - not chiral, because two of the attachments contain carbon || What counts is whether the attachments differ as wholes; a ring and a chain are different neighbours.
 - not chiral, because it has only four bonds || Every carbon has four bonds. Chirality asks whether the four attachments differ.
+* a chiral centre — its four attachments are all different || Swapping any two makes the unmatchable mirror arrangement, so adrenaline exists as two enantiomers.
 - chiral only when the molecule is dissolved || Handedness is built into the structure; no solvent adds or removes it.
 :::
 
@@ -139,8 +139,8 @@ Enzymes can tell the two enantiomers of a molecule apart because enzymes:
 
 :::{chem-mcq}
 Two enantiomers of a drug molecule always share:
-* their formula, their connections, and their groups || Everything listable is identical. The difference appears only against another handed object, such as a receptor.
 - nothing — they are unrelated compounds || They are as related as two molecules can be without being identical.
 - their effects in the chiral body || The body is chiral, so effects are where the two can differ most.
 - their arrangement of atoms in space || The spatial arrangement is the one thing they do not share.
+* their formula, their connections, and their groups || Everything listable is identical. The difference appears only against another handed object, such as a receptor.
 :::

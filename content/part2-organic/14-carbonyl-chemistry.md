@@ -119,17 +119,17 @@ Molecules with lone pairs attack the carbon of a C=O group because that carbon:
 
 :::{chem-mcq}
 Ethanol's oxygen adds to the C=O of acetaldehyde, and the reaction stops after the addition. The product's central carbon holds:
-* an OH and an O–C link || The hemiacetal: the alcohol's oxygen makes the O–C link, and the old carbonyl oxygen becomes the OH.
 - two OH groups || Two OH is the hydrate, water's product; an alcohol brings a carbon along with its oxygen.
+* an OH and an O–C link || The hemiacetal: the alcohol's oxygen makes the O–C link, and the old carbonyl oxygen becomes the OH.
 - two O–C links || That is the acetal, which needs a second alcohol and gives off water — a step further than plain addition.
 - a C=N double bond || Nitrogen's product, the imine; ethanol has no nitrogen to offer.
 :::
 
 :::{chem-mcq}
 A six-membered ring contains one oxygen, and the carbon next to that oxygen carries an OH. That carbon is:
-* a hemiacetal corner || The O–C link and OH on one carbon is the hemiacetal signature; this corner can reopen to a carbonyl.
 - an ether carbon beside a hydroxyl || Read separately the groups look ordinary; on the same carbon they mark the corner that can revert to C=O.
 - a carboxyl carbon || A carboxyl shows an intact C=O beside its OH. This carbon has no double bond until the ring opens.
+* a hemiacetal corner || The O–C link and OH on one carbon is the hemiacetal signature; this corner can reopen to a carbonyl.
 - an acetal corner || An acetal carbon holds two O–C links and no OH; the free OH is exactly what keeps this corner openable.
 :::
 
@@ -143,8 +143,8 @@ A structure shows a carbon double-bonded to a nitrogen, C=N. This group is:
 
 :::{chem-mcq}
 When glucose's open chain closes into a ring, the old aldehyde carbon:
-* gains four different attachments and becomes a new chiral centre || The flat C=O corner becomes tetrahedral: H, OH, ring oxygen, chain — four different neighbours, two possible arrangements.
 - is expelled from the molecule as CO₂ || Every atom stays; the closure only redistributes bonds.
 - is locked permanently into the ring || The hemiacetal corner reopens and recloses continuously in water.
 - loses its oxygen to the ring || The carbonyl oxygen stays on that carbon, as the new OH; the ring oxygen came from C5.
+* gains four different attachments and becomes a new chiral centre || The flat C=O corner becomes tetrahedral: H, OH, ring oxygen, chain — four different neighbours, two possible arrangements.
 :::

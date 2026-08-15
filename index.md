@@ -12,10 +12,6 @@ This book takes you from minimal chemistry background (roughly O-level) to the w
 
 ## The three parts
 
-1. **Foundations of general chemistry** — atoms, bonding, water, concentrations, acids and bases, equilibrium, kinetics, redox.
+1. **Foundations of general chemistry** — atoms, bonding, molecular shape and the forces between molecules, reactions, moles and concentration, equilibrium, reaction energy and rates, acids and bases, redox.
 2. **Organic chemistry for the life sciences** — reading structures, functional groups, stereochemistry, and the handful of reaction types biology actually uses.
-3. **Bridge to biochemistry and pharmacology** — biomolecules, molecular recognition, and the chemistry that determines how drugs behave.
-
-:::{warning} Work in progress
-This book is under active development. Chapters marked as stubs are not yet written.
-:::
+3. **Bridge to biochemistry and pharmacology** — the biomolecules, the chemical moves of metabolism, molecular recognition, and the chemistry that decides how drugs behave.

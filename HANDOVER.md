@@ -30,13 +30,12 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1–M3 complete; M4 under way.** Part I (ch 1–9) and Part II
-  (ch 10–15) are drafted and verified. In Part III, the roadmap page
-  (`/bridge-roadmap`), chapter 16 (biomolecules reading course, seven
-  figures plus a 3D glucose) and chapter 17 (chemical moves of
-  metabolism — staircase burn, the moves table, high-energy-bond
-  correction, steady state) are done; chapters 18–19 are the remaining
-  stubs.
+- **M1–M3 complete; M4 nearly done.** Parts I–II are drafted and
+  verified. In Part III, the roadmap page and chapters 16 (biomolecules
+  reading course), 17 (chemical moves of metabolism) and 18 (molecular
+  recognition — folding, base pairing with a 3D 1BNA duplex, bilayer
+  machinery, Kd and the occupancy curve) are done; chapter 19 (the
+  chemistry of drugs) is the last stub in the book.
 - **All three parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
   Part III's acts are Assembly (16) / Transformation (17) / Recognition
@@ -218,17 +217,18 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 18, Molecular recognition** — brief in PART3.md: the
-   non-covalent second pass over ch 16's molecules (folding and
-   hydrophobic cores, base pairing, receptors/channels in the bilayer),
-   then binding as a Kd equilibrium, specificity vs affinity, and the
-   evidence-driven emphasis on what-happens-when-pH-changes exercises.
-   Good candidates for interactivity: the chem-ionisation idiom or a
-   binding-curve widget (weigh against the tiered-interactivity policy).
-   Write to the current standard: `{chem-bridge}` opener, "Where this
-   leads" close, five transfer MCQs at varied positions, figure script
-   `ch18_*.py`, `/prose-sweep`, ledger sweep, full build + fresh-tab
-   check.
+1. **Chapter 19, The chemistry of drugs** — the book's last chapter;
+   brief in PART3.md. Structure-first ionisation before any
+   Henderson–Hasselbalch arithmetic; pH partition and ion trapping as
+   approximations with stated limits (intestinal surface area beats
+   ionisation; trapping is real where gradients are steep — urine
+   alkalinisation for aspirin cashes the last of ch 8's deferred
+   acid–base promise); logP; phase I/II metabolism as ch 17's moves
+   reused; prodrugs; penicillin's strained amide; single-enantiomer
+   medicines; worked drugs aspirin, paracetamol, penicillin, omeprazole.
+   Write to the current standard; after it lands, PART3.md's remaining
+   actions close and the file can be deleted, and the M5 review pass
+   (question bank, clinical verification, external review) begins.
 2. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets

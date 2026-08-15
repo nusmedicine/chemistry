@@ -88,8 +88,6 @@ Only the uncharged form crosses, so it settles to the same concentration on both
 
 The rule predicts direction reliably and location badly, and the failure is worth more than the rule. Aspirin should on this argument be absorbed mainly from the stomach, where it is uncharged. It is not. Most of it is absorbed further down, in the small intestine at pH 6 to 7, where 99.9% of it is ionised. Folds and finger-like villi give the small intestine an absorbing surface measured in tens of square metres against a fraction of one for the stomach, and a tablet spends hours there against minutes above. The remaining 0.1% is replenished the instant any of it crosses, and over that much surface, for that long, a small fraction is plenty.
 
-Treat the rule as a first approximation, then. It earns its place in what happens when two compartments are held at pH values far apart.
-
 ## Trapped by a pH gradient
 
 Urine pH varies with diet and physiology between about 4.5 and 8, while blood is held at 7.4. A weak acid filtered into the urine therefore arrives in a compartment that may differ from blood by more than a pH unit, and only the uncharged form crosses back into the blood. Alkalinise the urine, and less of the drug returns. This is **ion trapping**.

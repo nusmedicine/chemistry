@@ -44,7 +44,7 @@ Enzymes running this move are **dehydrogenases**, a name worth recognising on si
 
 Within seconds of entering a cell, glucose is pinned with a phosphate taken from ATP, becoming glucose 6-phosphate (the phosphate named by its carbon), a step lecture notes call **phosphorylation** or phosphoryl transfer. The move is one link traded for another: ATP's outer anhydride is opened, and a phosphoester forms on glucose's C6 hydroxyl. Because the anhydride's hydrolysis is the steeper drop, the combined step is downhill: coupling, performed in a single reaction.
 
-The transfer has a second job. At body pH the new phosphate is negatively charged, and charged molecules cannot cross the membrane's oily interior: the glucose is now locked in. Enzymes that move phosphate groups are **kinases**, the most numerous enzyme name on any chart.
+The transfer has a second job. At body pH the new phosphate is negatively charged, and the membrane's oily interior turns charged molecules back: the glucose is now locked in. Enzymes that move phosphate groups are **kinases**, the most numerous enzyme name on any chart.
 
 Lecture slides write ATP's outer link with a squiggle, ~P, and call it a **high-energy bond**. Read the label with care, because bonds are not springs. Breaking a bond always costs energy, as the reactions chapter established, and no bond stores energy to release on snapping. What the squiggle marks is a property of a reaction: replacing that link has a large negative ΔG, since the products are more stable than ATP — crowded charges relieved, better-stabilised fragments formed. "High-energy bond" is shorthand for "link whose replacement is steeply downhill", and it is harmless once decoded.
 
@@ -87,7 +87,7 @@ Nitrogen also moves by chemistry already met. An amine plus a carbonyl gives an 
 
 ## Carriers, loaded and waiting
 
-ATP, NADH and acetyl-CoA share one design, and **carrier** here keeps the sense the redox chapter gave NAD⁺: a molecule holding a group or an electron pair ready to hand on. Each sits far from equilibrium with its surroundings: hydrolysing ATP, oxidising NADH and transferring CoA's acetyl are all steeply downhill. Yet each lasts in the cell, because without an enzyme every downhill route is blocked by its activation energy. Unstable on paper, patient in practice: the pattern met with the peptide bond, now doing the opposite job. A link that cannot react until an enzyme permits it is a store that only chosen reactions can draw on, so which moves happen, and where, is decided entirely by which enzymes are present and active.
+ATP, NADH and acetyl-CoA share one design, and **carrier** here keeps the sense the redox chapter gave NAD⁺: a molecule holding a group or an electron pair ready to hand on. Each sits far from equilibrium with its surroundings: hydrolysing ATP, oxidising NADH and transferring CoA's acetyl are all steeply downhill. Yet each lasts in the cell, because without an enzyme every downhill route is blocked by its activation energy. Unstable on paper, patient in practice: the pattern met with the peptide bond, now doing the opposite job. A link that cannot react until an enzyme permits it is a store that only chosen reactions can draw on, so the enzymes a cell holds, and has switched on, choose which moves run and where.
 
 ::::{note} Worked example: sixty-five kilograms of ATP
 **A resting adult contains roughly 50 g of ATP at any moment, yet converts around 65 kg of ATP to ADP in a day. How do those numbers fit together?**
@@ -130,7 +130,7 @@ In one step of glucose breakdown, a C–OH on the chain becomes a C=O while NAD�
 :::{chem-mcq}
 The energy released when ATP becomes ADP comes from:
 - the snapping of the anhydride bond || Breaking any bond costs energy. A bond is not a spring with a store inside.
-- energy the enzyme adds during catalysis || Enzymes change speed and never change ΔG.
+- energy the enzyme adds during catalysis || An enzyme alters the speed and leaves ΔG where it was.
 - electrons dropping onto oxygen || That is respiration's redox chemistry. ATP hydrolysis passes no electrons to oxygen.
 * the whole reaction forming stabler products || ΔG belongs to the reaction: crowded charges are relieved, better-stabilised fragments form, and the net change is downhill.
 :::

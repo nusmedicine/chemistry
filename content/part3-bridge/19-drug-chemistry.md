@@ -9,7 +9,7 @@ Binding accounted for how a protein picks one molecule out of thousands, and eve
 By the end of this chapter you can:
 
 1. Read a drug structure, name the group that ionises, and state the charge the molecule holds at pH 7.4.
-2. Convert a pKa and a pH into the ratio of charged to uncharged molecules, and say what that ratio does to membrane crossing.
+2. Convert a p*K*{sub}`a` and a pH into the ratio of charged to uncharged molecules, and say what that ratio does to membrane crossing.
 3. State the pH partition rule, apply it to two compartments of different pH, and say where the rule stops holding.
 4. Describe phase I and phase II metabolism as chemistry already met, and explain how they make a molecule excretable.
 5. Account for the behaviour of a strained amide, an ester prodrug, and a single-enantiomer medicine.
@@ -124,7 +124,7 @@ The kidney excretes what dissolves in water. A greasy molecule filtered into the
 
 Phase I is the work of the **P450 enzymes**, a large family in liver cells. Each inserts one oxygen atom from O₂ into the drug and reduces the other to water, drawing electrons from NADPH, the near-twin of NADH used for building work rather than for energy release. Ethanol takes a familiar route instead, oxidised by dehydrogenases one rung and then another down the ladder, to acetaldehyde and then to acetate.
 
-Phase II is **conjugation**, a condensation joining a hydroxyl or amine, whether phase I made it or the drug arrived with it, to glucuronic acid or to sulfate. The donor arrives **activated**, loaded onto a carrier the way acetyl rides CoA, so the condensation runs downhill, and the product holds a full negative charge, dissolves readily, and cannot cross back out of the urine.
+Phase II is **conjugation** (joining, unrelated to the conjugate pairs of acid–base chemistry), a condensation joining a hydroxyl or amine, whether phase I made it or the drug arrived with it, to glucuronic acid or to sulfate. The donor arrives **activated**, loaded onto a carrier the way acetyl rides CoA, so the condensation runs downhill, and the product holds a full negative charge, dissolves readily, and cannot cross back out of the urine.
 
 :::{figure} figures/paracetamol-fate.svg
 :alt: Four skeletal structures. Paracetamol glucuronide, with the sugar acid attached to the phenol oxygen highlighted amber. Paracetamol sulfate, with a sulfate group on the same oxygen highlighted amber. NAPQI, a six-membered ring with a carbonyl at one end and a carbon-nitrogen double bond at the other, both highlighted blue. The glutathione adduct, in which a sulfur link on the ring joins paracetamol to the glutathione tripeptide, highlighted amber.

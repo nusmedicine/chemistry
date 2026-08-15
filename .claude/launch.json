@@ -4,8 +4,9 @@
     {
       "name": "book-static",
       "runtimeExecutable": "npx",
-      "runtimeArgs": ["http-server", "_build/html", "-p", "8123", "-c-1"],
-      "port": 8123
+      "runtimeArgs": ["http-server", "_build/html", "-c-1"],
+      "port": 8123,
+      "autoPort": true
     }
   ]
 }

@@ -9,8 +9,8 @@ The chapters ahead build in four stages: what the body is made of, how it change
 
 **Change.** Chapter 4 defines the chemical reaction: partnerships change, atoms are conserved, and some reactions run in both directions at once. Chapter 5 supplies the counting — how amounts of molecules are measured, in the units used on blood reports.
 
-**What governs change.** Chapter 6 follows chapter 4's two-way reactions to their resting point: a fixed ratio of amounts, reached and then held. Chapter 8 adds energy: which direction runs by itself, and what sets the speed.
+**What governs change.** Chapter 6 follows chapter 4's two-way reactions to their resting point: a fixed ratio of amounts, reached and then held. Chapter 7 adds energy: which direction runs by itself, and what sets the speed.
 
-**Two particles run the body.** Chapter 7 applies the resting-point rules to protons: acids, bases, and the buffering that steadies blood. Chapter 9 applies the bonding and energy rules to electrons: oxidation, reduction, and the carriers that move electrons from food to oxygen.
+**Two particles run the body.** Chapter 8 applies the resting-point rules to protons: acids, bases, and the buffering that steadies blood. Chapter 9 applies the bonding and energy rules to electrons: oxidation, reduction, and the carriers that move electrons from food to oxygen.
 
-A few connections skip a stage. Chapter 9 keeps count of electrons with chapter 2's unequal pull, and its transfers run downhill by chapter 8's energy rules. Chapter 7's acid constants are chapter 6's resting ratios, and those ratios are measured in chapter 5's counting units.
+A few connections skip a stage. Chapter 9 keeps count of electrons with chapter 2's unequal pull, and its transfers run downhill by chapter 7's energy rules. Chapter 8's acid constants are chapter 6's resting ratios, and those ratios are measured in chapter 5's counting units.

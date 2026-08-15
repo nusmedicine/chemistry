@@ -1,6 +1,6 @@
 """Generate the reaction-profile figures for chapter 8.
 
-Run with: .venv/Scripts/python.exe scripts/figures/ch08_reaction_profiles.py
+Run with: .venv/Scripts/python.exe scripts/figures/ch07_reaction_profiles.py
 Outputs committed to content/part1-foundations/figures/:
   reaction-profile.svg   energy vs progress: the activation barrier and the delta G drop
   catalysed-profile.svg  the same drop by two routes: with and without a catalyst

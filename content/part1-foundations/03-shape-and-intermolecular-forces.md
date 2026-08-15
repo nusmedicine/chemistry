@@ -87,7 +87,7 @@ Three previews of later chapters:
 
 - **Membranes.** Every cell is wrapped in a double layer of amphipathic molecules, tails inward — the hydrophobic effect holding your anatomy together at the smallest scale.
 - **Protein shape.** Proteins fold with hydrogen bonds and bury their nonpolar parts in hydrophobic cores; the forces of this chapter set the shapes of Part III.
-- **Which drugs dissolve where.** "Like dissolves like", plus the ionisation of chapter 7, decides whether a medicine dissolves in gut fluid and crosses a fatty membrane — the central trade-off of chapter 18.
+- **Which drugs dissolve where.** "Like dissolves like", plus the ionisation of chapter 8, decides whether a medicine dissolves in gut fluid and crosses a fatty membrane — the central trade-off of chapter 18.
 
 ## Check your understanding
 

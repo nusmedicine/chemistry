@@ -32,14 +32,14 @@
           cls: 'a3',
           chapters: [
             { n: 6, q: 'Where does change rest?', t: 'Equilibrium', slug: 'equilibrium' },
-            { n: 8, q: 'Which way, and how fast?', t: 'Energy and rates', slug: 'energy-and-rates' },
+            { n: 7, q: 'Which way, and how fast?', t: 'Energy and rates', slug: 'energy-and-rates' },
           ],
         },
         {
           label: 'Two particles run the body',
           cls: 'a4',
           chapters: [
-            { n: 7, q: 'When protons change hands', t: 'Acids, bases, buffers', slug: 'acids-bases-buffers' },
+            { n: 8, q: 'When protons change hands', t: 'Acids, bases, buffers', slug: 'acids-bases-buffers' },
             { n: 9, q: 'When electrons change hands', t: 'Oxidation and reduction', slug: 'redox' },
           ],
         },
@@ -47,8 +47,8 @@
       deps: [
         { from: 2, to: 9, note: "Chapter 9 keeps count of electrons using chapter 2's unequal pull." },
         { from: 5, to: 6, note: "Chapter 6's resting ratio is measured in chapter 5's counting units." },
-        { from: 6, to: 7, note: "Chapter 7's acid constants are chapter 6's resting ratios, applied to protons." },
-        { from: 8, to: 9, note: "Chapter 9's electron transfers run downhill by chapter 8's energy rules." },
+        { from: 6, to: 8, note: "Chapter 8's acid constants are chapter 6's resting ratios, applied to protons." },
+        { from: 7, to: 9, note: "Chapter 9's electron transfers run downhill by chapter 7's energy rules." },
       ],
     },
     2: {

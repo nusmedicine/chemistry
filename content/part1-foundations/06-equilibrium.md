@@ -53,7 +53,7 @@ The flat drink is this principle running to completion. With the cap off, escape
 
 Three previews of later chapters:
 
-- **Blood pH is a managed equilibrium.** The body's most tightly held number is set by acid–base balances — chapter 7 applies this chapter's tools to them directly.
+- **Blood pH is a managed equilibrium.** The body's most tightly held number is set by acid–base balances — chapter 8 applies this chapter's tools to them directly.
 - **Oxygen delivery is a travelling equilibrium.** Haemoglobin binding O₂ rests at different balance points in the lungs and in the tissues — loading where O₂ is abundant, unloading where it is scarce, Le Chatelier riding the bloodstream.
 - **Drugs bind by equilibrium.** A drug on its receptor is an A ⇌ B balance; dose sets how far it shifts. Chapters 17 and 18 build on exactly this.
 

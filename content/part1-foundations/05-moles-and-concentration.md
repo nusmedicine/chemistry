@@ -118,7 +118,7 @@ Three previews of later chapters:
 
 - **Every lab report is this chapter.** Sodium, potassium, glucose, creatinine — all mmol/L or µmol/L; reading them is reading concentrations, and mistaking units is a real category of clinical error.
 - **Doses are masses; effects are counts.** A tablet is quoted in mg, but receptors meet molecules — molar mass links the label to the action (chapter 18).
-- **pH needs the nano scale.** Chapter 7 takes the 40 nmol/L point on the figure and compresses the whole hydrogen-ion axis into one number — after chapter 6 puts these square brackets to work in the equilibrium constant.
+- **pH needs the nano scale.** Chapter 8 takes the 40 nmol/L point on the figure and compresses the whole hydrogen-ion axis into one number — after chapter 6 puts square brackets to work in the equilibrium constant.
 
 ## Check your understanding
 

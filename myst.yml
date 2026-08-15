@@ -19,8 +19,8 @@ project:
         - file: content/part1-foundations/04-chemical-reactions.md
         - file: content/part1-foundations/05-moles-and-concentration.md
         - file: content/part1-foundations/06-equilibrium.md
-        - file: content/part1-foundations/07-acids-bases-buffers.md
-        - file: content/part1-foundations/08-energy-and-rates.md
+        - file: content/part1-foundations/07-energy-and-rates.md
+        - file: content/part1-foundations/08-acids-bases-buffers.md
         - file: content/part1-foundations/09-redox.md
     - title: Part II — Organic chemistry for the life sciences
       children:

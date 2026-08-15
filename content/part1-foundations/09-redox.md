@@ -1,6 +1,6 @@
 # Oxidation and reduction
 
-Chapter 7 followed the proton from molecule to molecule; this chapter follows the electron. The accounting rests on chapter 2's electronegativity, and the energetics on chapter 8's ΔG: the body's largest energy releases are electron transfers.
+Chapter 8 followed the proton from molecule to molecule; this chapter follows the electron. The accounting rests on chapter 2's electronegativity, and the energetics on chapter 7's ΔG: the body's largest energy releases are electron transfers.
 
 You breathe in about half a kilogram of oxygen a day, and almost none of it stays. Its job is to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
 

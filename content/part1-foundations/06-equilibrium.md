@@ -2,22 +2,20 @@
 
 Chapter 4 introduced reversible reactions, running forwards and backwards at once; chapter 5 gave concentration as the measure of how much is present. Put together, they raise a question: where does a reaction that runs both ways end up?
 
-A capped bottle of sparkling water keeps its fizz for years. Open it, and the same drink is flat by tomorrow. The liquid did not change when the cap came off — what changed is which chemical balance it was allowed to reach. This chapter is about those balances: what they are, where they sit, and what happens when they are pushed.
+A capped bottle of sparkling water keeps its fizz for years — yet the same drink, uncapped, is flat by tomorrow. Nothing in the liquid changed when the cap came off. What changed is which balance the drink was allowed to reach.
 
 ## Learning objectives
 
 By the end of this chapter you can:
 
 1. Describe a dynamic equilibrium and explain why nothing visible changes at one.
-2. Read an equilibrium constant *K* as the position of a balance.
+2. Read an equilibrium constant *K* as the position of a balance, and use it to find a resting concentration.
 3. Predict which way an equilibrium shifts when it is disturbed.
 4. Explain why an open system can keep an equilibrium permanently out of reach.
 
 ## Two-way traffic that adds up to stillness
 
-Most reactions run in both directions at once. Inside a capped bottle, CO₂ crosses the liquid surface both ways every moment: gas molecules dissolve into the drink, dissolved molecules escape into the headspace. When the two rates are equal, the amounts on each side stop changing — while individual molecules keep crossing constantly. This is a **dynamic equilibrium**.
-
-Nothing about the stillness is inert. Stillness at equilibrium is two busy processes cancelling.
+Most reactions run in both directions at once. Inside a capped bottle, CO₂ crosses the liquid surface both ways every moment: gas molecules dissolve into the drink, dissolved molecules escape into the headspace. When the two rates are equal, the amounts on each side stop changing — while individual molecules keep crossing constantly. This is a **dynamic equilibrium**, and the apparent stillness is two busy processes cancelling.
 
 ## The equilibrium constant
 
@@ -36,7 +34,15 @@ The square brackets mean concentration in mol/L. *K* — the **equilibrium const
 Starting from pure A with K = 2, the mixture converts until B outnumbers A two to one — then holds there, still trading both ways.
 :::
 
-A large *K* means the balance rests far to the right (mostly products); a small *K*, far to the left. Every reversible reaction carries its own *K*, measured once and tabulated forever. The most medically important family of these constants belongs to acids — the next chapter is built on them.
+A large *K* means the balance rests far to the right (mostly products); a small *K*, far to the left. Every reversible reaction has its own *K*, measured once and tabulated forever. The most medically important family of these constants belongs to acids, and the acid–base chapter is built on them.
+
+:::{note} Worked example: reading K
+**A reaction A ⇌ B has K = 2. A mixture at rest contains [A] = 3 mmol/L. What is [B]?**
+
+At rest, $[\mathrm{B}] = K \times [\mathrm{A}] = 2 \times 3 = 6$ mmol/L.
+
+Two things K did *not* say. It says nothing about totals — a resting mixture with [A] = 50 and [B] = 100 mmol/L satisfies the same K. And it is not an amount: reading K = 2 as "2 mmol/L of B" mistakes a unit-free ratio for a concentration.
+:::
 
 ## Pushing on an equilibrium
 
@@ -45,17 +51,15 @@ Disturb a mixture at equilibrium and it responds in a fixed way: **it converts m
 :::{chem-lechatelier}
 :::
 
-Add extra A and the mixture turns some of it into B; siphon off B and the mixture replaces part of what was taken. The amounts change; the ratio at rest does not. *K* is untouched by pushing — only temperature can change *K* itself.
+Add extra A and the mixture turns some of it into B. Siphon off B and the mixture replaces part of what was taken. The amounts change; the ratio at rest does not. *K* is untouched by pushing — only temperature can change *K* itself.
 
-The flat drink is this principle running to completion. With the cap off, escaped CO₂ drifts away instead of accumulating above the liquid, so the return traffic never builds up — and the equilibrium chases the loss, converting dissolved CO₂ into lost gas until the drink is flat. **An open system can hold an equilibrium permanently out of reach**, and the reaction keeps running towards a balance it never meets. The body, it will turn out, uses exactly this trick on purpose.
+The flat drink is this principle running to completion. With the cap off, escaped CO₂ drifts away instead of accumulating above the liquid, so the return traffic never builds up. The mixture keeps converting dissolved CO₂ into lost gas, undoing a loss that never stops, until the drink is flat. **An open system can hold an equilibrium permanently out of reach**, and the reaction keeps running towards a balance it never meets. The body holds one of its own balances permanently open on purpose; the acid–base chapter shows how.
 
-## Why this matters for medicine
+## Where this leads
 
-Three previews of later chapters:
-
-- **Blood pH is a managed equilibrium.** The body's most tightly held number is set by acid–base balances — chapter 8 applies this chapter's tools to them directly.
-- **Oxygen delivery is a travelling equilibrium.** Haemoglobin binding O₂ rests at different balance points in the lungs and in the tissues — loading where O₂ is abundant, unloading where it is scarce, Le Chatelier riding the bloodstream.
-- **Drugs bind by equilibrium.** A drug on its receptor is an A ⇌ B balance; dose sets how far it shifts. Chapters 17 and 18 build on exactly this.
+- **Blood pH.** The body's most tightly held number is set by acid–base balances — chapter 8 applies this chapter's tools to them directly.
+- **Oxygen delivery.** Haemoglobin binding O₂ rests at different balance points in the lungs and in the tissues, loading where O₂ is abundant and unloading where it is scarce: Le Chatelier riding the bloodstream.
+- **Drugs bind by equilibrium.** A drug on its receptor is an A ⇌ B balance, and dose sets how far it shifts. Chapters 17 and 18 start there.
 
 ## Check your understanding
 
@@ -74,21 +78,21 @@ A sealed bottle of sparkling water has sat untouched for a month. At the liquid 
 A mixture of A ⇌ B rests at its equilibrium ratio. You add extra A. The mixture will:
 * convert some of the added A into B until the resting ratio is restored || The disturbance is partly undone — amounts change, but the ratio at rest returns to the same K.
 - convert B into A, since there is now more A || That would push the ratio further from its resting point, not back towards it.
-- stay exactly as it is — equilibrium means no further change || Equilibrium is a ratio, not a truce; disturb the ratio and conversion resumes until it is restored.
+- stay exactly as it is — equilibrium means no further change || Equilibrium is a ratio, not a truce. Disturb it and conversion resumes until the ratio is restored.
 - change its equilibrium constant to match the new amounts || K is fixed at a given temperature; amounts adjust to K, never the reverse.
 :::
 
 :::{chem-mcq}
-Reaction 1 has K = 100; reaction 2 has K = 0.01. At rest:
-* reaction 1's mixture is mostly products; reaction 2's is mostly starting material || K is the resting ratio of products to reactants: 100 to 1 one way, 1 to 100 the other.
-- reaction 1 runs a hundred times faster than reaction 2 || K says where the balance sits, not how quickly it is reached; the two are separate questions.
-- both mixtures are half-and-half, since both reach equilibrium || Reaching equilibrium means reaching the *ratio K*, which differs ten-thousand-fold between these two.
-- reaction 2 cannot happen at all || A small K means the balance rests far left, but the reaction still runs — and can be dragged forwards by an open system.
+A reaction A ⇌ B rests with [A] = 2 mmol/L and [B] = 6 mmol/L. Its equilibrium constant is:
+* 3 — B outnumbers A three to one at rest || K = [B]/[A] = 6 ÷ 2. It is a ratio, so it has no units, and any amount of resting mixture gives the same 3.
+- 12 || That multiplies the two concentrations; K is the ratio of B to A.
+- 4 || That subtracts them; K compares by division, not by difference.
+- 0.33 || That is [A]/[B], upside down. Products go on top.
 :::
 
 :::{chem-mcq}
 An opened bottle goes flat, and stays flat, because:
-* escaped CO₂ drifts away, so the balance is chased but never reached || The return traffic can never build up in open air; the equilibrium pulls dissolved CO₂ out until none is left.
+* escaped CO₂ drifts away, so the balance is never reached || Return traffic cannot build up in open air, and conversion keeps draining dissolved CO₂ until none is left.
 - the equilibrium constant falls to zero in open air || K is a property of the reaction and temperature, not of the container.
 - CO₂ reacts with the oxygen in air || CO₂ is already fully burnt carbon; air leaves it untouched.
 - the drink warms up, and warm liquids hold no gas || Warmth shifts the balance somewhat, but a sealed warm bottle still keeps its fizz — the open top is the difference.
@@ -98,6 +102,6 @@ An opened bottle goes flat, and stays flat, because:
 Which of these can change a reaction's equilibrium constant K?
 * a change in temperature || K is fixed *at a given temperature* — heating or cooling moves the balance point itself.
 - adding more starting material || The amounts shift until the same resting ratio returns; K is untouched.
-- continuously removing a product || That drags the reaction forwards, chasing K — but the constant being chased never moves.
+- continuously removing a product || That drags the reaction forwards towards a balance it never reaches — the constant itself never moves.
 - stirring the mixture vigorously || Stirring speeds mixing; the balance point is indifferent to it.
 :::

@@ -37,8 +37,9 @@ captures the whole stack recipe for reuse in other projects.
   `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
   Part III's acts are Assembly (16) / Recognition (17) / Drugs (18) with
   one skip dependency (16 → 18).
-- **The writing law hardened again in the August 2026 style audit** (see
-  [AUDIT.md](AUDIT.md) for the full findings and status): punctuation
+- **The writing law hardened again in the August 2026 style audit**
+  (AUDIT.md is retired — every finding is either fixed or codified in
+  WRITING.md): punctuation
   budgets (semicolon-antithesis, drumroll colons, em-dash cap including MCQ
   feedback), retired furniture ("Three previews of later chapters:",
   "A common error is…" as a fixed opener), bridge-into-hook flow with
@@ -211,18 +212,17 @@ reused tabs restore old slider/form state, which can look like a bug.
    `{chem-bridge}` opener, "Where this leads" close (2–4 bullets), five
    transfer MCQs, figure script `ch16_*.py`, `/prose-sweep` pass, ledger
    sweep.
-2. **The Part I pass** (ideally before ch 16 settles Part III vocabulary): convert ch 1–9 openings
-   to bridge-plus-link (no hook paragraph), apply MCQ length parity, and
-   audit for table/bullet/diagram opportunities per the current WRITING.md.
-3. Standing checklist per chapter: widgets only where they earn their place;
+2. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets
-   its own scheme; five `{chem-mcq}` (length-matched options) + one
+   its own scheme; five `{chem-mcq}` (length-matched options, correct
+   answer at varied positions — the widget renders authored order) + one
    `{chem-progress}`; `/prose-sweep`; ledger sweep; full `npm run build`
    plus fresh-tab browser check before committing. Note the browser
    console buffer is cumulative per tab — an error may date from an
    earlier page load, so check against the load sequence before debugging.
-4. Consider a Part I+II read-through pass for cross-chapter consistency
-   before Part III settles the vocabulary it inherits. AUDIT.md holds the
-   August 2026 audit findings and status; delete it once the Part I pass
-   closes out its remaining items.
+3. Consider a Part I+II read-through pass for cross-chapter consistency
+   before Part III settles the vocabulary it inherits. The August 2026
+   Part I pass (openings converted to bridge-plus-link, MCQ option rules
+   applied book-wide, raw LaTeX purged from widget text) closed out
+   AUDIT.md, which is deleted.

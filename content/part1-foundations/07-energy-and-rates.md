@@ -17,7 +17,7 @@ By the end of this chapter you can:
 
 Equilibrium says *where* a reaction rests. The first question is *which way it rolls to get there*, and reactions, like balls, roll downhill.
 
-The steepness and direction of the hill is written **ΔG** ("delta G", the Gibbs energy change). A reaction with **negative ΔG** is downhill: it releases energy and happens unaided. Positive ΔG is uphill: left to itself, it does not go. Burning glucose to CO₂ and water is steeply downhill, the reaction your body runs for a living. Building a protein from small molecules is uphill.
+The steepness and direction of the hill is written **ΔG** ("delta G", the Gibbs energy change). A reaction with **negative ΔG** is downhill: it happens unaided. Positive ΔG is uphill: left to itself, it does not go. Downhill is not the same test as giving out heat. The instant cold pack draws heat in and still runs, because ΔG also counts how far a reaction spreads its molecules out, and the pack gains enough of that spreading to outweigh the heat it takes. Burning glucose to CO₂ and water is steeply downhill, the reaction your body runs for a living. Building a protein from small molecules is uphill.
 
 ΔG and *K* are two measurements of the same slope. A steeply downhill reaction runs nearly to completion before balancing, so its *K* is huge. A gently downhill one balances midway (*K* near 1), and an uphill one barely starts (*K* far below 1). Equilibrium is the bottom of the valley, and ΔG says how far above it you are standing.
 
@@ -76,12 +76,12 @@ The body's catalysts are **enzymes**: proteins, each shaped to catalyse one part
 
 Uphill reactions do run in the body, with proteins built and ions pumped, but never alone. **Couple** an uphill reaction to a steeper downhill one, so the pair share a step, and the combined slope is downhill overall: the drop outweighs the climb.
 
-Sharing a step is meant literally. The downhill reaction does not release energy into the surroundings for the uphill one to collect, since energy loose in a solution only warms it. What passes between them is a **phosphate group**: it leaves ATP, lands on the starting material, and the molecule that results is the one that goes on to the product. Step through the route:
+Sharing a step is meant literally. The downhill reaction does not release energy into the surroundings for the uphill one to collect, since energy loose in a solution only warms it. What passes between them is a **phosphate group**, and the body's standard supplier of one is **ATP**, a molecule carrying three phosphates in a row. Its outer phosphate leaves (what remains is **ADP**, one phosphate shorter), lands on the starting material, and the molecule that results is the one that goes on to the product. Step through the route:
 
 :::{chem-coupling}
 :::
 
-The body's standard downhill partner is **ATP**: handing over that phosphate is a reliable, steep drop available to almost any climb, the way one power bank, charged from the mains, can recharge many devices. Food's downhill energy recharges ADP back to ATP, and ATP's drop then drives the body's uphill work, molecule by molecule. Each ATP is recycled this way hundreds of times a day. Why phosphate suits the job, and which enzymes carry out the transfer, is chemistry for later chapters.
+ATP is the body's standard downhill partner: handing over that phosphate is a reliable, steep drop available to almost any climb, the way one power bank, charged from the mains, can recharge many devices. Food's downhill energy recharges ADP back to ATP, and ATP's drop then drives the body's uphill work, molecule by molecule. Each ATP is recycled this way hundreds of times a day. Why phosphate suits the job, and which enzymes carry out the transfer, is chemistry for later chapters.
 
 ## Where this leads
 

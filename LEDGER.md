@@ -65,7 +65,7 @@ Notation: K, square brackets [A] for concentration in expressions.
 
 ## Chapter 7 — Reaction energy and rates
 
-Terms: ΔG (Gibbs energy change), spontaneous (energetically allowed),
+Terms: ΔG (Gibbs energy change; counts how far a reaction spreads its molecules out as well as heat, so a heat-absorbing reaction can be downhill — the word entropy is not used), spontaneous (energetically allowed),
 activation energy, rate (of reaction), catalyst, catalase, enzyme,
 coupled reactions, ATP/ADP, phosphate group as the thing that passes between
 a coupled pair (named here, with its chemistry deferred), the shared

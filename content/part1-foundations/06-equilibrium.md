@@ -29,7 +29,7 @@ $$
 K = \frac{[\mathrm{B}]}{[\mathrm{A}]}\ \text{at rest}
 $$
 
-The square brackets mean concentration in mol/L. *K*, the **equilibrium constant**, does not depend on how much material there is or where it started. At a given temperature, the resting ratio always comes out the same. Start with pure A or pure B and the mixture converts its way to the same proportions:
+The square brackets mean concentration, in whatever unit both are measured in, since only their ratio enters. *K*, the **equilibrium constant**, does not depend on how much material there is or where it started. At a given temperature, the resting ratio always comes out the same. Start with pure A or pure B and the mixture converts its way to the same proportions:
 
 :::{figure} figures/approach-equilibrium.svg
 :alt: Amounts of A and B against time. Starting from pure A, the amount of A falls and B rises, both levelling off at one part A to two parts B. A shaded region marks equilibrium, labelled: amounts steady, exchange continues.

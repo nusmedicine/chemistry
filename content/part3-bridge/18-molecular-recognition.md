@@ -60,11 +60,11 @@ Two strands whose sequences match therefore pair along their entire length, weak
 
 ## Set into membranes
 
-Membrane proteins follow the folding rule with the sides swapped. A belt of hydrophobic side chains faces the bilayer's oily interior, polar surfaces face the water on either side, and the protein sits pinned through the membrane. Two shapes do most of medicine's work. A **channel** is a lined pore: a polar tunnel through the oily wall, and the only way ions such as Na⁺ and K⁺ ever cross. A **receptor** holds a binding site facing the outside water; binding nudges the protein's shape, and the change shows on the inner face: how a cell responds to a molecule it never lets in.
+Membrane proteins follow the folding rule with the sides swapped. A belt of hydrophobic side chains faces the bilayer's oily interior, polar surfaces face the water on either side, and the protein sits pinned through the membrane. Two shapes do most of medicine's work. A **channel** is a lined pore: a polar tunnel through the oily wall, and the only way ions such as Na⁺ and K⁺ ever cross. A **receptor** holds a binding site facing the outside water, and binding nudges the protein's shape, and the change shows on the inner face: how a cell responds to a molecule it never lets in.
 
 :::{figure} figures/bilayer-receptor.svg
 :alt: A cross-section of a lipid bilayer: two rows of blue head groups with grey tails pointing inward. Set into it are a channel, drawn as two green pillars with a pore between them through which amber ions pass, and a receptor, a purple block spanning the membrane with a white binding pocket facing the outside water, holding a small red ligand.
-The bilayer with its machinery. The channel's lining is polar; the receptor's binding site faces outward while its other end faces the cell's interior.
+The bilayer with its machinery. The channel's lining is polar, and the receptor's binding site faces outward while its other end faces the cell's interior.
 :::
 
 ## Binding is an equilibrium
@@ -101,8 +101,8 @@ The error underneath is treating the ligand as one fixed structure. The molecule
 ## Where this leads
 
 - **Dose–response.** Chapter 19 reads a drug's effect as receptor occupancy: the curve above with dose along the axis, and Kd speaking as potency.
-- **Competition.** Two ligands for one site follow the same mass action, and a large share of medicines are deliberate competitors for a natural ligand's site; chapter 19 shows several.
-- **Enzyme kinetics.** Rates that level off as active sites fill are the occupancy curve under different labels; biochemistry's first-year enzyme equation starts there.
+- **Competition.** Two ligands for one site follow the same mass action, and a large share of medicines are deliberate competitors for a natural ligand's site, as chapter 19 shows.
+- **Enzyme kinetics.** Rates that level off as active sites fill are the occupancy curve under different labels, and biochemistry's first-year enzyme equation starts there.
 
 ## Check your understanding
 
@@ -121,7 +121,7 @@ In a folded protein in water, hydrocarbon side chains cluster in the interior be
 DNA rich in G:C pairs needs a higher temperature to pull its strands apart because:
 * each G:C pair adds three hydrogen bonds, not two || One extra weak bond per pair, over thousands of pairs, means separating the strands takes correspondingly more energy.
 - G and C are joined covalently across the strands || Pairing is never covalent, whatever the bases. Strands separate without breaking either backbone.
-- G:C pairs carry more backbone phosphate charge || The backbone is identical for every pair; charge does not differ by base.
+- G:C pairs carry more backbone phosphate charge || The backbone is identical for every pair, and charge does not differ by base.
 - longer molecules always separate at higher temperature || Length matters in its own right, but the comparison here is composition at equal length.
 :::
 

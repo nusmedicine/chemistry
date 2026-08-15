@@ -1,8 +1,8 @@
-# Water, acids, bases, and buffers
+# Acids, bases, and buffers
 
-Chapters 6 and 7 mapped where reversible reactions rest and how quickly they get there. One reaction deserves that machinery more than any other: a proton leaving one molecule and joining another. The constants acquire special names along the way, but they are chapter 6's constants throughout.
+Chapters 6 and 7 mapped where reversible reactions rest and how quickly they get there. Those tools now meet the reaction medicine cares most about: a proton leaving one molecule and joining another. The constants acquire special names along the way, but they are chapter 6's constants throughout.
 
-Your arterial blood holds its pH between 7.35 and 7.45 — through sleep, sprints, and every meal you have ever eaten. Pure water sits at 7.0, and if your blood ever matched it, you would be in intensive care. This chapter builds the chemistry behind that steadiness, using things you already know: vinegar, fizzy drinks, stomach acid, and what happens to your breathing when you run for a bus.
+Your arterial blood holds its pH between 7.35 and 7.45 — through sleep, sprints, and every meal you have ever eaten. Pure water sits at 7.0, and if your blood ever matched it, you would be in intensive care. The chemistry that pins blood pH is built from familiar things: vinegar, stomach acid, and what happens to your breathing when you run for a bus.
 
 ## Learning objectives
 
@@ -14,7 +14,7 @@ By the end of this chapter you can:
 4. Apply the Henderson–Hasselbalch equation to a mixture of an acid and its conjugate base.
 5. Explain how a buffer resists pH change, over what range it works, and why the bicarbonate system outperforms its p*K*{sub}`a`.
 
-## The pH scale hides enormous numbers
+## The pH scale
 
 Hydrogen ion concentrations in familiar liquids span about six orders of magnitude, so chemists compress them onto a logarithm:
 
@@ -29,13 +29,13 @@ Two consequences follow. First, small pH differences are large concentration dif
 The pH of body fluids. Arterial blood occupies the amber strip — a band spanning just 0.1 pH units.
 :::
 
-Water itself supplies the baseline. A tiny fraction of water molecules is always dissociated ($\mathrm{H_2O \rightleftharpoons H^+ + OH^-}$), and in pure water that leaves $[\mathrm{H^+}]$ near $10^{-7}$ mol/L — pH 7, the neutral point. Every acid–base event in the body happens against that dilute background.
+Water itself supplies the baseline. A tiny fraction of water molecules is always split into ions — **dissociated** ($\mathrm{H_2O \rightleftharpoons H^+ + OH^-}$) — and in pure water that leaves $[\mathrm{H^+}]$ near $10^{-7}$ mol/L: pH 7, the neutral point. Every acid–base event in the body happens against that dilute background.
 
-## Acids donate protons; bases accept them
+## Proton donors and acceptors
 
-An acid is a proton ($\mathrm{H^+}$) donor; a base is a proton acceptor. When an acid HA gives up its proton, what remains — $\mathrm{A^-}$ — can take the proton back, so every acid is paired with a base. The two are called a **conjugate pair**: acetic acid and acetate, $\mathrm{NH_4^+}$ and ammonia.
+An acid is a proton ($\mathrm{H^+}$) donor; a base is a proton acceptor. When an acid HA donates its proton, what remains — $\mathrm{A^-}$ — can take the proton back, so every acid is paired with a base. The two are called a **conjugate pair**: acetic acid and acetate, $\mathrm{NH_4^+}$ and ammonia.
 
-Strong acids, like the HCl in your stomach, donate essentially every proton and are spent in one direction. Most acids are **weak**: they dissociate partially, and the reaction runs in both directions at once,
+Strong acids, like the HCl in your stomach, donate essentially every proton, and the reaction runs to completion. Most acids are **weak**: they dissociate partially, and the reaction runs in both directions at once,
 
 $$
 \mathrm{HA \rightleftharpoons H^+ + A^-}
@@ -47,11 +47,11 @@ $$
 K_\mathrm{a} = \frac{[\mathrm{H^+}][\mathrm{A^-}]}{[\mathrm{HA}]}
 $$
 
-A large $K_\mathrm{a}$ means the acid readily lets go of its proton.
+A large $K_\mathrm{a}$ means the acid donates its proton readily.
 
 ## pKa is the acid's fingerprint
 
-$K_\mathrm{a}$ values are as unwieldy as $[\mathrm{H^+}]$ values, so they get the same treatment: p*K*{sub}`a` $= -\log_{10} K_\mathrm{a}$. The lower the p*K*{sub}`a`, the stronger the acid. More usefully, **p*K*{sub}`a` is the pH at which the acid is exactly half dissociated** — half HA, half $\mathrm{A^-}$. Below that pH, protons are abundant and the acid stays protonated; above it, the acid gives its proton up.
+$K_\mathrm{a}$ values are as unwieldy as $[\mathrm{H^+}]$ values, so they get the same treatment: p*K*{sub}`a` $= -\log_{10} K_\mathrm{a}$. The lower the p*K*{sub}`a`, the stronger the acid. More usefully, **p*K*{sub}`a` is the pH at which the acid is exactly half dissociated** — half HA, half $\mathrm{A^-}$. Below that pH, protons are abundant and most molecules keep theirs: they are **protonated**. Above it, most have passed theirs on: **deprotonated**.
 
 | Acid | Conjugate base | p*K*{sub}`a` | Where you meet it |
 | --- | --- | --- | --- |
@@ -73,14 +73,14 @@ $$
 
 The equation is a see-saw with the p*K*{sub}`a` at its pivot. When pH equals p*K*{sub}`a`, the log term is zero and the two forms are balanced. Each pH unit above the p*K*{sub}`a` multiplies the deprotonated share tenfold; each unit below multiplies the protonated share tenfold.
 
-The explorer below is a dynamic equilibrium drawn as two pools, with pH in charge of the balance point. Every circle is one molecule; the pools are the two forms. Drag the pH and the equilibrium shifts; hold still and the equal two-way trading carries on:
+The explorer below is a dynamic equilibrium drawn as two pools, with pH in charge of the balance point. Every circle is one molecule; the pools are the two forms. Drag the pH and the equilibrium shifts, and hold still and the equal two-way exchange carries on:
 
 :::{chem-ionisation} acetic acid (vinegar)
 :pka: 4.76
 :kind: acid
 :::
 
-The slider opens at the p*K*{sub}`a`, where the pools are level. Slide down to vinegar's own pH, about 2.5, and nearly every molecule takes its proton back. Slide up to pH 7 and the population flips: acetate outnumbers acetic acid by more than 100 to 1. The molecules have not changed; only the proton supply around them has.
+The slider opens at the p*K*{sub}`a`, where the pools are level. Slide down to vinegar's own pH, about 2.5, and nearly every molecule takes its proton back. Slide up to pH 7 and the population flips: acetate outnumbers acetic acid by more than 100 to 1. The molecules have not changed. Only the proton supply around them has.
 
 The same explorer set up for a base — the ammonia in household cleaner:
 
@@ -89,7 +89,35 @@ The same explorer set up for a base — the ammonia in household cleaner:
 :kind: base
 :::
 
-In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross oily barriers such as cell membranes. Part III follows that difference into how medicines move through the body.
+In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross the oily interior of a cell membrane. Part III follows that difference into how medicines move through the body.
+
+## Buffers
+
+Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet blood pH barely moves. The reason is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
+
+Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is the Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
+
+A buffer only works while both partners are present in quantity. Once the ratio passes about 10:1 in either direction — one pH unit either side of the p*K*{sub}`a` — the minority partner is nearly exhausted and resistance collapses. Add strong base to a weak acid a drop at a time, plotting pH against the amount added — a **titration** — and that working range appears as a shape:
+
+:::{chem-titration} acetic acid
+:pka: 4.76
+:::
+
+The flat stretch of the curve is the buffer at work: base pours in, pH creeps. The shaded band is the effective range, p*K*{sub}`a` ± 1. At the curve's flattest point — **half-equivalence**, where half the acid has been converted to its conjugate base — pH equals p*K*{sub}`a`. Beyond the band the curve turns vertical: the buffer is exhausted, and the pH leaps through the **equivalence point**, where the added base has consumed the acid entirely. Dragging the p*K*{sub}`a` slider moves the whole geometry with it.
+
+:::{note} Worked example: phosphate inside cells
+**The fluid inside cells has pH about 7.0, and phosphate's relevant p*K*{sub}`a` is 6.8. What is the ratio of $\mathrm{HPO_4^{2-}}$ to $\mathrm{H_2PO_4^-}$?**
+
+$10^{7.0 - 6.8} = 10^{0.2} \approx 1.6$. The two forms are nearly balanced — phosphate sits close to its p*K*{sub}`a` at this pH, which is where a buffer is strongest. Phosphate is one of the main buffers inside cells.
+:::
+
+## The bicarbonate system: a mediocre buffer with excellent connections
+
+By the p*K*{sub}`a` ± 1 rule, bicarbonate should be a poor buffer for blood: its apparent p*K*{sub}`a` of 6.1 lies 1.3 units below pH 7.4. It is nonetheless the body's principal extracellular buffer, because neither partner is trapped in the solution:
+
+$$
+\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}
+$$
 
 :::{note} Worked example: bicarbonate in blood
 **Blood has pH 7.4, and the carbonic acid–bicarbonate pair has an apparent p*K*{sub}`a` of 6.1. How much bicarbonate is there per dissolved CO₂?**
@@ -100,44 +128,14 @@ $$
 \frac{[\mathrm{HCO_3^-}]}{[\mathrm{CO_2}]} = 10^{1.3} \approx 20
 $$
 
-Blood carries about twenty bicarbonate ions for every dissolved CO₂.
+Blood holds about twenty bicarbonate ions for every dissolved CO₂ — a lopsided ratio, exactly what the p*K*{sub}`a` ± 1 rule warns about.
 
-A common error is writing the ratio upside down, $10^{6.1-7.4}$, which concludes that blood is mostly CO₂. Check the direction before computing: blood pH is *above* the p*K*{sub}`a`, so the *deprotonated* form (bicarbonate) must dominate.
+Writing the ratio upside down, $10^{6.1-7.4}$, concludes that blood is mostly CO₂. Check the direction before computing: blood pH is *above* the p*K*{sub}`a`, so the *deprotonated* form (bicarbonate) must dominate.
 :::
 
-## Buffers: resisting the inevitable
+This is the same reaction that gives soda water its sharp taste; in blood, both of its ends are adjustable. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the balance shifts leftwards to replace the loss, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is an *open* system with a vent and a refill line — the uncapped bottle from the equilibrium chapter, put to work. That plumbing, not the chemistry alone, is what holds pH at 7.4.
 
-Your body produces acid continuously — CO₂ from every cell, lactic acid from working muscle. Yet blood pH barely moves. The reason is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
-
-Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$); added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is the Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio — and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
-
-A buffer only works while both partners are present in quantity. Once the ratio passes about 10:1 in either direction — one pH unit either side of the p*K*{sub}`a` — the minority partner is nearly exhausted and resistance collapses:
-
-:::{chem-titration} acetic acid
-:pka: 4.76
-:::
-
-The flat stretch of the curve is the buffer at work: base pours in, pH creeps. The shaded band is the effective range, p*K*{sub}`a` ± 1. At the curve's flattest point — half-equivalence — pH equals p*K*{sub}`a`. Beyond the band the curve turns vertical: the buffer is exhausted, and each added drop moves the pH unopposed. Dragging the p*K*{sub}`a` slider moves the whole geometry with it.
-
-:::{note} Worked example: phosphate inside cells
-**The fluid inside cells has pH about 7.0, and phosphate's relevant p*K*{sub}`a` is 6.8. What is the ratio of $\mathrm{HPO_4^{2-}}$ to $\mathrm{H_2PO_4^-}$?**
-
-$10^{7.0 - 6.8} = 10^{0.2} \approx 1.6$. The two forms are nearly balanced — phosphate sits close to its p*K*{sub}`a` at this pH, which is where a buffer is strongest. Phosphate is one of the main buffers inside cells.
-:::
-
-## The bicarbonate system: a mediocre buffer with excellent connections
-
-By the p*K*{sub}`a` ± 1 rule, bicarbonate should be a poor buffer for blood: its apparent p*K*{sub}`a` of 6.1 lies 1.3 units below pH 7.4, and the 20:1 ratio from the worked example is lopsided. It is nonetheless the body's principal extracellular buffer, because neither partner is trapped in the solution:
-
-$$
-\mathrm{CO_2 + H_2O \rightleftharpoons H_2CO_3 \rightleftharpoons H^+ + HCO_3^-}
-$$
-
-This is the same reaction that gives soda water its sharp taste; in blood it runs under management. The acid partner is dissolved CO₂, and your lungs adjust it within seconds — climb a flight of stairs and you breathe harder, venting CO₂, and the equilibrium chases the loss leftwards, consuming $\mathrm{H^+}$ as it goes: a Le Chatelier shift driven by the lungs. The base partner is bicarbonate, and your kidneys top it up or shed it over hours. A buffer in a stoppered flask can only redistribute what it holds; bicarbonate is an *open* system with a vent and a refill line — the uncapped bottle, run under management. That plumbing, not the chemistry alone, is what lets it hold pH at 7.4.
-
-## Why this matters for medicine
-
-Three previews of later chapters:
+## Where this leads
 
 - **Holding blood pH steady.** Lungs and kidneys manage the two ends of the bicarbonate equation; the clinical reading of that balance waits for your physiology course and Part III.
 - **Antacids.** A tablet that settles an acid stomach is a weak base meeting a strong acid — conjugate-pair chemistry in chewable form.
@@ -166,16 +164,16 @@ Vinegar's acetic acid has pKa 4.76. In a solution at pH 7, most of the molecules
 
 :::{chem-mcq}
 Acid X has pKa 3; acid Y has pKa 8. Which statement is right?
-* X is the stronger acid — it gives up its proton at a lower pH || Lower pKa means a larger Ka: X is half-dissociated already at pH 3, while Y holds on until pH 8.
+* X is the stronger acid — it gives up its proton at a lower pH || Lower pKa means a larger Ka: X is half-dissociated already at pH 3, while Y stays mostly protonated until pH 8.
 - Y is the stronger acid — bigger numbers mean stronger || pKa is a negative logarithm, so the scale runs backwards, like pH itself.
-- They are equally strong, just active at different pH || Strength is exactly what pKa measures; they differ by a factor of 100,000 in Ka.
-- X is stronger only in strong solutions || Concentration changes how much acid there is, not the acid's intrinsic grip on its proton.
+- They are equally strong, just active at different pH || Strength is what pKa measures — these two differ a hundred-thousand-fold in Ka.
+- X is stronger only in strong solutions || Concentration changes how much acid there is, not how readily each molecule donates.
 :::
 
 :::{chem-mcq}
 You want a buffer to hold a solution at pH 7.4. The best pKa to pick is:
 - 3.5 || More than three units away — the protonated partner would be all but gone at pH 7.4.
-- 6.1 || Bicarbonate manages at this pKa in blood, but only because lungs and kidneys keep restocking it; a solution in a flask has no such help.
+- 6.1 || Bicarbonate manages at this pKa in blood, but only because lungs and kidneys keep restocking it. A solution in a flask has no such help.
 * 7.2 || Closest to the target pH, so both partners stay abundant and the buffer resists pushes in either direction.
 - 9.2 || Nearly two units away — the deprotonated partner would dominate 60-fold before you even start.
 :::
@@ -185,5 +183,5 @@ You sprint for a bus. Lactic acid enters your blood, and within seconds you are 
 * vents CO₂, pulling the bicarbonate equilibrium towards CO₂ and consuming H⁺ || Draining one end of CO₂ + H₂O ⇌ H⁺ + HCO₃⁻ makes the reaction run left, mopping up the added protons.
 - blows the lactic acid out in your breath || Lactic acid is not a gas; only CO₂ leaves by the lungs.
 - brings in extra oxygen, which neutralises the acid || Oxygen is for energy production; it neither donates nor accepts protons here.
-- cools the blood, slowing acid production || Temperature is not the control lever; the equilibrium shift is.
+- cools the blood, slowing acid production || The relief comes from the equilibrium shift, not from cooling.
 :::

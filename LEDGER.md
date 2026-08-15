@@ -70,11 +70,11 @@ coupled reactions, ATP/ADP.
 Notation: ΔG sign convention, reaction profile (energy against progress of
 reaction, with the barrier as a hump between reactant and product levels).
 
-## Chapter 8 — Water, acids, bases, and buffers
+## Chapter 8 — Acids, bases, and buffers
 
 Terms: pH, acid (proton donor), base (proton acceptor), conjugate pair,
-strong/weak acid, Ka, pKa, ionised/un-ionised, buffer, half-equivalence,
-equivalence point, titration.
+strong/weak acid, dissociated, Ka, pKa, protonated/deprotonated, buffer,
+titration, half-equivalence, equivalence point.
 Notation: pH = −log₁₀[H⁺], pKa, Henderson–Hasselbalch equation, HA / A⁻ / B /
 BH⁺ shorthand.
 

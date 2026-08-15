@@ -74,9 +74,14 @@ captures the whole stack recipe for reuse in other projects.
   the widget shows options **in authored order**, so correct answers must
   sit at varied positions (rule now in WRITING.md and the prose-sweep
   skill; every chapter reordered), and widget text is plain text only.
-  Whole-book punctuation density was left as-is because Parts I and II
-  sit at the same level — enforcing the strict budget book-wide is a
-  separate decision, not yet taken.
+- **The punctuation budget is now enforced book-wide** (August 2026, user
+  decision). Chapters 1–14 had been written before the rule hardened and
+  ran 4–8× over the em-dash allowance and 2–3× over semicolons; every
+  instance was recast rather than swapped for a comma. The whole book now
+  sits inside budget (worst case 3.2 semicolons per 1000 words, 0.6 of the
+  em-dash allowance; Parts I and II carry no em dashes at all). A
+  whole-book sweep at the same time found no banned words, no verbatim
+  cross-chapter sentence reuse, and uniform furniture in all 19 chapters.
 - **Part I has been resequenced three times in August 2026**: equilibrium
   split out and moved before acids; a "Chemical reactions" chapter inserted
   as ch 4; and finally **chapters 7 and 8 swapped** so the order follows the
@@ -270,13 +275,21 @@ reused tabs restore old slider/form state, which can look like a bug.
    earlier page load, so check against the load sequence before debugging.
 2. **M5 agenda, in rough priority:** a whole-book read-through for
    cross-chapter consistency and vocabulary drift, now that Part III has
-   settled what it inherits; a decision on whether to enforce the strict
-   punctuation budget book-wide (see the Part I pass note above); a check
-   that ch 19's length (the longest in the book) is acceptable or wants
-   trimming; the ledger's Part III entries checked against every earlier
-   chapter's pointers to confirm all promises were cashed; then the PRD's
+   settled what it inherits (the mechanical sweeps are done, so this is a
+   reading pass, not a grep pass); a check that ch 19's length (the longest
+   in the book) is acceptable or wants trimming; the ledger's Part III
+   entries checked against every earlier chapter's pointers to confirm all
+   promises were cashed; the three widget candidates below; then the PRD's
    M5 items — question bank, clinical verification of every anchor number,
    figure polish, external review.
+3. **Widget candidates identified in the August 2026 review**, ranked:
+   an energy-profile explorer for ch 7 (independent ΔG and barrier sliders
+   plus a catalyst toggle, targeting the downhill-means-fast misconception;
+   a working mockup was built and approved in that session); a steady-state
+   vs equilibrium tank for ch 17; a click-a-vertex implicit-hydrogen drill
+   for ch 10, reusing the `chem-groupspot` machinery. Rejected as
+   duplicative: a Kd slider for ch 18, a 3D before-and-after for ch 14, an
+   equation balancer for ch 4.
    The deferred roadmap ideas (per-chapter MCQ progress on roadmaps, an
    end-of-part concept web, a book-wide "threads" map) become live once
    the text is stable.

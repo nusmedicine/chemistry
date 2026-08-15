@@ -30,12 +30,13 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1 and M2 complete; M3 (Part II) nearly done.** Part I (ch 1–9) is
-  drafted and verified; Part II ch 10–14 are drafted and verified; ch 15
-  (condensation/hydrolysis) is the last stub, then the Part III roadmap
-  page and Part III.
-- **Both parts open with roadmap pages** (`/foundations-roadmap`,
-  `/organic-roadmap`) — see the decisions section.
+- **M1–M3 complete.** Part I (ch 1–9) and Part II (ch 10–15) are drafted
+  and verified. The Part III roadmap page (`/bridge-roadmap`) is in place;
+  chapters 16–18 are the remaining stubs.
+- **All three parts open with roadmap pages** (`/foundations-roadmap`,
+  `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
+  Part III's acts are Assembly (16) / Recognition (17) / Drugs (18) with
+  one skip dependency (16 → 18).
 - **The writing law hardened again in the August 2026 style audit** (see
   [AUDIT.md](AUDIT.md) for the full findings and status): punctuation
   budgets (semicolon-antithesis, drumroll colons, em-dash cap including MCQ
@@ -76,7 +77,11 @@ captures the whole stack recipe for reuse in other projects.
   chem-zwitterion pools explorer, diprotic chem-titration showing double
   buffering); 14 carbonyl (product table as the chapter's spine, four RDKit
   reaction schemes including the acetal step, glycation/HbA1c as pointers
-  only). All five were de-drifted in August 2026 against the anti-drift
+  only); 15 condensation/hydrolysis (link-family table as the spine, five
+  RDKit schemes including ATP with its anhydride/ester links highlighted,
+  the 55 mol/L water argument, favoured-but-slow closing; ch 7's coupling
+  pointer was retargeted from "Part III" to "later chapters" since the
+  phosphate-link chemistry now lands here). Ch 10–14 were de-drifted in August 2026 against the anti-drift
   rules now in WRITING.md: bridge-only openings, tables/bullets as
   organisers, no protagonist molecules, clinical facts as one-sentence
   anchors or pointers, every named transformation drawn, MCQ options
@@ -96,7 +101,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band; with `:pka2:` set it titrates a fully protonated amino acid — two sliders, two buffer bands, two equivalence points | Ch 8; diprotic in ch 13 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
-| `{chem-roadmap}` | Part roadmap (arg = part number): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
+| `{chem-roadmap}` | Part roadmap (arg = part number, 1–3): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 | `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs plus a spin toggle; the fourth substituent stays highlighted in every tab; second SDF record pre-aligned at build time onto three substituent anchors; camera pivots on the chiral centre | Ch 12 |
 | `{chem-zwitterion}` | Two-group ionisation explorer in the ionisation-explorer idiom: three pools (cation ⇌ zwitterion ⇌ anion) with molecules migrating as pH slides, group badges with per-group percentages, average net charge; the doubly-neutral form (~1 in 10⁷) is deliberately omitted | Ch 13 |
@@ -196,18 +201,17 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 15, Condensation and hydrolysis**, completes Part II — esters,
-   amides, phosphoesters/anhydrides; making and breaking biological
-   polymers (PRD bridges: peptide bonds, triglycerides, DNA backbone,
-   ATP). Ch 14 set it up deliberately: acetal formation already gives off
-   water, and the imine's water-out step is named — condensation arrives
-   as a pattern the reader has met twice. Write to the current standard:
+1. **Chapter 16, The biomolecules**, opens Part III — carbohydrates,
+   lipids, amino acids and proteins, nucleotides, read as applied
+   functional-group chemistry. Ch 14–15 planted its hooks: sugar rings
+   and acetal links, glycation/HbA1c, the link-family table, ATP's
+   anhydrides. Part III may finally teach the deferred medical material
+   (the scaffold-before-medicine rule loosens here — check WRITING.md's
+   examples policy for what still holds). Write to the current standard:
    `{chem-bridge}` opener, "Where this leads" close (2–4 bullets), five
-   transfer MCQs, figure script `ch15_*.py`, `/prose-sweep` pass, ledger
-   sweep. Then the Part III roadmap page (pattern: `00-*-roadmap.md`,
-   extend Roadmap.svelte's PARTS data with part 3, plus a fallback entry
-   in plugins/widgets.mjs ROADMAP_FALLBACKS) before drafting ch 16.
-2. **The Part I pass** (any time before Part III): convert ch 1–9 openings
+   transfer MCQs, figure script `ch16_*.py`, `/prose-sweep` pass, ledger
+   sweep.
+2. **The Part I pass** (ideally before ch 16 settles Part III vocabulary): convert ch 1–9 openings
    to bridge-plus-link (no hook paragraph), apply MCQ length parity, and
    audit for table/bullet/diagram opportunities per the current WRITING.md.
 3. Standing checklist per chapter: widgets only where they earn their place;

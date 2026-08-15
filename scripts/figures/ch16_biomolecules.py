@@ -14,6 +14,11 @@ Also writes interactive/public/structures/glucose-beta.sdf for the 3D widget.
 Haworth panels are schematic (matplotlib): the point is the up/down reading
 convention, which RDKit's skeletal layout cannot show. All RDKit molecules
 are drawn uncharged; the phospholipid and triglyceride chains are shortened.
+
+RDKit renders legends with its own built-in font and silently drops any glyph
+it lacks — an em dash comes out as a gap, and a Greek letter vanishes. Keep
+every RDKit legend to plain ASCII; matplotlib text is unaffected, so the
+Haworth panels can carry alpha and beta as Greek.
 """
 
 from pathlib import Path
@@ -175,8 +180,8 @@ k_ids, k_cols = atom_colors(oleic.GetSubstructMatches(Chem.MolFromSmarts("C=C"))
 o_ids = o_ids + k_ids
 o_cols.update(k_cols)
 draw_grid([palmitic, oleic],
-          ["palmitic acid, C16:0 — sixteen carbons, saturated",
-           "oleic acid, C18:1 — eighteen carbons, one cis kink (blue)"],
+          ["palmitic acid, C16:0: sixteen carbons, saturated",
+           "oleic acid, C18:1: eighteen carbons, one cis kink (blue)"],
           [p_ids, o_ids], [p_cols, o_cols],
           "fatty-acids.svg", size=(760, 190), n_cols=1)
 
@@ -192,8 +197,8 @@ ph_ids, ph_cols = atom_colors(plip.GetSubstructMatches(Chem.MolFromSmarts("[#15]
 e_ids = e_ids + ph_ids
 e_cols.update(ph_cols)
 draw_grid([trig, plip],
-          ["triglyceride — glycerol holding three fatty acids by esters (amber)",
-           "phospholipid — two chains, and a phosphate (blue) with a head group"],
+          ["triglyceride: glycerol holding three fatty acids by esters (amber)",
+           "phospholipid: two chains, and a phosphate (blue) with a head group"],
           [t_ids, e_ids], [t_cols, e_cols],
           "fats-anatomy.svg", size=(760, 210), n_cols=1)
 
@@ -201,7 +206,7 @@ draw_grid([trig, plip],
 chol = Chem.MolFromSmiles("CC(C)CCCC(C)C1CCC2C3CC=C4CC(O)CCC4(C)C3CCC12C")
 assert chol is not None
 c_ids, c_cols = atom_colors(chol.GetSubstructMatches(Chem.MolFromSmarts("[OX2H]")), AMBER)
-draw_grid([chol], ["cholesterol — four fused rings, one hydroxyl (amber)"],
+draw_grid([chol], ["cholesterol: four fused rings, one hydroxyl (amber)"],
           [c_ids], [c_cols], "cholesterol.svg", size=(560, 260), n_cols=1)
 
 # Tripeptide Gly-Ala-Ser: backbone amber, side chains blue.
@@ -215,7 +220,7 @@ side = [a.GetIdx() for a in pep.GetAtoms() if a.GetIdx() not in backbone]
 s_cols = {i: BLUE for i in side}
 b_cols.update(s_cols)
 draw_grid([pep],
-          ["a three-unit peptide — backbone amber, side chains blue"],
+          ["a three-unit peptide: backbone amber, side chains blue"],
           [list(backbone) + side], [b_cols], "peptide-anatomy.svg",
           size=(760, 230), n_cols=1)
 
@@ -235,7 +240,7 @@ br_ids, br_cols = atom_colors(bridge, AMBER)
 all_ids = bases_ids + br_ids
 bases_cols.update(br_cols)
 draw_grid([dinuc],
-          ["two DNA units — bases blue; the phosphodiester bridge (amber) joins sugar to sugar"],
+          ["two DNA units: bases blue; the phosphodiester bridge (amber) joins sugar to sugar"],
           [all_ids], [bases_cols], "dinucleotide.svg", size=(760, 300), n_cols=1)
 
 

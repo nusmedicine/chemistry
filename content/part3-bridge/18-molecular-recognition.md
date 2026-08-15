@@ -1,7 +1,7 @@
 # Molecular recognition
 
 :::{chem-bridge} chapter 17
-Metabolism's moves all wait for an enzyme, and the enzyme is the sharpest case of something more general: a protein binding one chosen molecule, tightly and specifically, with no covalent bond involved. How weak attractions manage that — folding chains, pairing DNA's strands, holding molecules on receptors — is this chapter's subject.
+Metabolism's moves all wait for an enzyme, and the enzyme is the sharpest case of something more general: a protein binding one chosen molecule, tightly and specifically, with no covalent bond involved. How weak attractions manage that — folding chains, pairing DNA's strands, setting proteins into membranes and holding molecules on receptors — is this chapter's subject.
 :::
 
 ## Learning objectives

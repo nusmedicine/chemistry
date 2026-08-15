@@ -68,9 +68,10 @@ pass the checklist at the bottom before it is committed.
      distinguishing phrase and no data ("the hydrogen bond, the attraction
      water is built on"). It answers "how many are coming, and how do they
      differ?" and nothing more.
-  2. **Headings that mirror the family** — a family heading with a `###`
-     sub-heading per member, so the reader is never inside a member without
-     seeing the family; siblings at one level, sub-cases subordinate or
+  2. **Headings that mirror the family** — when the members are
+     section-length, a family heading with a `###` sub-heading per member,
+     so the reader is never inside a member without seeing the family (a
+     run of three short paragraphs needs only the preview); siblings at one level, sub-cases subordinate or
      folded in, never a sub-case dressed as a sibling.
   3. **The comparison table at the end** of the run, once every member has
      been met ("The three attractions, side by side:"): the detailed

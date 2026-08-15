@@ -10,7 +10,7 @@ were).
 
 Status key: `[ ]` open · `[x]` fixed (commit) · `[-]` won't fix (reason).
 
-## A. Organiser failures (the new rule) — done (August 2026; ch 10 left: the hydrogen drill covers it, the figure caption stays; ch 19 section map not added, a sequence rather than siblings; ch 14 glucose-ring heading kept as an application section)
+## A. Organiser failures (the new rule) — done, then REDONE after the user sampled the result: the first pass put the detailed table at the fork, which confused (a table of unfamiliar terms under "The hydrogen bond"); the rule was reshaped to preview-at-the-fork → member sub-headings (###, first use in the book) → comparison table at the end, and ch 2, 3, 11, 12, 14, 15, 16, 17 were restructured to it (August 2026; ch 10 left: the hydrogen drill covers it, the figure caption stays; ch 19 section map not added, a sequence rather than siblings; ch 14 glucose-ring heading kept as an application section)
 
 1. `[x]` **Ch 11** — six oxygen groups walked (L36–40: hydroxyl, ether,
    aldehyde, ketone, carboxyl, ester) with no map; "The ten groups at a

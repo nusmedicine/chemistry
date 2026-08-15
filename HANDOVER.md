@@ -172,8 +172,16 @@ captures the whole stack recipe for reuse in other projects.
   **"Hierarchy made visible"** (a run of three or more sibling categories
   gets a table or list at the point of divergence, and headings mirror the
   hierarchy; step 10 of the review checklist; also in the prose-sweep skill),
-  which the user asked for on seeing that spine tables everywhere sat *after*
-  the walk. Notable corrections: "five orders below sodium" (three places;
+  which the user asked for on seeing that categories arrived with no map.
+  **The rule was reshaped once**: the first fix put the detailed comparison
+  table at the fork, and on sampling the result the user found a table of
+  unfamiliar terms under "The hydrogen bond" confusing. The settled form
+  (mocked on ch 3, approved, then applied to ch 2, 11, 12, 14, 15, 16, 17)
+  is the textbook one: a light preview at the fork (a sentence, or bullets
+  when there are three or more members, names and one phrase each, no
+  data), a family heading with `###` sub-headings per member (the first
+  `###` in the book), and the comparison table at the *end* of the run as
+  the summary. Notable corrections: "five orders below sodium" (three places;
   it is ~6.5), chlorine 35.5 against an integer mass-number definition,
   CO₂'s shape against the pairs rule, ch 4's reversible example was a
   physical change, ch 14's "no other group reacts with water", ch 17's CO₂

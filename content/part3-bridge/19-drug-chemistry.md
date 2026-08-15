@@ -139,7 +139,9 @@ Some medicines are given in a form that does nothing until the body's own chemis
 
 Omeprazole is switched on by acid rather than by water. Trapped beside the enzyme that pumps the stomach's hydrochloric acid, its sulfoxide rearranges into a form that bonds covalently to that enzyme and stops it. A covalent bond does not come off, so secretion resumes only as the cell builds new pumps over the following days, long after the drug itself has gone from the blood.
 
-Penicillin ends the same way, bonded for good to a different enzyme, though nothing switches it on: it arrives ready to react.
+## Bonded for good
+
+Omeprazole's covalent bond is one of two in this chapter. Penicillin makes the other, on a different enzyme, and nothing switches it on: it arrives ready to react.
 
 :::{figure} figures/penicillin-lactam.svg
 :alt: Two skeletal structures. Benzylpenicillin with its four-membered ring, containing the nitrogen and the carbonyl carbon, highlighted amber. Beside it the same molecule with that ring opened, now showing a carboxylic acid and a ring N-H, both highlighted amber.

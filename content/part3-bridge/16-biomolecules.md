@@ -130,13 +130,13 @@ Every amino acid except glycine has four different attachments on its central ca
 
 ## Nucleotides and DNA's backbone
 
-ATP's stalk can now be named in full. The two fused nitrogen rings are **adenine**, one of a small family of flat, nitrogen-ring compounds called **bases**. The five-cornered sugar is **ribose**, and base plus sugar plus phosphate makes a **nucleotide**. ATP is a nucleotide with two extra phosphates on its tail.
+ATP's stalk can now be named in full. The two fused nitrogen rings are **adenine**, one of a small family of flat, nitrogen-ring compounds called **bases** (a naming accident: they do accept protons weakly, but the word here labels the family, not the acid–base role). The five-cornered sugar is **ribose**, and base plus sugar plus phosphate makes a **nucleotide**. ATP is a nucleotide with two extra phosphates on its tail.
 
 DNA's units differ in two details. The sugar is **deoxyribose** (ribose short of one hydroxyl), and four bases appear: adenine, guanine, cytosine and thymine, written A, G, C, T. To keep sugar numbering separate from base numbering, the sugar's carbons take primes, 1′ ("one-prime") to 5′: the base sits on 1′, phosphates on 5′.
 
 :::{figure} figures/dinucleotide.svg
 :alt: The skeletal structure of two DNA nucleotides joined together. Two flat nitrogen-containing bases, highlighted in blue, each hang from a five-cornered sugar ring. A phosphate group highlighted in amber bridges the two sugars, linking one sugar's 3-prime carbon to the other sugar's 5-prime carbon. A further free phosphate sits on the end sugar.
-Two DNA units. Each base (blue) rides its own sugar; the amber phosphodiester bridge joins sugar to sugar, 3′ to 5′.
+Two DNA units. Each base (blue) rides its own sugar; the amber phosphate bridge joins sugar to sugar, 3′ to 5′.
 :::
 
 Each bridging phosphate makes two ester links, one to each neighbouring sugar: a **phosphodiester** bridge, joining one unit's 3′ carbon to the next unit's 5′. A strand therefore has direction, with a free 5′ at one end and a free 3′ at the other, and sequences are read **5′ → 3′**, the convention every genetics lecture assumes. The ribose-built version of the same chain is **RNA**; the grammar is identical.

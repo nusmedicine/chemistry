@@ -23,7 +23,7 @@ Four medicines, each built from between twenty and forty-five atoms:
 Four medicines with their ionisable group in blue and, in amber, one link on each that a later section returns to: the ester the body splits, the amide it leaves alone, the ring it opens, and the sulfoxide that acid rearranges.
 :::
 
-Rings, carboxyls, amides, esters, a hydroxyl on a ring, a ring nitrogen with a lone pair, sulfur in two of its forms, all of them met in organic chemistry. Reading a drug means listing its groups and asking what each one does at body pH.
+Rings, carboxyls, amides, esters, a hydroxyl on a ring (a **phenol**), a ring nitrogen with a lone pair (a **pyridine** ring), sulfur in two of its forms (one of them the S=O of a **sulfoxide**), all of them met in organic chemistry or named here. Reading a drug means listing its groups and asking what each one does at body pH.
 
 | Drug | Groups present | Ionisable group and p*K*{sub}`a` | Charge at pH 7.4 | logP |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ The last two columns decide where a drug goes: what charge it holds in a given c
 
 ## Charge at body pH
 
-Work from the structure, not from the name. Three of the four groups need no new ruling. A carboxyl ionises above its p*K*{sub}`a` and the molecule is negatively charged there, while a nitrogen with a lone pair collects a proton below its own p*K*{sub}`a` and is positive there, in a ring exactly as in a chain. The group that does need a ruling is paracetamol's hydroxyl. Attached to a benzene ring, a hydroxyl is a **phenol**, and the ring pulls hard enough on the O–H to make it a weak acid of p*K*{sub}`a` 9.5, far weaker than a carboxyl but an acid nonetheless. Everything else on these four structures stays neutral at any pH the body reaches.
+Work from the structure, not from the name. Three of the four groups need no new ruling. A carboxyl ionises above its p*K*{sub}`a` and the molecule is negatively charged there, while a nitrogen with a lone pair collects a proton below its own p*K*{sub}`a` and is positive there, in a ring exactly as in a chain. The group that does need a ruling is paracetamol's hydroxyl. Attached to a benzene ring, a hydroxyl is a phenol, and the ring pulls hard enough on the O–H to make it a weak acid of p*K*{sub}`a` 9.5, far weaker than a carboxyl but an acid nonetheless. Everything else on these four structures stays neutral at any pH the body reaches.
 
 Only then does the arithmetic start. Henderson–Hasselbalch rearranges to a ratio, which for an acid is
 
@@ -67,7 +67,7 @@ Where oral medicines sit. The values are measured on the uncharged form, so ioni
 
 Almost every drug taken by mouth lands between 0 and 3, and both ends of the axis show why. Glucose, at −3, needs dedicated transport proteins to cross a membrane at all. Push much beyond 3 and a molecule stops dissolving in gut fluid and collects in body fat instead of reaching its target.
 
-The brain applies the same test more strictly. Tight junctions seal its capillaries, so anything entering crosses membranes rather than slipping between cells, an arrangement called the **blood–brain barrier**. Uncharged paracetamol crosses it and treats fever from the inside. Penicillin, ionised at blood pH, barely enters, which is why meningitis needs doses far above those that cure a sore throat.
+The brain applies the same test more strictly. The cells lining its capillaries are sealed to one another, so anything entering crosses membranes rather than slipping between cells, an arrangement called the **blood–brain barrier**. Uncharged paracetamol crosses it and treats fever from the inside. Penicillin, ionised at blood pH, barely enters, which is why meningitis needs doses far above those that cure a sore throat.
 
 ::::{note} Worked example: from the label to the blood
 **A paracetamol tablet contains 500 mg. Molar mass 151 g/mol, and total body water in a 70 kg adult is about 42 L. How many molecules is that, and what concentration if the drug spreads through body water?**
@@ -86,7 +86,7 @@ A weak acid is almost wholly uncharged in the stomach at pH 1.5 and almost wholl
 Only the uncharged form crosses, so it settles to the same concentration on both sides. The compartment holding more of its share as the charged form therefore holds more drug in total.
 :::
 
-The rule predicts direction reliably and location badly, and the failure is worth more than the rule. Aspirin should on this argument be absorbed mainly from the stomach, where it is uncharged. It is not. Most of it is absorbed further down, in the small intestine at pH 6 to 7, where 99.9% of it is ionised. Folds and villi give the small intestine a surface measured in tens of square metres against a fraction of one for the stomach, and a tablet spends hours there against minutes above. The remaining 0.1% is replenished the instant any of it crosses, and over that much surface, for that long, a small fraction is plenty.
+The rule predicts direction reliably and location badly, and the failure is worth more than the rule. Aspirin should on this argument be absorbed mainly from the stomach, where it is uncharged. It is not. Most of it is absorbed further down, in the small intestine at pH 6 to 7, where 99.9% of it is ionised. Folds and finger-like villi give the small intestine an absorbing surface measured in tens of square metres against a fraction of one for the stomach, and a tablet spends hours there against minutes above. The remaining 0.1% is replenished the instant any of it crosses, and over that much surface, for that long, a small fraction is plenty.
 
 Treat the rule as a first approximation, then. It earns its place in what happens when two compartments are held at pH values far apart.
 
@@ -137,7 +137,7 @@ Paracetamol shows both stages and their limits. Most of a normal dose skips phas
 
 Some medicines are given in a form that does nothing until the body's own chemistry converts it. A **prodrug** built with an ester group is hydrolysed by esterases in the gut wall and blood, which releases the active acid. The ester masks a charge that would otherwise stop the molecule being absorbed at all.
 
-Omeprazole is switched on by acid rather than by water. Trapped beside the enzyme that pumps the stomach's hydrochloric acid, its sulfoxide rearranges into a form that bonds covalently to that enzyme and stops it. A covalent bond does not come off, so secretion resumes only as the cell builds new pumps over the following days, long after the drug itself has gone from the blood.
+Omeprazole is switched on by acid rather than by water. Trapped beside the enzyme that pumps the stomach's hydrochloric acid (the proton pump, which gives the drug class its name), its sulfoxide rearranges into a form that bonds covalently to that enzyme and stops it. A covalent bond does not come off, so secretion resumes only as the cell builds new pumps over the following days, long after the drug itself has gone from the blood.
 
 ## Bonded for good
 

@@ -188,18 +188,19 @@ head group, cholesterol (anatomy only), backbone, side chain, the four
 side-chain classes (hydrophobic/polar/acidic/basic), residue,
 N-terminus / C-terminus (read N → C), cysteine, disulfide bridge
 (ch 11's sulfur pairing named), L-amino acid default, insulin
-(disulfide anchor), base / adenine, guanine, cytosine, thymine (A G C
+(disulfide anchor), base in the nucleotide sense (flagged as a different sense from ch 8's proton acceptor) / adenine, guanine, cytosine, thymine (A G C
 T), ribose / deoxyribose, nucleotide, phosphodiester, RNA (named, one
 sentence), leucine/serine/aspartate/lysine/alanine/glycine (class
-examples only, structures not required).
+examples only, structures not required), galactose, fructose, steroid hormones and bile salts (named only), sugars = carbohydrates (the class name given once in the families table).
 Notation: prime numbering 1′–5′, strand direction 5′ → 3′, α-1,4 /
 β-1,4 / α-1,6 link names.
 
 ## Chapter 17 — The chemical moves of metabolism
 
-Terms: move (plain-English organiser), hydride (H⁻, hydrogen with both
+Terms: move (plain-English organiser), central metabolism (the shared pathways that dismantle food and rebuild the body's molecules), hydride (H⁻, hydrogen with both
 bonding electrons), dehydrogenase, FADH₂ (FAD's loaded form), kinase,
-glucose 6-phosphate (the chapter's single named intermediate),
+phosphorylation / phosphoryl transfer (named as lecture-note labels for phosphate transfer),
+glucose 6-phosphate (the chapter's single named intermediate), carrier (ch 9's sense kept: a molecule holding a group or an electron pair ready to hand on),
 "high-energy bond" decoded (a reaction property, never a spring in the
 bond), acyl, acetyl, thioester, coenzyme A / CoA (thiol-tipped handle,
 structure not drawn), acetyl-CoA, decarboxylation, hydration/
@@ -208,17 +209,17 @@ phosphate as vitamin B6's working form (cashing ch 14's pointer),
 steady state (constant amounts, matched flows; vs equilibrium), ATP
 turnover (~50 g pool, ~65 kg/day flow). Glycolysis, TCA cycle and fat
 oxidation are named only in Where-this-leads pointers.
-Notation: the ~P squiggle, read as shorthand.
+Notation: the ~P squiggle, read as shorthand; R for "the rest of the molecule" (glossed once, in R–C=O).
 
 ## Chapter 18 — Molecular recognition
 
 Terms: recognition/binding (plain use), attraction strengths table
 (kJ/mol scale for weak contacts), ionic contact, folding / fold,
-hydrophobic core, binding site, active site, ligand, denature (egg-white
+hydrophobic (dry) core, hydrogen-bond donor (N–H, O–H) and acceptor (a lone pair on N or O), binding site, active site, ligand, denature (egg-white
 anchor), base pair (A:T two H-bonds, G:C three; two-ring faces
 one-ring), double helix (named), complementarity (each strand specifies
 its partner), membrane protein (hydrophobic belt), channel (lined
-pore — how ions cross, cashing ch 1's electrolytes pointer), receptor
+pore — how ions and other charged passengers such as amino acids cross, cashing ch 1's electrolytes pointer), receptor
 (outward binding site), Kd (dissociation constant; small = tight;
 [ligand] = Kd gives half-occupancy), occupancy = c ÷ (c + Kd), affinity,
 specificity. Dose–response, competition and enzyme saturation are named
@@ -227,9 +228,9 @@ Notation: Kd; the occupancy fraction written in words and plain arithmetic.
 
 ## Chapter 19 — The chemistry of drugs
 
-Terms: phenol (hydroxyl on a benzene ring; weak acid, p*K*{sub}`a` ≈ 10),
+Terms: phenol (hydroxyl on a benzene ring; weak acid, p*K*{sub}`a` 9.5), pyridine ring and sulfoxide (named, from the four-medicines figure), activated donor (a group loaded onto a carrier, as acetyl on CoA),
 logP (octanol/water partition, logarithmic, measured on the uncharged
-form), blood–brain barrier (tight junctions, so entry means crossing
+form), blood–brain barrier (capillary cells sealed to one another, so entry means crossing
 membranes), pH partition rule (uncharged form crosses; stated with its
 limit, that surface area and time decide where absorption happens), ion
 trapping, urine alkalinisation with sodium bicarbonate (aspirin overdose,
@@ -238,9 +239,8 @@ enzymes (one O atom into the drug, the other to water), NADPH (NADH's
 near-twin, for building work), conjugation, glucuronic acid / glucuronide,
 sulfate conjugate, NAPQI (named as paracetamol's reactive oxidation
 product), glutathione (three-unit peptide, cysteine thiol), acetylcysteine
-(named as the antidote), prodrug, esterase, proton pump and the stomach's
-acid-secreting cells (named in plain words), β-lactam (ch 15's strained
-amide, now named), tight junction (named in the barrier definition).
+(named as the antidote), prodrug, esterase, proton pump (named, and the source of the drug-class name), β-lactam (ch 15's strained
+amide, now named), conjugation disambiguated from conjugate pairs, aspirin's hydrolysis to salicylic acid (cashing ch 11's ester pointer).
 Notation: 10^(pH − pKa) as the charged/uncharged ratio (the Henderson–
 Hasselbalch rearrangement, written out); logP values on a signed scale.
 

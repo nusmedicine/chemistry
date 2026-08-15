@@ -18,11 +18,11 @@ By the end of this chapter you can:
 A gram of glucose releases about 16 kJ when it burns (food labels round carbohydrate as a class to 17), and the figure is identical whether the burning happens in a flame or in you: ΔG depends on start and finish, never on the route. The routes could hardly differ more. A flame takes the whole drop in one leap and loses everything as heat. The body takes the identical drop as a staircase of about thirty enzyme-catalysed steps, each one small, and at particular steps the energy is captured rather than lost: loaded onto ATP, or removed as an electron pair on NADH for the electron transport chain to convert later.
 
 :::{figure} figures/stepwise-burn.svg
-:alt: Two energy diagrams with the same start and end levels, glucose plus oxygen above and carbon dioxide plus water below. On the left, a single red arrow drops the full height, labelled one drop, all of it heat. On the right, the drop is a staircase of ten small steps, with small arrows at four steps capturing energy as NADH or ATP.
+:alt: Two energy diagrams with the same start and end levels, glucose plus oxygen above and carbon dioxide plus water below. On the left, a single red arrow drops the full height, labelled one drop, all of it heat. On the right, the drop is a staircase of small steps, ten drawn to stand for about thirty, with small arrows at four steps capturing energy as NADH or ATP.
 The flame and the cell release the same energy between the same endpoints. The staircase is what makes capture possible.
 :::
 
-The steps repeat. Across glucose burning, fat burning and the rest of central metabolism, nearly every arrow on the chart is one of seven chemical moves, each of them chemistry already met, and the sections that follow take them in this order:
+The steps repeat. Across glucose burning, fat burning and the rest of **central metabolism** (the shared pathways that dismantle food and rebuild the body's own molecules), nearly every arrow on the chart is one of seven chemical moves, each of them chemistry already met, and the sections that follow take them in this order:
 
 | Move | What changes | The chemistry it reuses |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ Enzymes running this move are **dehydrogenases**, a name worth recognising on si
 
 ## Phosphates change hands
 
-Within seconds of entering a cell, glucose is pinned with a phosphate taken from ATP, becoming glucose 6-phosphate (the phosphate named by its carbon). The move is one link traded for another: ATP's outer anhydride is opened, and a phosphoester forms on glucose's C6 hydroxyl. Because the anhydride's hydrolysis is the steeper drop, the combined step is downhill: coupling, performed in a single reaction.
+Within seconds of entering a cell, glucose is pinned with a phosphate taken from ATP, becoming glucose 6-phosphate (the phosphate named by its carbon), a step lecture notes call **phosphorylation** or phosphoryl transfer. The move is one link traded for another: ATP's outer anhydride is opened, and a phosphoester forms on glucose's C6 hydroxyl. Because the anhydride's hydrolysis is the steeper drop, the combined step is downhill: coupling, performed in a single reaction.
 
 The transfer has a second job. At body pH the new phosphate is negatively charged, and charged molecules cannot cross the membrane's oily interior: the glucose is now locked in. Enzymes that move phosphate groups are **kinases**, the most numerous enzyme name on any chart.
 
@@ -50,7 +50,7 @@ Lecture slides write ATP's outer link with a squiggle, ~P, and call it a **high-
 
 ## Acyl groups travel on sulfur
 
-When sugar and fat are dismantled, the pieces converge on one two-carbon fragment: the **acetyl** group, CH₃–C=O. A carbonyl fragment of this kind, any R–C=O awaiting a partner, is an **acyl** group, and moving acyl groups between molecules is metabolism's other great transfer.
+When sugar and fat are dismantled, the pieces converge on one two-carbon fragment: the **acetyl** group, CH₃–C=O. A carbonyl fragment of this kind, any R–C=O awaiting a partner (R standing for whatever the rest of the molecule is), is an **acyl** group, and moving acyl groups between molecules is metabolism's other great transfer.
 
 The link used is a **thioester**: an ester with sulfur in the bridging position. The sulfur belongs to **coenzyme A** (CoA), a long molecule whose only reactive part is the thiol at its tip, and acetyl riding CoA is **acetyl-CoA**, the compound at the centre of every metabolic chart.
 

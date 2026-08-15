@@ -29,7 +29,7 @@ Individually feeble, these attractions become firm in numbers, and their weaknes
 
 ## Folding
 
-In water, a protein chain of several hundred residues collapses to one specific shape within seconds, and the side-chain classes decide the shape. Hydrophobic side chains are squeezed inward by the water they cannot join, forming a dry core: the exclusion that gathers oil into droplets, now sculpting a molecule. Polar and charged side chains end up on the outside, facing the water. Hydrogen bonds and ionic contacts between distant parts of the chain pin the arrangement, and an occasional disulfide bridge staples it.
+In water, a protein chain of several hundred residues collapses to one specific shape within seconds, and the side-chain classes decide the shape. Hydrophobic side chains are squeezed inward by the water they cannot join, forming a dry, **hydrophobic core**: the exclusion that gathers oil into droplets, now sculpting a molecule. Polar and charged side chains end up on the outside, facing the water. Hydrogen bonds and ionic contacts between distant parts of the chain pin the arrangement, and an occasional disulfide bridge staples it.
 
 :::{figure} figures/folding-forces.svg
 :alt: A schematic folded protein chain. Grey hydrophobic side chains cluster in a shaded central core; blue polar and amber or red charged side chains sit on the outside. A dashed blue line between two surface groups is labelled hydrogen bond, and a dotted amber line between a plus and a minus group is labelled ionic contact.
@@ -69,7 +69,7 @@ The bilayer with its machinery. The channel's lining is polar, and the receptor'
 
 ## Binding is an equilibrium
 
-Binding is written like any reversible reaction: ligand + protein ⇌ complex. Its strength is quoted as **Kd**, the equilibrium constant of the *dissociation* direction, d for the complex falling apart. The harder the complex is to pull apart, the smaller the constant: **small Kd, tight binding**. And at a ligand concentration equal to Kd, half the sites are occupied, the balance point of the see-saw, as pH equal to p*K*{sub}`a` gives half-protonation.
+Binding is written like any reversible reaction: ligand + protein ⇌ complex. Its strength is quoted as **Kd**, the equilibrium constant of the *dissociation* direction, d for the complex falling apart. The harder the complex is to pull apart, the smaller the constant: **small Kd, tight binding**. And at a ligand concentration equal to Kd, half the sites are occupied, the balance point, as pH equal to p*K*{sub}`a` gives half-protonation.
 
 :::{figure} figures/binding-curve.svg
 :alt: A graph of fraction of sites occupied against ligand concentration on a logarithmic axis running from one hundredth of Kd to one hundred times Kd. The curve is an S shape rising from near zero to near one, crossing one half exactly where the concentration equals Kd, marked with a dashed line.
@@ -88,7 +88,7 @@ The inversion to avoid is reading the larger Kd as the stronger binder. Kd belon
 
 ## When the pH changes
 
-Every contact in a binding site depends on the state of the groups making it, and the charged contacts depend on pH. An amine can anchor a ligand ionically only while it is protonated; a COO⁻, only while it is deprotonated. Shift the pH across either group's p*K*{sub}`a` and the contact is lost: the ionisation see-saw, now moving binding strengths rather than absorption.
+Every contact in a binding site depends on the state of the groups making it, and the charged contacts depend on pH. An amine can anchor a ligand ionically only while it is protonated; a COO⁻, only while it is deprotonated. Shift the pH across either group's p*K*{sub}`a` and the contact is lost: the ionisation balance of the acid–base chapters, now moving binding strengths rather than membrane crossing.
 
 ::::{note} Worked example: a contact against pH
 **A ligand is held partly by an ionic contact: its amine (p*K*{sub}`a` 9) against a protein COO⁻. What happens to this contact at pH 7.4, and in a laboratory buffer at pH 11?**

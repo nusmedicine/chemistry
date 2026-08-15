@@ -137,7 +137,7 @@ The backbone never varies; the sequence of bases is the information. How two str
 | Family | Unit | Link between units | Reading convention |
 | --- | --- | --- | --- |
 | sugars (carbohydrates) | D-sugars | glycosidic (an acetal) | anomers: α down, β up |
-| lipids (fats and relatives) | glycerol + fatty acids; cholesterol stands alone | ester (none in cholesterol) | shorthand C16:0 (carbons : double bonds) |
+| lipids (fats and relatives) | glycerol + fatty acids (cholesterol stands alone) | ester (none in cholesterol) | shorthand C16:0 (carbons : double bonds) |
 | proteins | L-amino acids | peptide bond (an amide) | sequence read N → C |
 | DNA and RNA | nucleotides | phosphodiester | strand read 5′ → 3′ |
 

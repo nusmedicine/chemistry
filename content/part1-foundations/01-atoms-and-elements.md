@@ -22,7 +22,7 @@ Protons and neutrons weigh about the same; electrons weigh almost nothing (about
 
 ## Isotopes: same element, different weight
 
-Neutron count can vary without changing the element. Carbon comes as carbon-12 (6 protons, 6 neutrons), carbon-13 (6 and 7) and carbon-14 (6 and 8). These are **isotopes** of carbon: chemically identical, because chemical behaviour is set by protons and electrons, not neutrons. Carbon-14 happens to be radioactive, which is how archaeologists date old bones and hospitals label molecules for scans. The chemistry stays carbon throughout.
+Neutron count can vary without changing the element. Carbon comes as carbon-12 (6 protons, 6 neutrons), carbon-13 (6 and 7) and carbon-14 (6 and 8). These are **isotopes** of carbon: chemically identical, because chemical behaviour is set by protons and electrons, not neutrons. Carbon-14 happens to be radioactive, which is how archaeologists date old bones. Hospitals use the same idea, with shorter-lived isotopes of other elements, to label molecules for scans. The chemistry stays carbon throughout.
 
 ## The body's shortlist
 

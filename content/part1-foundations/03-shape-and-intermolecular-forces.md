@@ -81,7 +81,7 @@ Molecules with no polar bonds still attract each other weakly. Electrons are alw
 
 Whether two substances mix comes down to whether their molecules can attract each other as well as they attract themselves.
 
-Sugar vanishes into tea because glucose is studded with O–H groups, and water hydrogen-bonds to them as readily as to itself. Alcohol mixes with water for the same reason. Salt dissolves through water's charged faces, as chapter 2 showed.
+Sugar vanishes into tea because glucose is studded with O–H groups, and water hydrogen-bonds to them as readily as to itself. Alcohol mixes with water for the same reason. Salt dissolves through water's charged faces, as the bonding chapter showed.
 
 Cooking oil does not dissolve. An oil molecule is almost entirely C–H bonds: nonpolar, with nothing water can bond to. The summary rule is **like dissolves like**: polar dissolves polar and ions, nonpolar dissolves nonpolar.
 

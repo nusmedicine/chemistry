@@ -105,7 +105,7 @@ The difference is rigidity. Every single bond in a chain rotates freely, so a sa
 The same chain with and without a double bond. Kinked chains cannot lie flat against their neighbours, so the attractions between them stay weak.
 :::
 
-This is the chemistry behind two words on every nutrition label. A **saturated** fat has no double bonds, so its chains hold the full count of hydrogens and pack closely, and it is solid like butter. An **unsaturated** fat has one or more C=C kinks, its chains pack badly, the dispersion forces stay weak, and it pours. Part III returns to these chains when they become cell membranes.
+This is the chemistry behind two words on every nutrition label. A **saturated** fat has no double bonds, so its chains hold the full count of hydrogens and pack closely, and it is solid like butter. An **unsaturated** fat has one or more C=C kinks, its chains pack badly, the dispersion forces stay weak, and it pours. Later chapters return to these chains, and to the membranes they build.
 
 ## Where this leads
 

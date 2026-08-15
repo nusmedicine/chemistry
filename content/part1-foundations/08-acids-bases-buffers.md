@@ -89,7 +89,7 @@ The same explorer set up for a base, the ammonia in household cleaner:
 :kind: base
 :::
 
-In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross the oily interior of a cell membrane. Part III follows that difference into how medicines move through the body.
+In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross the oily interior of a cell membrane. The drug chapter follows that difference into how medicines move through the body.
 
 ## How buffers work
 

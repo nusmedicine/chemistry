@@ -23,7 +23,7 @@ Four medicines, each built from between twenty and forty-five atoms:
 Four medicines with their ionisable group in blue and, in amber, one link on each that a later section returns to: the ester the body splits, the amide it leaves alone, the ring it opens, and the sulfoxide that acid rearranges.
 :::
 
-Rings, carboxyls, amides, esters, a hydroxyl on a ring, a ring nitrogen with a lone pair, sulfur in two of its forms, all of them from Part II. Reading a drug means listing its groups and asking what each one does at body pH.
+Rings, carboxyls, amides, esters, a hydroxyl on a ring, a ring nitrogen with a lone pair, sulfur in two of its forms, all of them met in organic chemistry. Reading a drug means listing its groups and asking what each one does at body pH.
 
 | Drug | Groups present | Ionisable group and p*K*{sub}`a` | Charge at pH 7.4 | logP |
 | --- | --- | --- | --- | --- |

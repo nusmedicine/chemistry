@@ -61,7 +61,7 @@ The remaining groups: nitrogen's amine and amide, sulfur's thiol, and the phosph
 
 Nitrogen bonded into a skeleton with its lone pair showing is an **amine**: the base group, collecting protons the way carboxyl donates them. Small amines smell of fish. Join a carbonyl straight to the nitrogen and the result is an **amide**. The lone pair is drawn into the C=O, so it is no base at all, but it is rigid, stable and hydrogen-bonding, the repeating unit that holds proteins together.
 
-An SH in place of the OH makes a **thiol**, hydroxyl's sulfur cousin, a modest group with a strong smell. Ethanethiol is the stench deliberately added to LPG so that a leak can be smelt at once. Two thiols can also bond sulfur-to-sulfur, and Part III uses that bond to staple proteins into shape.
+An SH in place of the OH makes a **thiol**, hydroxyl's sulfur cousin, a modest group with a strong smell. Ethanethiol is the stench deliberately added to LPG so that a leak can be smelt at once. Two thiols can also bond sulfur-to-sulfur, and The molecular-recognition chapter uses that bond to staple proteins into shape.
 
 Phosphorus in a cage of oxygens is the **phosphate** group. It is negatively charged at body pH, and the charge does the work: it keeps molecules locked inside cells and makes backbones repel each other. Phosphate links the units of DNA, and it is the group transferred from ATP when energy coupling is done chemically.
 

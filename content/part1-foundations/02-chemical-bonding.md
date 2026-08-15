@@ -62,7 +62,7 @@ An atom shares once for each electron it needs, which fixes how many bonds each 
 | N | 2, 5 | 3 | 3 | NH₃ (the sharpness of cleaning ammonia) |
 | C | 2, 4 | 4 | 4 | CH₄ (cooking gas) |
 
-These four numbers return throughout Part II. Carbon's four bonds are why it can build frameworks of any size while the other elements decorate them. Sulfur usually shares twice, and phosphorus is more flexible. Part II returns to both.
+These four numbers return throughout organic chemistry. Carbon's four bonds are why it can build frameworks of any size while the other elements decorate them. Sulfur usually shares twice, and phosphorus is more flexible. The functional-groups chapter returns to both.
 
 ## Electronegativity: sharing is rarely equal
 

@@ -30,10 +30,10 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1 and M2 complete; M3 (Part II) two-thirds done.** Part I (ch 1–9) is
-  drafted and verified; Part II ch 10–13 are drafted and verified; ch 14
-  (carbonyl) and 15 (condensation/hydrolysis) are the remaining stubs, then
-  Part III.
+- **M1 and M2 complete; M3 (Part II) nearly done.** Part I (ch 1–9) is
+  drafted and verified; Part II ch 10–14 are drafted and verified; ch 15
+  (condensation/hydrolysis) is the last stub, then the Part III roadmap
+  page and Part III.
 - **Both parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`) — see the decisions section.
 - **The writing law hardened again in the August 2026 style audit** (see
@@ -176,20 +176,17 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 14, Reactions of the carbonyl group** (PRD: nucleophilic
-   addition, hemiacetals/acetals, imines; bridges: sugar ring forms,
-   glycation/HbA1c, pyridoxal phosphate). Notes made in advance: the sugar
-   ring closure is the aldehyde meeting a hydroxyl (both taught in ch 11)
-   and its ring carbon becomes a new chiral centre (ch 12's handedness —
-   this is the roadmap's 12→14 skip-link); glycation is the amine + carbonyl
-   imine reaction, and HbA1c its clinical readout. Write to the chapter 8
-   standard as amended by the August audit rules: bridge flowing into hook,
-   "Where this leads" close (2–4 bullets, no lead-in), five MCQs with
-   varied feedback, `/prose-sweep` pass, ledger sweep.
-2. **Chapter 15, Condensation and hydrolysis**, completes Part II — esters,
+1. **Chapter 15, Condensation and hydrolysis**, completes Part II — esters,
    amides, phosphoesters/anhydrides; making and breaking biological
-   polymers. Then the Part III roadmap page (pattern: `00-*-roadmap.md`,
-   extend Roadmap.svelte's PARTS data with part 3) before drafting ch 16.
+   polymers (PRD bridges: peptide bonds, triglycerides, DNA backbone,
+   ATP). Ch 14 set it up deliberately: acetal formation already gives off
+   water, and the imine's water-out step is named — condensation arrives
+   as a pattern the reader has met twice. Write to the current standard:
+   `{chem-bridge}` opener, "Where this leads" close (2–4 bullets), five
+   transfer MCQs, figure script `ch15_*.py`, `/prose-sweep` pass, ledger
+   sweep. Then the Part III roadmap page (pattern: `00-*-roadmap.md`,
+   extend Roadmap.svelte's PARTS data with part 3, plus a fallback entry
+   in plugins/widgets.mjs ROADMAP_FALLBACKS) before drafting ch 16.
 3. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); five `{chem-mcq}` + one

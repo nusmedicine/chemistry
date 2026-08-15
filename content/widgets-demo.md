@@ -45,6 +45,34 @@ charge.
 :base: 9.7
 :::
 
+## Ion trapping explorer
+
+One population of molecules shared between two compartments of equal volume,
+with a membrane that only the uncharged form crosses. At steady state the
+uncharged concentration is equal on both sides, so each compartment's total is
+set by its own pH. Slide the urine towards alkaline and the acid accumulates
+there.
+
+:::{chem-partition} aspirin
+:pka: 3.5
+:kind: acid
+:side: urine
+:ph: 5.5
+:min: 4.5
+:max: 8
+:::
+
+A weak base does the opposite, concentrating wherever the pH is lowest:
+
+:::{chem-partition} omeprazole
+:pka: 4.0
+:kind: base
+:side: gastric juice
+:ph: 1.5
+:min: 1
+:max: 7.4
+:::
+
 ## Titration curve explorer
 
 A weak acid–strong base titration curve computed exactly from the charge balance,

@@ -14,6 +14,7 @@ import './Roadmap.svelte';
 import './GroupSpot.svelte';
 import './Superpose.svelte';
 import './Zwitterion.svelte';
+import './IonPartition.svelte';
 
 /**
  * Upgrade placeholder divs emitted by plugins/widgets.mjs into custom elements.
@@ -43,6 +44,7 @@ const WIDGETS = {
   'chem-groupspot': ['name'],
   'chem-superpose': ['src', 'labels', 'center', 'hl', 'height', 'zoom'],
   'chem-zwitterion': ['label', 'acid', 'base'],
+  'chem-partition': ['label', 'pka', 'kind', 'side', 'home', 'homeph', 'ph', 'min', 'max'],
 };
 
 const upgraded = new WeakSet();

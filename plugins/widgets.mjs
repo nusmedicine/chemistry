@@ -294,9 +294,43 @@ const zwitterion = {
   },
 };
 
+const partition = {
+  name: 'chem-partition',
+  doc: 'Ion trapping explorer: one population of molecules across a membrane between two compartments of equal volume, only the uncharged form crossing. The second compartment\'s pH is on the slider.',
+  arg: { type: String, doc: 'Label for the drug, e.g. "aspirin".' },
+  options: {
+    pka: { type: String, doc: 'pKa of the ionisable group.', required: true },
+    kind: { type: String, doc: '"acid" (default) or "base".' },
+    side: { type: String, doc: 'Name of the compartment on the slider (default "urine").' },
+    home: { type: String, doc: 'Name of the fixed compartment (default "blood plasma").' },
+    homeph: { type: String, doc: 'pH of the fixed compartment (default 7.4).' },
+    ph: { type: String, doc: 'Starting pH of the slider (defaults to the fixed compartment\'s pH).' },
+    min: { type: String, doc: 'Lowest pH on the slider (default 1).' },
+    max: { type: String, doc: 'Highest pH on the slider (default 8).' },
+  },
+  run(data) {
+    const classes = [
+      'chem-widget',
+      'chem-partition',
+      token('pka', data.options?.pka ?? '3.5'),
+      token('kind', data.options?.kind === 'base' ? 'base' : 'acid'),
+      token('label', data.arg ?? 'a weak acid'),
+      token('side', data.options?.side ?? 'urine'),
+      token('home', data.options?.home ?? 'blood plasma'),
+      token('homeph', data.options?.homeph ?? '7.4'),
+      token('min', data.options?.min ?? '1'),
+      token('max', data.options?.max ?? '8'),
+    ];
+    if (data.options?.ph) classes.push(token('ph', data.options.ph));
+    const fallback =
+      '<p>Interactive ion-trapping explorer — with JavaScript off, the two-compartment figure above carries the same argument.</p>';
+    return [{ type: 'html', value: `<div class="${classes.join(' ')}">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition],
 };
 
 export default plugin;

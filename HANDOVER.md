@@ -152,6 +152,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-roadmap}` | Part roadmap (arg = part number, 1–3): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 | `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs plus a spin toggle; the fourth substituent stays highlighted in every tab; second SDF record pre-aligned at build time onto three substituent anchors; camera pivots on the chiral centre | Ch 12 |
+| `{chem-partition}` | Ion-trapping explorer: one population of molecules across a membrane between two equal-volume compartments, only the uncharged form crossing; one compartment's pH on the slider, per-side uncharged share ("1 in 7900 uncharged") and the steady-state concentration ratio | Ch 19 |
 | `{chem-zwitterion}` | Two-group ionisation explorer in the ionisation-explorer idiom: three pools (cation ⇌ zwitterion ⇌ anion) with molecules migrating as pH slides, group badges with per-group percentages, average net charge; the doubly-neutral form (~1 in 10⁷) is deliberately omitted | Ch 13 |
 
 Widget architecture in one line: MyST directives emit class-encoded placeholder

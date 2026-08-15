@@ -14,7 +14,18 @@ By the end of this chapter you can:
 4. Name a nucleotide's three parts and follow DNA's sugar–phosphate backbone in the 5′ to 3′ direction.
 5. State biology's fixed choices, D-sugars and L-amino acids, and explain glycation as uncatalysed carbonyl chemistry.
 
-## Reading a sugar ring
+## Four families, one way of reading
+
+A packet of nasi lemak holds the four families in bulk: the rice is sugar, the coconut milk and the fried chicken bring the fat, the egg and the fish are protein, and every cell of all of them carries DNA. Each family is small units joined by one kind of link and read by one convention, and the sections that follow take the families in this order:
+
+| Family | Unit | Link between units | Reading convention |
+| --- | --- | --- | --- |
+| sugars (carbohydrates) | D-sugars | glycosidic (an acetal) | anomers: α down, β up |
+| lipids (fats and relatives) | glycerol + fatty acids (cholesterol stands alone) | ester (none in cholesterol) | shorthand C16:0 (carbons : double bonds) |
+| proteins | L-amino acids | peptide bond (an amide) | sequence read N → C |
+| DNA and RNA | nucleotides | phosphodiester | strand read 5′ → 3′ |
+
+## Sugars, one ring at a time
 
 Dissolved glucose is a six-cornered ring, opening and reclosing around a small open-chain fraction. Lectures draw that ring in a standard pose, the **Haworth style**: the hexagon viewed edge-on with its front edge nearest you, the ring oxygen at the back right, and every group written strictly above or below its corner. One convention, and a sugar's whole stereochemistry becomes a pattern of ups and downs.
 
@@ -35,7 +46,7 @@ The flat hexagon is a convention; the real ring puckers. Rotate it:
 
 Glucose is a **D**-sugar (the D/L labels of stereochemistry), and so is nearly every sugar the body handles: ribose, galactose, fructose. The mirror-image L-sugars are chemically identical and biologically foreign, because handed enzymes do not fit them.
 
-## Chains of rings
+## Sugars, ring joined to ring
 
 Maltose, the sugar of malted drinks, is two glucose rings joined through one bridging oxygen. That bridge is the acetal from carbonyl chemistry, and between sugars it takes a working name: the **glycosidic bond**. Fully naming one takes three marks: the anomer of the sealed corner, then the numbers of the two joined carbons. Maltose's bond is α-1,4: an α corner, C1 of one ring to C4 of the next.
 
@@ -56,11 +67,11 @@ One bridging oxygen, two geometries. The α-1,4 bridge of maltose and starch lea
 
 Your digestive enzymes fit the α bridge, and starch begins losing units in the mouth. No human enzyme fits β-1,4, so cellulose passes through unsplit, as dietary fibre. The two polymers differ at nothing but the anomeric corner: the up-or-down of one oxygen decides what counts as food.
 
-Free glucose, and every chain end with a hemiacetal corner, keeps a small open-chain share with its aldehyde exposed. An exposed aldehyde condenses with amines. In blood this happens with no enzyme involved: glucose forms imine-type attachments to protein amines, a process called **glycation**. The attachments accumulate on haemoglobin over a red cell's roughly 120-day life, and the glycated fraction, **HbA1c**, is the standard laboratory readout of average blood glucose over the preceding weeks.
+The open-chain share, small as it is, has a clinical consequence. Free glucose, and every chain end with a hemiacetal corner, keeps that share with its aldehyde exposed. An exposed aldehyde condenses with amines. In blood this happens with no enzyme involved: glucose forms imine-type attachments to protein amines, a process called **glycation**. The attachments accumulate on haemoglobin over a red cell's roughly 120-day life, and the glycated fraction, **HbA1c**, is the standard laboratory readout of average blood glucose over the preceding weeks.
 
 ## Fats
 
-Lectures group fats and their relatives as **lipids**, a family defined by behaviour rather than by any one group: molecules that dissolve in oil, not water. Three lipid anatomies cover most of what medicine meets.
+Lectures group fats and their relatives as **lipids**, a family defined by behaviour rather than by any one group: molecules that dissolve in oil, not water. Three lipid anatomies cover most of what medicine meets: the fatty acid, glycerol carrying fatty acids (the triglyceride and the phospholipid), and cholesterol.
 
 The first is the fatty acid and its shorthand. A fatty acid is nearly all repetition (a hydrocarbon chain ending in one carboxyl), so lectures compress it to two numbers: carbons, then double bonds. **C16:0** is palmitic acid, sixteen carbons, saturated. **C18:1** is oleic acid, eighteen carbons with one cis double bond, and so one kink; C18:2 has two.
 
@@ -131,15 +142,6 @@ Two DNA units. Each base (blue) rides its own sugar; the amber phosphodiester br
 Each bridging phosphate makes two ester links, one to each neighbouring sugar: a **phosphodiester** bridge, joining one unit's 3′ carbon to the next unit's 5′. A strand therefore has direction, with a free 5′ at one end and a free 3′ at the other, and sequences are read **5′ → 3′**, the convention every genetics lecture assumes. The ribose-built version of the same chain is **RNA**; the grammar is identical.
 
 The backbone never varies; the sequence of bases is the information. How two strands find each other and pair, base against base, involves no covalent bonds at all. The molecular-recognition chapter takes it up.
-
-## The four families at a glance
-
-| Family | Unit | Link between units | Reading convention |
-| --- | --- | --- | --- |
-| sugars (carbohydrates) | D-sugars | glycosidic (an acetal) | anomers: α down, β up |
-| lipids (fats and relatives) | glycerol + fatty acids (cholesterol stands alone) | ester (none in cholesterol) | shorthand C16:0 (carbons : double bonds) |
-| proteins | L-amino acids | peptide bond (an amide) | sequence read N → C |
-| DNA and RNA | nucleotides | phosphodiester | strand read 5′ → 3′ |
 
 ## Where this leads
 

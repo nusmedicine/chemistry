@@ -33,7 +33,7 @@ Water itself supplies the baseline. A tiny fraction of water molecules is always
 
 ## Proton donors and acceptors
 
-An acid is a proton ($\mathrm{H^+}$) donor; a base is a proton acceptor. When an acid HA donates its proton, what remains, $\mathrm{A^-}$, can take the proton back, so every acid is paired with a base. The two are called a **conjugate pair**: acetic acid and acetate, $\mathrm{NH_4^+}$ and ammonia.
+An acid is a proton ($\mathrm{H^+}$) donor; a base is a proton acceptor. A hydrogen ion is a bare proton, so the two names are one particle. When an acid HA donates its proton, what remains, $\mathrm{A^-}$, can take the proton back, so every acid is paired with a base. The two are called a **conjugate pair**: acetic acid and acetate, $\mathrm{NH_4^+}$ and ammonia.
 
 Strong acids, like the HCl in your stomach, donate essentially every proton, and the reaction runs to completion. Most acids are **weak**: they dissociate partially, and the reaction runs in both directions at once,
 
@@ -89,13 +89,13 @@ The same explorer set up for a base, the ammonia in household cleaner:
 :kind: base
 :::
 
-In the alkaline cleaning solution (pH about 11), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross the oily interior of a cell membrane. The drug chapter follows that difference into how medicines move through the body.
+In the **alkaline** cleaning solution (pH about 11, alkaline meaning above 7 because a base holds it there), ammonia stays as neutral $\mathrm{NH_3}$. At pH 7.4 almost every molecule has picked up a proton to become $\mathrm{NH_4^+}$. Charged and uncharged forms behave differently: charged molecules cannot cross the oily interior of a cell membrane. The drug chapter follows that difference into how medicines move through the body.
 
 ## How buffers work
 
 Your body produces acid continuously, CO₂ from every cell and lactic acid from working muscle. Yet arterial pH holds between 7.35 and 7.45 through sleep, sprints, and every meal you have ever eaten. If it ever matched pure water's 7.0, you would be in intensive care. The reason it never does is the **buffer**: a mixture of a weak acid and its conjugate base in the same solution.
 
-Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightarrow HA}$), and added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightarrow A^- + H_2O}$). This is the Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio, and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
+Added $\mathrm{H^+}$ is absorbed by the base ($\mathrm{A^- + H^+ \rightleftharpoons HA}$), and added alkali is neutralised by the acid ($\mathrm{HA + OH^- \rightleftharpoons A^- + H_2O}$). This is the Le Chatelier response doing useful work: the disturbance is converted into a small shift in the $[\mathrm{A^-}]/[\mathrm{HA}]$ ratio, and Henderson–Hasselbalch says a small shift in that ratio is a small shift in pH.
 
 A buffer only works while both partners are present in quantity. Once the ratio passes about 10:1 in either direction, one pH unit either side of the p*K*{sub}`a`, the minority partner is nearly exhausted and resistance collapses. Add strong base to a weak acid a drop at a time, plotting pH against the amount added in a **titration**, and that working range appears as a shape:
 

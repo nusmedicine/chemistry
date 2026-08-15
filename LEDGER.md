@@ -131,3 +131,16 @@ deprotonated and negative; base: protonated and positive), zwitterion,
 hydrochloride salt (named, from medicine labels), amino acid transport
 channels (named), the neutral-form-crosses-membranes rule.
 Notation: COO⁻ and NH₃⁺ charged-group formulas.
+
+## Chapter 14 — Reactions of the carbonyl group
+
+Terms: nucleophile / nucleophilic addition (lone pair joins the δ+
+carbonyl carbon; reversible), hemiacetal (one carbon holding OH and an
+O–C link; "a carbonyl in storage"), acetal (two O–C links, no OH; stable
+until acid or an enzyme splits it), glucose ring closure (intramolecular
+hemiacetal; the old aldehyde carbon becomes a new chiral centre with two
+ring forms, names deferred), imine (C=N; reversible; distinct from
+amide), glycation, HbA1c (named), haemoglobin (named, glossed as the
+oxygen-carrying protein of red cells), lactase / lactose intolerance
+(named), kitchen browning as sugar–amine chemistry (Maillard not named).
+Notation: positional carbon numbering (C1, C5 — glossed in text).

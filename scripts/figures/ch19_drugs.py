@@ -191,7 +191,7 @@ print("wrote logp-scale.svg")
 
 # ------------------------------------------------------------ pH partition
 # Aspirin (pKa 3.5) across the stomach wall. Uncharged fractions:
-#   stomach pH 2   1 / (1 + 10^(2 - 3.5))   = 0.97
+#   stomach pH 1.5 1 / (1 + 10^(1.5 - 3.5)) = 0.99
 #   plasma  pH 7.4 1 / (1 + 10^(7.4 - 3.5)) = 0.00013
 fig, ax = plt.subplots(figsize=(8.4, 4.2))
 
@@ -202,7 +202,7 @@ ax.add_patch(Rectangle((3.4, 0.3), 1.2, 3.0, fc="#e2e8f0", ec=GREY, lw=1.4, hatc
 ax.text(4.0, 1.8, "membrane", ha="center", va="center", rotation=90,
         fontsize=10, color=DARK)
 
-ax.text(1.6, 3.55, "stomach, pH 2", ha="center", fontsize=11, color=INK, fontweight="bold")
+ax.text(1.6, 3.55, "stomach, pH 1.5", ha="center", fontsize=11, color=INK, fontweight="bold")
 ax.text(6.4, 3.55, "blood plasma, pH 7.4", ha="center", fontsize=11, color=INK, fontweight="bold")
 
 
@@ -232,7 +232,7 @@ ax.add_patch(FancyArrowPatch((5.15, 1.25), (4.78, 1.25), arrowstyle="-|>",
 ax.vlines(4.62, 1.05, 1.45, color=RED, lw=2.4, zorder=6)
 ax.text(5.3, 1.25, "A⁻ cannot", ha="left", va="center", fontsize=9.5, color=RED)
 
-ax.text(1.6, 0.7, "97 in 100 uncharged", ha="center", fontsize=9.5, color=MUTED)
+ax.text(1.6, 0.7, "99 in 100 uncharged", ha="center", fontsize=9.5, color=MUTED)
 ax.text(6.4, 0.7, "1 in 7900 uncharged", ha="center", fontsize=9.5, color=MUTED)
 ax.text(4.0, -0.05,
         "The uncharged form settles to the same concentration on both sides.\n"

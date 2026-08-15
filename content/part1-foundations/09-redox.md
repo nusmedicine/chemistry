@@ -1,10 +1,8 @@
 # Oxidation and reduction
 
 :::{chem-bridge} chapter 8
-Protons have changed hands; now the electron follows — counted with electronegativity, driven downhill by ΔG. The body's largest energy releases are electron transfers.
+Protons have changed hands; now the electron follows — counted with electronegativity, driven downhill by ΔG. The body's largest energy releases are electron transfers: redox, this chapter's subject.
 :::
-
-You breathe in about half a kilogram of oxygen a day, and almost none of it stays. It arrives to collect electrons — roughly 4 × 10²⁵ of them daily, four per O₂ molecule — pulled from the carbon and hydrogen of your food, after which it leaves as water and exhaled CO₂. Reactions that move electrons from one molecule to another are called **redox** reactions, and they are the chemistry you are powered by.
 
 ## Learning objectives
 
@@ -25,7 +23,7 @@ $$
 
 What changes hands is electrons: each iron atom gives up three, becoming Fe³⁺, and each oxygen atom takes two, becoming O²⁻. **Oxidation** is loss of electrons; **reduction** is gain. The school mnemonic OIL RIG — oxidation is loss, reduction is gain — still applies. The names are older than the electron: "oxidation" was coined for reactions with oxygen, like rusting and burning, and "reduction" for smelting, where ore is reduced to bare metal. The electron definition covers both and more.
 
-An electron given up must land somewhere, so every oxidation is paired with a reduction — one word, redox, covers the pair. The sodium and chlorine of ionic bonding were a redox pair before you had the word:
+An electron given up must land somewhere, so every oxidation is paired with a reduction. A reaction that moves electrons from one molecule to another is a **redox** reaction — one word for the pair. The sodium and chlorine of ionic bonding were a redox pair before you had the word:
 
 $$
 \mathrm{Na \rightarrow Na^+ + e^-} \qquad\qquad \mathrm{Cl + e^- \rightarrow Cl^-}
@@ -75,7 +73,7 @@ The electrons stripped out along the way are not handed straight to oxygen. Most
 NAD⁺ collects electrons from food reactions and, as NADH, delivers them towards oxygen — then returns empty for the next load.
 :::
 
-NADH passes its electrons to the **electron transport chain**, a relay of proteins that moves them downhill to oxygen, capturing energy along the way to recharge ADP back to ATP. Oxygen takes the electrons, picks up protons, and leaves as water: it is the **final electron acceptor**, and keeping it supplied is what breathing is for. The half kilogram a day is collected four electrons at a time.
+NADH passes its electrons to the **electron transport chain**, a relay of proteins that moves them downhill to oxygen, capturing energy along the way to recharge ADP back to ATP. Oxygen takes the electrons, picks up protons, and leaves as water: it is the **final electron acceptor**, and keeping it supplied is what breathing is for. You breathe in about half a kilogram of oxygen a day and almost none of it stays — it collects roughly 4 × 10²⁵ electrons, four per O₂ molecule, and leaves as water and exhaled CO₂.
 
 ## Where this leads
 
@@ -114,10 +112,10 @@ When NAD⁺ picks up two electrons from a food molecule and becomes NADH, the NA
 
 :::{chem-mcq}
 Per gram, fat stores about twice the energy of carbohydrate because its carbons:
-- are heavier || Energy per gram already accounts for weight; the difference lies in the state of the electrons, not the mass.
-- burn faster in the body || Speed is a matter of enzymes and barriers. Energy content is set by start and finish, not by rate.
-* are more hydrogen-rich, so they sit higher on the oxidation ladder with further to fall to CO₂ || Fat carbons are mostly CH₂; carbohydrate carbons already bear an oxygen each, one rung down, so each gram yields less on the way to CO₂.
-- contain more oxygen || The opposite: carbohydrate carbons hold more oxygen, which is why they start part-way down the ladder.
+- are heavier, gram for gram || Energy per gram already accounts for weight; the difference lies in the state of the electrons, not the mass.
+- burn faster once inside the body || Speed is a matter of enzymes and barriers. Energy content is set by start and finish, not by rate.
+* sit higher on the ladder, with further to fall || Fat carbons are hydrogen-rich CH₂ units; carbohydrate carbons already bear an oxygen each, one rung down, so each gram yields less on the way to CO₂.
+- hold more oxygen than carbohydrate's || The opposite: carbohydrate carbons hold more oxygen, which is why they start part-way down the ladder.
 :::
 
 :::{chem-mcq}

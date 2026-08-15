@@ -13,15 +13,11 @@ By the end of this chapter you can:
 3. Read wedge-and-dash drawings, and read D/L and R/S as naming labels for enantiomers.
 4. Explain why enzymes and receptors treat enantiomers as different molecules.
 
-## Structural isomers
+## Three kinds of isomer
 
-C₂H₆O is both ethanol and dimethyl ether, a drink and an anaesthetic gas. **Isomers** are molecules that share a molecular formula, and they come in three kinds, each keeping more of the other's structure than the last:
+C₂H₆O is both ethanol and dimethyl ether, a drink and an anaesthetic gas. **Isomers** are molecules that share a molecular formula, and they come in three kinds, each keeping more of the other's structure than the last: structural isomers, which share only the formula; cis and trans isomers, which share the connections too; and enantiomers, mirror images that share everything but handedness. Each gets a section, and a table at the end sets them side by side.
 
-| Kind | What is shared | What differs | Example |
-| --- | --- | --- | --- |
-| structural isomers | the formula | the connections, so different groups and different chemistry | ethanol and dimethyl ether |
-| cis and trans | formula and connections | which side of a locked C=C the chain continues on | the kinked and straight C18 acids |
-| enantiomers | formula, connections and groups | handedness only | the two alanines |
+### Structural isomers
 
 The loosest kind, **structural isomers**, share nothing beyond the formula: the same atoms connected in different orders.
 
@@ -32,7 +28,7 @@ The formula C₂H₆O drawn both ways: ethanol with a hydroxyl, dimethyl ether w
 
 In C₂H₆O the oxygen can sit at the end of the chain or in the middle of it. Different connections make different groups, and different groups mean different chemistry. Structural isomers are different substances in every ordinary sense, and only the formula ties them together.
 
-## Cis and trans
+### Cis and trans
 
 The double bond's rigidity, met with the fats, has a second consequence: a bond that cannot rotate can trap two arrangements of the same connections. When the chain continues on the same side of a C=C, the arrangement is called **cis**, and on opposite sides, **trans**. Nothing can interconvert them short of breaking the double bond.
 
@@ -43,7 +39,7 @@ The same eighteen-carbon acid, cis and trans. The cis form is the kinked chain o
 
 The kink in every cooking-oil chain is the cis form. Industrial partial hydrogenation, used for a century to harden vegetable oil into margarine, converts some cis bonds to trans, and the **trans fat** chains, nearly straight, pack like saturated ones. They also raise the risk of heart disease enough that they are now banned or restricted in much of the world, Singapore included. A single geometric label on a single bond ends up printed on the nutrition panel.
 
-## Chirality
+### Chirality
 
 Spearmint leaves and caraway seeds owe their smells to the same molecule, carvone. The two plants build mirror-image copies of it, and your nose tells the copies apart instantly, yet nothing in any formula distinguishes them. The difference is of a third, subtler kind.
 
@@ -78,6 +74,14 @@ A flat drawing can only assert the difference; rotating the real shapes shows it
 However the pair is turned, that highlighted mismatch survives. It cannot be rotated away, and that is what chirality means.
 
 Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**, while biology mostly keeps an older pair, **D** and **L**. Both are assigned by rules that need not be worked through to read the result. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your cells build proteins from are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
+
+The three kinds of isomer, side by side:
+
+| Kind | What is shared | What differs | Example |
+| --- | --- | --- | --- |
+| structural isomers | the formula | the connections, so different groups and different chemistry | ethanol and dimethyl ether |
+| cis and trans | formula and connections | which side of a locked C=C the chain continues on | the kinked and straight C18 acids |
+| enantiomers | formula, connections and groups | handedness only | the two alanines |
 
 ## One-handed biology
 

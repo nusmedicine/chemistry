@@ -148,3 +148,18 @@ browning as sugar–amine chemistry (Maillard not named). Glycation,
 HbA1c and pyridoxal phosphate are named only in the Where-this-leads
 pointers, not taught.
 Notation: positional carbon numbering (C1, C5 — glossed in text).
+
+## Chapter 15 — Condensation and hydrolysis
+
+Terms: hydrolysis (water splits a link; its OH and H cap the cut ends),
+condensation (two molecules join, water given off), polymer, monomer,
+glycerol, fatty acid (long hydrocarbon chain ending in a carboxyl),
+triglyceride (glycerol + three fatty acids, three ester links), peptide
+bond (the amide between two amino acids), phosphoester, anhydride /
+phosphoanhydride ("without water"; two acids joined), ATP's structure
+read as links (sugar-and-rings stalk unnamed; adenosine/adenine deferred),
+water ≈ 55 mol/L as a reactant in excess, favoured-but-slow (unstable by
+equilibrium, stable by rate), aspartame (worked example; amino acids not
+named). DNA backbone, penicillin's strained amide and prodrugs appear
+only as one-sentence anchors or Where-this-leads pointers.
+Notation: none new.

@@ -74,7 +74,7 @@ Uphill reactions do run in the body — proteins get built, ions get pumped — 
 An uphill reaction runs when it shares a step with a steeper downhill one. In the body, the downhill partner is usually ATP becoming ADP.
 :::
 
-The body's standard downhill partner is **ATP**: converting ATP to ADP is a reliable, steep drop that can be coupled to almost any climb — the way one power bank, charged from the mains, can recharge many devices. Food's downhill energy recharges ADP back to ATP; ATP's drop then drives the body's uphill work, molecule by molecule. Each ATP is recycled this way hundreds of times a day. How the coupling is done chemically, and why phosphate bonds suit the job, is Part III material.
+The body's standard downhill partner is **ATP**: converting ATP to ADP is a reliable, steep drop that can be coupled to almost any climb — the way one power bank, charged from the mains, can recharge many devices. Food's downhill energy recharges ADP back to ATP; ATP's drop then drives the body's uphill work, molecule by molecule. Each ATP is recycled this way hundreds of times a day. How the coupling is done chemically, and why phosphate bonds suit the job, is chemistry for later chapters.
 
 ## Where this leads
 

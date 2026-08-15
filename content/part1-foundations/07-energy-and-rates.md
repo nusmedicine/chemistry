@@ -1,10 +1,8 @@
 # Reaction energy and rates
 
 :::{chem-bridge} chapter 6
-Equilibrium mapped where reactions come to rest. Two questions remain: which changes run on their own, and what decides how quickly they happen. Both answers are about energy.
+Equilibrium mapped where reactions come to rest. Two questions remain: which changes run on their own, and what decides how quickly they happen. Both answers lie in reaction energy, this chapter's subject.
 :::
-
-A bowl of sugar keeps for years on the kitchen counter, sitting in the very oxygen it could burn in. Touch a flame to it and the same sugar burns fiercely, releasing everything it was holding back. Both questions hide in that bowl, and they have different answers.
 
 ## Learning objectives
 
@@ -26,14 +24,14 @@ The steepness and direction of the hill is written **ΔG** ("delta G", the Gibbs
 :::{note} Worked example: what ΔG promises, and what it doesn't
 **Burning glucose has a steeply negative ΔG. What does that say about the resting mixture — and about how quickly it is reached?**
 
-A steeply negative ΔG means an enormous *K*: at rest, virtually every glucose molecule has become CO₂ and water. That is the sugar bowl's destination.
+A steeply negative ΔG means an enormous *K*: at rest, virtually every glucose molecule has become CO₂ and water. That is the destination of every bowl of sugar on a kitchen counter.
 
 What ΔG does *not* say is when. The bowl sits for years without measurably moving towards that resting mixture. Reading a negative ΔG (or a huge *K*) as a prediction of speed is the mistake to avoid — the destination and the pace are set by different things, and the rest of the chapter is about the pace.
 :::
 
 ## The barrier: activation energy
 
-The sugar bowl shows the gap: glucose and oxygen side by side, ΔG steeply negative, and nothing happens for years. Spontaneous, in the chemical sense, means *energetically allowed*, not *quick*. Between the sugar and its downhill run stands a barrier that ΔG does not see.
+The sugar bowl sits in the very oxygen it could burn in: glucose and oxygen side by side, ΔG steeply negative, and nothing happens for years — yet touch a flame to the sugar and it burns fiercely. Spontaneous, in the chemical sense, means *energetically allowed*, not *quick*. Between the sugar and its downhill run stands a barrier that ΔG does not see.
 
 A lit gas hob is methane — CH₄, the natural gas piped to the kitchen — burning in oxygen, and the burn is steeply downhill, like the sugar's. Yet gas can pour over the burner all day without lighting; nothing happens until the igniter clicks a spark into it. After that one spark, the flame keeps itself alight for as long as the gas flows.
 

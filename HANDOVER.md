@@ -30,9 +30,11 @@ captures the whole stack recipe for reuse in other projects.
 
 ## Current status (August 2026)
 
-- **M1–M3 complete.** Part I (ch 1–9) and Part II (ch 10–15) are drafted
-  and verified. The Part III roadmap page (`/bridge-roadmap`) is in place;
-  chapters 16–18 are the remaining stubs.
+- **M1–M3 complete; M4 under way.** Part I (ch 1–9) and Part II
+  (ch 10–15) are drafted and verified. In Part III, the roadmap page
+  (`/bridge-roadmap`) and chapter 16 (biomolecules reading course, seven
+  figures plus a 3D glucose) are done; chapters 17–19 are the remaining
+  stubs.
 - **All three parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`, `/bridge-roadmap`) — see the decisions section.
   Part III's acts are Assembly (16) / Transformation (17) / Recognition
@@ -214,17 +216,15 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **Chapter 16, The biomolecules**, opens Part III. Its brief is in
-   PART3.md: a covalent *reading course* (day-one structural vocabulary,
-   families decomposed into Part II groups and links), strictly excluding
-   folding/pairing/membranes (ch 18's material) and target-course facts.
-   Ch 14–15 planted its hooks: sugar rings and acetal links,
-   glycation/HbA1c, the link-family table. Part III may finally teach the
-   deferred medical material (the scaffold-before-medicine rule loosens
-   here — check WRITING.md's examples policy for what still holds). Write
-   to the current standard: `{chem-bridge}` opener, "Where this leads"
-   close (2–4 bullets), five transfer MCQs, figure script `ch16_*.py`,
-   `/prose-sweep` pass, ledger sweep (large vocabulary batch — sweep hard).
+1. **Chapter 17, The chemical moves of metabolism** — brief in PART3.md
+   (respiration as spine, the recurring moves as Part I–II reprises, the
+   group-transfer frame, the high-energy-bond correction, steady state vs
+   equilibrium; no pathway maps or enzyme catalogues). PART3.md also
+   lists a pending audit for this chapter: check ch 7's
+   energy-coupling.svg reads as reaction-level energies. Write to the
+   current standard: `{chem-bridge}` opener, "Where this leads" close,
+   five transfer MCQs at varied positions, figure script `ch17_*.py`,
+   `/prose-sweep`, ledger sweep, full build + fresh-tab check.
 2. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets

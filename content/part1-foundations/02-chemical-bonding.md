@@ -77,7 +77,15 @@ The metals sodium, potassium, magnesium and calcium pull so weakly that they los
 
 ## The continuum from sharing to taking
 
-When two atoms of different electronegativity share a pair, the pair sits closer to the stronger puller. That end of the bond becomes slightly negative, written **δ−** ("delta minus"), and the abandoned end slightly positive, **δ+**. A bond with a δ+ and a δ− end is a **polar bond**, and the two-ended charge arrangement is called a **dipole**.
+How unevenly a pair is shared depends on the gap between the two atoms' pulls, and the gap sorts every bond into one of three kinds:
+
+| Gap in electronegativity | The bond | Examples |
+| --- | --- | --- |
+| small, below about 0.5 | **nonpolar**: shared nearly evenly | C–H (0.35), C–C (0) |
+| middling, about 0.5 to 1.7 | **polar**: shared, but pulled towards one end | O–H (1.24), N–H (0.84), C=O (0.89) |
+| large, above about 1.7 | **ionic**: the electron changes hands | Na–Cl (2.23) |
+
+The boundaries are conventions rather than walls, and the slide from one kind to the next is continuous. When two atoms of different electronegativity share a pair, the pair sits closer to the stronger puller. That end of the bond becomes slightly negative, written **δ−** ("delta minus"), and the abandoned end slightly positive, **δ+**. A bond with a δ+ and a δ− end is a **polar bond**, and the two-ended charge arrangement is called a **dipole**.
 
 Push the electronegativity gap wider and the pair stops being shared at all: the electron changes hands completely, and the "bond" is two ions attracting, which is ionic bonding again. Covalent and ionic are two ends of one slide, not two kinds of chemistry.
 

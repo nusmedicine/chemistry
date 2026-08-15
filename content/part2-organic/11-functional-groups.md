@@ -50,7 +50,7 @@ An OH on carbon is a **hydroxyl**, and it brings hydrogen bonding wherever it si
 
 The C=O group, the **carbonyl**, comes next. At a chain end with a hydrogen still attached it is an **aldehyde**, and buried mid-chain between two carbons it is a **ketone**, like acetone, the nail-varnish remover. Both are reactive centres, and their chemistry gets a chapter of its own.
 
-Two combined groups close the set. **Carboxyl**, C=O and OH sharing one carbon, is the acid group of vinegar and of lactic acid, and it donates its OH proton. An **ester** replaces that OH's hydrogen with a carbon. Acids and alcohols join to make esters, water can split them again, and the small ones smell of fruit. Ethyl acetate is the pear-drop note in nail varnish.
+Two combined groups close the set. **Carboxyl**, C=O and OH sharing one carbon, is the acid group of vinegar and of lactic acid, and it donates its OH proton. An **ester** replaces that OH's hydrogen with a carbon. Acids and **alcohols** (any molecule whose working group is a hydroxyl on carbon) join to make esters, water can split them again, and the small ones smell of fruit. Ethyl acetate is the pear-drop note in nail varnish.
 
 ## Nitrogen, sulfur, phosphorus
 

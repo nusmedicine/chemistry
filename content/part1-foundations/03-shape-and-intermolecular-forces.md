@@ -16,7 +16,14 @@ By the end of this chapter you can:
 
 ## From electron pairs to shape
 
-The electron pairs around an atom, bonding pairs and lone pairs alike, all carry negative charge, so they spread as far from each other as they can. Four pairs spread to the corners of a **tetrahedron**, four points with 109.5° between any two. What spreads is directions, not pairs: a double bond holds two pairs pointing the same way and counts as one direction.
+The electron pairs around an atom, bonding pairs and lone pairs alike, all carry negative charge, so they spread as far from each other as they can. Four pairs spread to the corners of a **tetrahedron**, four points with 109.5° between any two. What spreads is directions, not pairs: a double bond holds two pairs pointing the same way and counts as one direction. Four small molecules cover the shapes this book needs:
+
+| Molecule | Directions around the central atom | Of which lone pairs | Shape | Angle |
+| --- | --- | --- | --- | --- |
+| methane, CH₄ | 4 | 0 | tetrahedron | 109.5° |
+| ammonia, NH₃ | 4 | 1 | pyramid | 107° |
+| water, H₂O | 4 | 2 | bent | 104.5° |
+| carbon dioxide, CO₂ | 2 | 0 | straight line | 180° |
 
 Carbon in methane (CH₄) has four bonding pairs: four H corners, a perfect tetrahedron. Nitrogen in ammonia (NH₃) also has four pairs, but one is a **lone pair**, a pair not shared with any neighbour. The lone pair takes a corner but bonds to nothing, so the molecule you see is a three-legged pyramid. Oxygen in water has two bonding pairs and two lone pairs: two corners occupied by invisible electrons, and the visible molecule is **bent**. Carbon dioxide's carbon has no lone pairs and only two directions, its two double bonds, so they point opposite ways and the molecule is a straight line.
 
@@ -46,6 +53,14 @@ Each C=O bond in carbon dioxide is strongly polar, since oxygen pulls hard. But 
 Water's bent shape cannot cancel. Both O–H bonds pull towards oxygen from the same side, the two δ+ hydrogens face one way and the δ− oxygen the other, and the molecule as a whole is a dipole. A molecule is polar only if it passes both tests: polar bonds, *and* a shape that lets them add up.
 
 ## The hydrogen bond
+
+Between molecules there are three kinds of attraction in this book, all far weaker than the bonds inside a molecule, and the sections that follow take the first and the last in turn:
+
+| Attraction | What forms it | Strength, against a covalent bond | Where you meet it |
+| --- | --- | --- | --- |
+| hydrogen bond | a δ+ hydrogen on O or N, pointed at a lone pair on a neighbouring O or N | about one-twentieth | water, sugar dissolving in tea, later proteins and DNA |
+| ion held by a charged face | an ion sitting against water's δ− or δ+ side | about one-eighth | salt dissolving |
+| dispersion forces | a momentary lopsidedness in any molecule's electrons, felt by its neighbours | about a hundredth per contact, adding up with size | oils, waxes, the packing of fat |
 
 Put two water molecules near each other. One molecule's δ+ hydrogen is attracted to a lone pair on the other molecule's δ− oxygen. That attraction, a δ+ hydrogen on O or N directed at a lone pair on a neighbouring O or N, is a **hydrogen bond**.
 

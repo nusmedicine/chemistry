@@ -1,10 +1,8 @@
 # Carbon frameworks
 
 :::{chem-bridge} Part I
-Methane, glucose, ethanol — carbon's compounds appeared at every step, without anyone asking why carbon is always the element at the centre. Its four bonds and their tetrahedral arrangement are already in hand. The question now is what four bonds can build, and how chemists draw the results.
+Methane, glucose, ethanol — carbon's compounds appeared at every step, without anyone asking why carbon is always the element at the centre. Its four bonds and their tetrahedral arrangement are already in hand. What four bonds can build, and the shorthand chemists use to draw it, is the subject of this chapter.
 :::
-
-Chemists have catalogued more than two hundred million compounds, and most of them are carbon compounds — more than those of all other elements put together. Nearly every molecule in your body larger than water is on that list. The reason is a single property: carbon forms four strong bonds, to itself as readily as to anything else.
 
 ## Learning objectives
 
@@ -17,14 +15,23 @@ By the end of this chapter you can:
 
 ## Four bonds
 
-An oxygen atom makes two bonds and is full; hydrogen makes one, nitrogen three. Carbon makes four, and each of the four can go to another carbon, which brings four of its own.
+Chemists have catalogued more than two hundred million compounds, and most of them are carbon compounds — more than those of all other elements put together. Nearly every molecule in your body larger than water is among them. The reason is a single property: carbon makes four strong bonds, to itself as readily as to anything else, and each carbon it bonds to brings four of its own.
 
 :::{figure} figures/carbon-connectors.svg
 :alt: Four atoms drawn with their bonding stubs: hydrogen with one bond, oxygen with two, nitrogen with three, and carbon with four pointing in four directions.
 What each atom brings to a skeleton. Hydrogen ends a structure wherever it sits; oxygen and nitrogen link or branch; only carbon extends in four directions at once.
 :::
 
-The count decides each element's role. Hydrogen is a terminator: wherever it bonds, the molecule stops. Oxygen is a link, nitrogen a junction. Only carbon can extend a structure in four directions at once, so only carbon builds chains, branches and rings of any size. The C–C bond is strong, and activation barriers keep a carbon skeleton unreactive at body temperature until an enzyme brings a reaction to it. A molecule built on carbon keeps its shape and its identity in the crowded, watery interior of a cell.
+The bond count decides each element's role in a skeleton:
+
+| Element | Bonds | Role in a skeleton |
+| --- | --- | --- |
+| H | 1 | terminator — the structure stops there |
+| O | 2 | link |
+| N | 3 | junction |
+| C | 4 | builder — extends in four directions at once |
+
+Only the four-way builder can grow chains, branches and rings of any size. The C–C bond is strong, and activation barriers keep a carbon skeleton unreactive at body temperature until an enzyme brings a reaction to it. A molecule built on carbon keeps its shape and its identity in the crowded, watery interior of a cell.
 
 Carbon chemistry is called **organic** chemistry — a name left over from the belief that its compounds could only be made by living organisms. The belief died in the 1820s; the name stayed. Molecules of carbon and hydrogen alone are **hydrocarbons**, and they are the skeleton at its plainest: petrol, candle wax, and the chains inside every fat.
 

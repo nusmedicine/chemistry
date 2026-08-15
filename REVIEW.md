@@ -92,73 +92,73 @@ Status key: `[ ]` open · `[x]` fixed (commit) · `[-]` won't fix (reason).
 15. `[ ]` **Ch 1** — bold lead-ins on the three-ways list (L59–63); "routes
     one and two" (L65) refers to an unnumbered bulleted list. Minor.
 
-## B. Correctness and internal contradictions — must fix
+## B. Correctness and internal contradictions — done (commits 2505e6c…c341e87, one chapter per commit)
 
-- `[ ]` **Ch 5 L90, L95 and ch 8 L25** — "five orders below sodium": 140
+- `[x]` **Ch 5 L90, L95 and ch 8 L25** — "five orders below sodium": 140
   mmol/L ÷ 40 nmol/L ≈ 3.5 × 10⁶, about 6.5 orders; ch 5 L86 itself says
   "six powers of ten". Three places, one wrong number.
-- `[ ]` **Ch 5 L25–27** — "mass numbers on the periodic table" then chlorine
+- `[x]` **Ch 5 L25–27** — "mass numbers on the periodic table" then chlorine
   35.5; ch 1 L21 defined mass number as an integer (protons + neutrons).
   Needs relative atomic mass, or a clause. L21 gives 24 vs 3 atoms beside a
   10× mass claim (the ratio is 180/18, not 24/3).
-- `[ ]` **Ch 3 L19 vs L21** — "Four pairs spread to the corners of a
+- `[x]` **Ch 3 L19 vs L21** — "Four pairs spread to the corners of a
   tetrahedron" then CO₂ (four bonding pairs) is linear, with no statement
   that a double bond counts as one direction. Also "pyramid" used both for
   the tetrahedron and as ammonia's shape name (L19, L21, caption L25).
-- `[ ]` **Ch 4 L72–77** — the chapter's only reversible-reaction example is
+- `[x]` **Ch 4 L72–77** — the chapter's only reversible-reaction example is
   CO₂ dissolving, which L23 and MCQ L121 classify as physical change; the
   equation "CO₂ + H₂O ⇌ dissolved CO₂" has water doing nothing and differs
   from ch 8 L119's H₂CO₃ form. Replace the example (or make it CO₂ + H₂O ⇌
   H₂CO₃ with a clause).
-- `[ ]` **Ch 14 L40** — "no other functional group reacts with plain water
+- `[x]` **Ch 14 L40** — "no other functional group reacts with plain water
   at all" contradicts the chapter's own table (hemiacetal, imine undone by
   water), ch 13 (carboxyl + water) and ch 15 (hydrolysis). Heading L42
   "three products" over four rows.
-- `[ ]` **Ch 17 L65** — "every CO₂ molecule you exhale left its parent this
+- `[x]` **Ch 17 L65** — "every CO₂ molecule you exhale left its parent this
   way" (a carboxyl two carbons from a C=O): pyruvate and α-ketoglutarate
   lose CO₂ from a carboxyl adjacent to the C=O; only isocitrate fits the
   β-keto picture. Soften to "next to or one carbon from a C=O".
-- `[ ]` **Ch 17 L47** — "for a reason the ester chapter set up… an ordinary
+- `[x]` **Ch 17 L47** — "for a reason the ester chapter set up… an ordinary
   ester is calmed by its bridging oxygen": there is no ester chapter and no
   earlier chapter taught the ester version; ch 11 L148–151 taught it for
   amides only. Teach it here in a clause or point at the amide version.
-- `[ ]` **Ch 17 L85** — table row "hydration and isomerisation | water
+- `[x]` **Ch 17 L85** — table row "hydration and isomerisation | water
   across a C=C | addition chemistry": addition to C=C was never taught (ch
   14 taught addition to C=O). Reword the "reuses" cell.
-- `[ ]` **Ch 19 L140 vs L149** — omeprazole "bonds covalently" (L140), then
+- `[x]` **Ch 19 L140 vs L149** — omeprazole "bonds covalently" (L140), then
   penicillin is "the deliberate exception" to reversible binding (L149) —
   two exceptions, one called "the". Also L142 "on a different enzyme" when
   the pump was never called an enzyme.
-- `[ ]` **Ch 19 L123/L127 vs L134** — phase II is defined as conjugating
+- `[x]` **Ch 19 L123/L127 vs L134** — phase II is defined as conjugating
   "the phase I product", then paracetamol "shows both stages" though its
   glucuronide and sulfate form directly on the phenol with no phase I step.
-- `[ ]` **Ch 19 L23 caption** — "the link that decides their fate in amber"
+- `[x]` **Ch 19 L23 caption** — "the link that decides their fate in amber"
   for four drugs; only penicillin's is delivered. Aspirin's ester never
   returns (L107 "active form" unexplained; ch 11 L83/L113 promised its
   hydrolysis); paracetamol's amide and omeprazole's sulfoxide play no role.
-- `[ ]` **Ch 19 numbers** — "between twenty and forty atoms" (L19; penicillin
+- `[x]` **Ch 19 numbers** — "between twenty and forty atoms" (L19; penicillin
   41, omeprazole 43); phenol pKa 9.5 (L31, L50) vs "about 10" (L39);
   stomach pH 2 (L82, L85 alt) vs pH 1.5 in ch 8 L25 and ch 13 L89/L135;
-  paracetamol 151 g/mol (L73) vs "about 150" (ch 5 L151).
-- `[ ]` **Ch 9 L44/L53 vs ch 17 L18** — carbohydrate 17 kJ/g vs "a gram of
+  paracetamol 151 g/mol (L73) vs "about 150" (ch 5 L151) — left as is, "about" covers it.
+- `[x]` **Ch 9 L44/L53 vs ch 17 L18** — carbohydrate 17 kJ/g vs "a gram of
   glucose releases about 16 kJ" (both defensible; pick one and say why).
-- `[ ]` **Ch 7 L79 vs L84** — ATP used as a known object before its bolded
+- `[x]` **Ch 7 L79 vs L84** — ATP used as a known object before its bolded
   introduction; ADP never introduced ("recharges ADP back to ATP", L84).
-- `[ ]` **Ch 7 L20 vs ch 4 L68** — "negative ΔG… releases energy and happens
+- `[x]` **Ch 7 L20 vs ch 4 L68** — "negative ΔG… releases energy and happens
   unaided" leaves ch 4's cold pack (unaided, absorbs heat) unresolved. One
   clause separating "releases heat" from "downhill".
-- `[ ]` **Ch 12 L61 vs L90/L93** — superposition text "three of the four
+- `[x]` **Ch 12 L61 vs L90/L93** — superposition text "three of the four
   groups lie together" vs three-point contact "at best two groups reach
   their sites". Both true (the widget's three-anchor fit flips the molecule
   through the plane of the three tips; a surface forbids the flip) but the
   reader is not told why they differ. One bridging clause.
-- `[ ]` **Ch 16 L140** — lipids row "glycerol + fatty acids | ester" omits
+- `[x]` **Ch 16 L140** — lipids row "glycerol + fatty acids | ester" omits
   cholesterol, the third anatomy L79 counted; "carbohydrates" (L139) appears
   nowhere else in the book.
-- `[ ]` **Ch 1 L25** — "hospitals label molecules for scans" attached to
+- `[x]` **Ch 1 L25** — "hospitals label molecules for scans" attached to
   carbon-14 (research radiolabelling; scans use short-lived isotopes).
   Verify and reword.
-- `[ ]` **Ch 6 L32 vs L42–46** — brackets declared "concentration in mol/L",
+- `[x]` **Ch 6 L32 vs L42–46** — brackets declared "concentration in mol/L",
   then used with mmol/L. Harmless for a ratio; one word fixes it.
 
 ## C. Vocabulary drift (book-wide; pick one term, apply everywhere)

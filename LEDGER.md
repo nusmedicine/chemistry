@@ -200,6 +200,21 @@ turnover (~50 g pool, ~65 kg/day flow). Glycolysis, TCA cycle and fat
 oxidation are named only in Where-this-leads pointers.
 Notation: the ~P squiggle, read as shorthand.
 
+## Chapter 18 — Molecular recognition
+
+Terms: recognition/binding (plain use), attraction strengths table
+(kJ/mol scale for weak contacts), ionic contact, folding / fold,
+hydrophobic core, binding site, active site, ligand, denature (egg-white
+anchor), base pair (A:T two H-bonds, G:C three; two-ring faces
+one-ring), double helix (named), complementarity (each strand specifies
+its partner), membrane protein (hydrophobic belt), channel (lined
+pore — how ions cross, cashing ch 1's electrolytes pointer), receptor
+(outward binding site), Kd (dissociation constant; small = tight;
+[ligand] = Kd gives half-occupancy), occupancy = c ÷ (c + Kd), affinity,
+specificity. Dose–response, competition and enzyme saturation are named
+only in Where-this-leads pointers.
+Notation: Kd; the occupancy fraction written in words and plain arithmetic.
+
 ## Part III roadmap page (00-bridge-roadmap)
 
 Same rule as the earlier roadmap pages: teaches nothing new. It may use

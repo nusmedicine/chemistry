@@ -42,19 +42,26 @@
   const LEAVE_SPEED = 110;
   const MIN_GAP = 2 * R + 2;
 
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  const surfaceY = () => VBOT - levelH;
+  // Liquid height for a count: at least a puddle one molecule deep while any
+  // remain, so the last few sit on the floor instead of below it.
+  const heightFor = (count) => (count === 0 ? 0 : Math.max(count * PX_PER_MOL, 2 * PAD));
+  // Highest y a molecule may occupy: just under the surface, never below the
+  // floor (an empty or near-empty vessel would otherwise invert the bounds).
+  const topY = () => Math.min(surfaceY() + PAD, VBOT - PAD);
+
   let inRate = $state(2);
   let outRate = $state(2);
   let sealed = $state(false);
-  let levelH = $state(SEED * PX_PER_MOL);
+  let levelH = $state(heightFor(SEED));
   let dots = $state([]);
   let nextId = 0;
   let accF = 0;
   let accB = 0;
   let reduced = false;
 
-  const rnd = (a, b) => a + Math.random() * (b - a);
-  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
-  const surfaceY = () => VBOT - levelH;
 
   function wander(d) {
     const a = rnd(0, Math.PI * 2);
@@ -66,13 +73,13 @@
   function seed() {
     dots = [];
     accF = accB = 0;
-    levelH = SEED * PX_PER_MOL;
+    levelH = heightFor(SEED);
     for (let i = 0; i < SEED; i++) {
       const d = {
         id: nextId++,
         b: i % 2 === 0,
         x: rnd(VX0 + PAD, VX1 - PAD),
-        y: rnd(surfaceY() + PAD, VBOT - PAD),
+        y: rnd(topY(), VBOT - PAD),
         vx: 0,
         vy: 0,
         mode: 'in',
@@ -188,19 +195,19 @@
       const d = { id: nextId++, b: false, x: IN_XY[0] + rnd(-3, 3), y: IN_XY[1], vx: 0, vy: 0, mode: 'fall', leg: 0 };
       if (reduced) {
         d.x = rnd(VX0 + PAD, VX1 - PAD);
-        d.y = rnd(surfaceY() + PAD, VBOT - PAD);
+        d.y = rnd(topY(), VBOT - PAD);
         wander(d);
       }
       dots.push(d);
     }
-    if (reduced) levelH = dots.length * PX_PER_MOL;
+    if (reduced) levelH = heightFor(dots.length);
   }
 
   // Motion, once per animation frame.
   function step(dt) {
-    const target = dots.filter((d) => d.mode !== 'leave').length * PX_PER_MOL;
+    const target = heightFor(dots.filter((d) => d.mode !== 'leave').length);
     levelH += (target - levelH) * Math.min(1, dt * 6);
-    const sy = surfaceY();
+    const top = topY();
     for (const d of [...dots]) {
       if (d.mode === 'in') {
         d.x += d.vx * dt;
@@ -212,13 +219,13 @@
         }
         if (d.x < VX0 + PAD) { d.x = VX0 + PAD; d.vx = Math.abs(d.vx); }
         if (d.x > VX1 - PAD) { d.x = VX1 - PAD; d.vx = -Math.abs(d.vx); }
-        if (d.y < sy + PAD) { d.y = sy + PAD; d.vy = Math.abs(d.vy); }
+        if (d.y < top) { d.y = top; d.vy = Math.abs(d.vy); }
         if (d.y > VBOT - PAD) { d.y = VBOT - PAD; d.vy = -Math.abs(d.vy); }
       } else if (d.mode === 'fall') {
         d.vy += G * dt;
         d.y += d.vy * dt;
-        if (d.y >= sy + PAD) {
-          d.y = sy + PAD;
+        if (d.y >= top) {
+          d.y = top;
           wander(d);
           d.vy = Math.abs(d.vy) * 0.2 + SPEED * 0.5;
         }
@@ -240,7 +247,8 @@
           d.x += (dx / dist) * len;
           d.y += (dy / dist) * len;
         }
-        if (d.leg === 0 && d.y < sy + PAD) d.y = sy + PAD;
+        // No surface clamp here: when the puddle is shallower than the outlet
+        // sits high, a clamped molecule could never reach the mouth.
       }
     }
     // Liquid-like packing: nudge overlapping neighbours apart.
@@ -257,9 +265,9 @@
           const ux = dx / dist;
           const uy = dy / dist;
           p.x = clamp(p.x - ux * push, VX0 + PAD, VX1 - PAD);
-          p.y = clamp(p.y - uy * push, sy + PAD, VBOT - PAD);
+          p.y = clamp(p.y - uy * push, top, VBOT - PAD);
           q.x = clamp(q.x + ux * push, VX0 + PAD, VX1 - PAD);
-          q.y = clamp(q.y + uy * push, sy + PAD, VBOT - PAD);
+          q.y = clamp(q.y + uy * push, top, VBOT - PAD);
         }
       }
     }

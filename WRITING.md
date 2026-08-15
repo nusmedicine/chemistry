@@ -133,6 +133,9 @@ pass the checklist at the bottom before it is committed.
   the feedback carry the explanation.
 - Every distractor is plausible: it embodies a specific, nameable mistake.
   No throwaway options a student can eliminate without thinking.
+- The widget shows options in the order written — nothing shuffles them.
+  Vary the correct option's position from question to question; a chapter
+  whose five correct answers all sit first can be answered without reading.
 - Widget text is plain text — express maths as words or plain notation
   (10^0.3 ≈ 2), not LaTeX.
 

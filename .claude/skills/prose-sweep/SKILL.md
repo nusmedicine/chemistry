@@ -57,6 +57,9 @@ words, em-dashes at 5–10× budget, 53% of MCQ feedback strings semicolonised.
   Options are parallel in grammar and roughly length-matched — the correct
   answer must not be the longest or most qualified option (glosses on all
   four or on none); every distractor embodies a specific, nameable mistake.
+  Correct answers sit at varied positions across the chapter's questions
+  (the widget renders authored order — all-first is answerable blind).
+  Widget text is plain text: no `$...$` LaTeX in MCQ stems or options.
 - **Headings**: plain nominal by default; at most one aphorism heading and
   one "Noun: gloss" heading per chapter; no section that is only a punchline.
 

@@ -181,6 +181,7 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 | `{chem-roadmap}` | Part roadmap (arg = part number, 1–3): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
+| `{chem-hydrogens}` | Implied-hydrogen drill on a skeletal formula (arg = key: ibuprofen, citric-acid, isopropanol): click a carbon, choose 0–3; right answers pin an H tag where the hydrogens would be drawn (tag direction baked as the opposite of the mean bond direction), wrong answers get a bond-counting hint (ring corners get the ring hint), never the number; the formula assembles from the tags plus written-out hydrogens once every carbon is tagged. Assets baked by the ch 10 figure script into `interactive/public/hydrogens/`, same recipe as groupspot | Ch 10 (ibuprofen); demo page shows citric acid |
 | `{chem-groupspot}` | Find-the-group quiz on a real molecule (arg = key: aspirin, paracetamol, adrenaline, alanine, glucose); assets baked by ch 11 figure script into `interactive/public/groups/` | Ch 11; more molecules addable |
 | `{chem-superpose}` | Enantiomer viewer with L / D / superimpose tabs plus a spin toggle; the fourth substituent stays highlighted in every tab; second SDF record pre-aligned at build time onto three substituent anchors; camera pivots on the chiral centre | Ch 12 |
 | `{chem-coupling}` | Coupled pathway stepped through (Next/Back): molecules above, energy of the whole mixture below. Draws one continuous route through a shared intermediate (A → A–P → B) instead of a climb beside a drop, moves the phosphate as an object, and writes water and free phosphate into every stage. Replaced `energy-coupling.svg` outright | Ch 7 |
@@ -302,27 +303,25 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **The steady-state widget is done** (`{chem-steady}`, ch 17, commit
-   bfaf8cd) — see the status section for the two design decisions it
-   settled. The established widget sequence held and is worth repeating
-   for the next one: read the sections concerned, mock up in the
-   scratchpad as a plain HTML page served on its own port (a temporary
-   `mockup` entry in `.claude/launch.json` pointing at the scratchpad dir
-   works; revert it before committing), get the design approved via
-   AskUserQuestion with a recommendation first, then build (component in
+1. **The widget shortlist is drained.** `{chem-steady}` (ch 17, commits
+   bfaf8cd + 54ea0d2) and `{chem-hydrogens}` (ch 10, commit 1eed7ec) both
+   landed in August 2026 — see the status section and the widget table.
+   The established widget sequence held for both and is the recipe for
+   any future one: read the sections concerned, mock up in the scratchpad
+   as a plain HTML page served on its own port (a temporary `mockup` entry
+   in `.claude/launch.json` pointing at the scratchpad dir works; revert
+   it before committing), get the design approved via AskUserQuestion
+   with a recommendation first, then build (component in
    `interactive/src/`, `WIDGETS` entry in `main.js`, directive in
    `plugins/widgets.mjs`, demo-page section, ledger check, full build,
-   fresh-tab verification, commit).
-2. **Next in the shortlist**: a click-a-vertex
-   implicit-hydrogen drill for ch 10, reusing the `chem-groupspot`
-   machinery (build-time RDKit SVG plus clickable hit regions). Deferred:
-   an auto-playing variant of `{chem-coupling}` with no clicking; its step
+   fresh-tab verification, commit). Deferred, not rejected: an
+   auto-playing variant of `{chem-coupling}` with no clicking; its step
    state is a single index with advance()/back(), so a timer can drive it
    without restructuring, but it must respect the reduced-motion query
    already wired for the phosphate's transition. Rejected as duplicative: a
    Kd slider for ch 18, a 3D before-and-after for ch 14, an equation
    balancer for ch 4.
-3. **M5 agenda, in rough priority, once the widget queue is drained:** a
+2. **M5 agenda, in rough priority, now that the widget queue is drained:** a
    whole-book read-through for cross-chapter consistency and vocabulary
    drift, now that Part III has settled what it inherits (the mechanical
    sweeps are done, so this is a reading pass, not a grep pass; ch 7 with
@@ -334,7 +333,7 @@ reused tabs restore old slider/form state, which can look like a bug.
    review. The deferred roadmap ideas (per-chapter MCQ progress on
    roadmaps, an end-of-part concept web, a book-wide "threads" map) become
    live once the text is stable.
-4. Standing checklist per chapter or widget change: widgets only where
+3. Standing checklist per chapter or widget change: widgets only where
    they earn their place; static seaborn/RDKit figures otherwise (figure
    scripts in `scripts/figures/`, one per chapter); every named
    transformation gets its own scheme; five `{chem-mcq}` (length-matched

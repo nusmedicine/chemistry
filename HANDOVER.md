@@ -160,6 +160,30 @@ captures the whole stack recipe for reuse in other projects.
   mockup re-packed a lattice on every removal and read as a queue). The
   fluid engine (rAF wander + separation pass, chemistry on a 500 ms tick)
   is reusable if another population widget is ever wanted.
+- **The M5 read-through ran in August 2026** (findings brief: [REVIEW.md](REVIEW.md),
+  sections A–G closed, H open). Method: four read-only agents in parallel
+  (Parts I, II, III with the organiser lens; a whole-book vocabulary-drift and
+  forward-pointer audit), every flagged item verified against the text before
+  it entered the brief, then fixes in order — correctness first (one chapter
+  per commit), organisers (existing spine tables moved *before* their walks in
+  ch 11, 12, 15; new tables in ch 2, 3, 16, 17, shown before committing),
+  vocabulary standardisation (lone pair, sulfur, dissociated = ionised, ...),
+  ledger sweep, pointer audit, polish. It added one WRITING.md rule,
+  **"Hierarchy made visible"** (a run of three or more sibling categories
+  gets a table or list at the point of divergence, and headings mirror the
+  hierarchy; step 10 of the review checklist; also in the prose-sweep skill),
+  which the user asked for on seeing that spine tables everywhere sat *after*
+  the walk. Notable corrections: "five orders below sodium" (three places;
+  it is ~6.5), chlorine 35.5 against an integer mass-number definition,
+  CO₂'s shape against the pairs rule, ch 4's reversible example was a
+  physical change, ch 14's "no other group reacts with water", ch 17's CO₂
+  provenance and its "ester chapter", ch 19's two covalent exceptions and its
+  phase I → II wording against paracetamol, ATP used before ADP existed.
+  Ch 18's dose–response and competition pointers now point outside the book
+  (ch 19 deliberately does not teach them). Ch 19 lost one restating
+  paragraph and keeps its length; the body-water worked example cashes
+  ch 5's Doses pointer. Still open (REVIEW §H): definition-first section
+  openers in about a dozen places — a judgement pass, not a mechanical one.
 - **RDKit legends must be plain ASCII.** RDKit draws legends in its own
   built-in font and silently drops glyphs it lacks: an em dash renders as
   a blank gap and a Greek letter vanishes. Seven ch 16 legends had shipped
@@ -321,18 +345,16 @@ reused tabs restore old slider/form state, which can look like a bug.
    already wired for the phosphate's transition. Rejected as duplicative: a
    Kd slider for ch 18, a 3D before-and-after for ch 14, an equation
    balancer for ch 4.
-2. **M5 agenda, in rough priority, now that the widget queue is drained:** a
-   whole-book read-through for cross-chapter consistency and vocabulary
-   drift, now that Part III has settled what it inherits (the mechanical
-   sweeps are done, so this is a reading pass, not a grep pass; ch 7 with
-   its two widgets is a place to look); a check that ch 19's length (the
-   longest in the book) is acceptable or wants trimming; the ledger's Part
-   III entries checked against every earlier chapter's pointers to confirm
-   all promises were cashed; then the PRD's M5 items — question bank,
-   clinical verification of every anchor number, figure polish, external
-   review. The deferred roadmap ideas (per-chapter MCQ progress on
-   roadmaps, an end-of-part concept web, a book-wide "threads" map) become
-   live once the text is stable.
+2. **The read-through, length check and pointer audit are done** (see the
+   status section and REVIEW.md). What remains of M5, in rough priority:
+   REVIEW §H (abstract section openers, ~a dozen, judgement pass); a
+   re-read of the four chapters that gained new tables (2, 3, 16, 17) to
+   check the tables read as maps and not as furniture; then the PRD's M5
+   items — question bank, clinical verification of every anchor number,
+   figure polish, external review. The deferred roadmap ideas (per-chapter
+   MCQ progress on roadmaps, an end-of-part concept web, a book-wide
+   "threads" map) become live once the text is stable. Delete REVIEW.md, or
+   fold §H into WRITING.md, when it is closed.
 3. Standing checklist per chapter or widget change: widgets only where
    they earn their place; static seaborn/RDKit figures otherwise (figure
    scripts in `scripts/figures/`, one per chapter); every named

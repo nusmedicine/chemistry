@@ -64,11 +64,11 @@ words, em-dashes at 5–10× budget, 53% of MCQ feedback strings semicolonised.
   one "Noun: gloss" heading per chapter; no section that is only a punchline.
 - **Organisers (reading check, not a grep)**: list every run of three or
   more sibling categories in the chapter (kinds of force, reaction, link,
-  case). Each run needs a table or short list naming all members and what
-  tells them apart *at the point they diverge*, before the prose walks
-  through them; a closing summary does not count. Headings must mirror the
-  hierarchy (siblings at one level, sub-cases subordinate). See "Hierarchy
-  made visible" in WRITING.md.
+  case). Each run needs (1) a preview at the fork naming every member with
+  one phrase and no data, (2) a family heading with a ### sub-heading per
+  member, (3) the comparison table at the end of the run as the summary.
+  A detailed table at the fork, or under the first member's heading, is a
+  finding. See "Hierarchy made visible" in WRITING.md.
 
 ## 4. Voice sweeps (grep, then judge in context)
 

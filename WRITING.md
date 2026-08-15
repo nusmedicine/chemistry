@@ -62,18 +62,23 @@ pass the checklist at the bottom before it is committed.
   the bold labels vary in shape.
 - **Hierarchy made visible.** Wherever a section walks through three or more
   sibling categories (kinds of force, kinds of reaction, kinds of link, cases
-  of ionisation), the reader is given the map before the walk: a table or a
-  short list at the point where the categories diverge, naming every member
-  and what tells them apart. Prose then takes the members one at a time. A
-  summary at the end does not count — a reader who did not know how many
-  members were coming, or how they related, was lost before reaching it.
-  Headings carry the same hierarchy: siblings at the same level, sub-cases
-  visibly subordinate or folded into their parent's section, never a
-  sub-case dressed as a sibling. The organiser must add information — the
-  attributes that distinguish the members — so it is a table when members
-  are compared on the same attributes and a list when they are a sequence
-  or a set of rules; the ban on lists that only avoid a paragraph still
-  holds.
+  of ionisation), the reader gets three signposts, in this order:
+  1. **A preview at the fork** — a short paragraph, or one bullet per member
+     when there are three or more, naming every member with one
+     distinguishing phrase and no data ("the hydrogen bond, the attraction
+     water is built on"). It answers "how many are coming, and how do they
+     differ?" and nothing more.
+  2. **Headings that mirror the family** — a family heading with a `###`
+     sub-heading per member, so the reader is never inside a member without
+     seeing the family; siblings at one level, sub-cases subordinate or
+     folded in, never a sub-case dressed as a sibling.
+  3. **The comparison table at the end** of the run, once every member has
+     been met ("The three attractions, side by side:"): the detailed
+     attributes belong here, as the summary, not at the fork. A table of
+     unfamiliar terms under the first member's heading confuses more than
+     it maps.
+  Never a list only to avoid a paragraph; the preview bullets carry a
+  phrase each and stop.
 - **No protagonist molecules.** A single example (glucose, aspirin) may
   anchor a section; it must not thread through the whole chapter as its
   running story. The chapter's spine is the chemistry named in its learning
@@ -291,8 +296,9 @@ chemical reaction is".
    em-dashes above ~1 per page (MCQ feedback included) mean a rewrite pass,
    not a trim.
 10. Organiser check: for every run of three or more sibling categories, a
-    table or list names them all where they diverge, and the headings mirror
-    the hierarchy (see "Hierarchy made visible").
+    preview names them at the fork, member sub-headings sit under a family
+    heading, and the comparison table closes the run (see "Hierarchy made
+    visible").
 11. Furniture check: the bridge recaps and ends in a link to the chapter's
     subject, with objectives directly after (no hook paragraph between); the
     closing list is 2–4 varied bullets directly under "Where this leads" with

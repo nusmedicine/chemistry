@@ -41,16 +41,15 @@ Water's own addition gives the **hydrate**. Dissolve formaldehyde, the simplest 
 
 ## One reaction, four products
 
-Water, an alcohol and an amine each add to the same C=O and each leaves a different product behind. Water's case has just been shown, and the three sections that follow take the hemiacetal, the acetal and the imine in turn:
+Water, an alcohol and an amine each add to the same C=O, and each leaves a different product behind. Water's case, the hydrate, has just been shown. The other three each get a section:
 
-| Attacker | Product | What the carbon then holds | Undone by water alone? |
-| --- | --- | --- | --- |
-| water | hydrate | two OH | freely |
-| an alcohol | **hemiacetal** | an OH and an O–C link | freely |
-| a second alcohol, replacing the hemiacetal's OH | **acetal** | two O–C links (a water is given off) | no, it needs acid or an enzyme |
-| an amine | **imine** | a C=N double bond (a water is given off) | freely |
+- the hemiacetal, when an alcohol adds, a carbonyl held in storage
+- the acetal, when a second alcohol replaces the hemiacetal's OH, sealed until acid or an enzyme opens it
+- the imine, when an amine adds and water leaves, a C=N in place of the C=O.
 
-## Hemiacetals and acetals
+A table after the three sets all four side by side.
+
+### Hemiacetals and acetals
 
 :::{figure} figures/hemiacetal-scheme.svg
 :alt: Reaction scheme. Acetaldehyde plus methanol gives a product in which one carbon is bonded to both an OH group and an O CH3 group.
@@ -78,7 +77,7 @@ List the corner's attachments: the ring oxygen continuing to carbon on its far s
 The misreading is to file the two oxygens under their separate names, an ether in the ring and a hydroxyl on the rim, and conclude the ring is inert. Position is the point: paired on the same carbon, they mark a disguised carbonyl.
 ::::
 
-## Glucose's ring is a hemiacetal
+### Glucose's ring is a hemiacetal
 
 Open-chain glucose carries both halves of the reaction in one molecule: an aldehyde at C1 (carbons are numbered from the aldehyde end) and a hydroxyl on C5, four bonds down the chain. A tethered nucleophile needs no lucky meeting of two molecules, so the balance that disfavoured free hemiacetals reverses, and the chain closes into a six-cornered ring of five carbons plus the old hydroxyl oxygen.
 
@@ -89,7 +88,7 @@ Glucose open and closed. The amber C5 oxygen becomes the ring bridge, and the bl
 
 The closed ring changes two things. The ring corner is a hemiacetal, so the ring opens and recloses continuously in water, keeping a small open-chain fraction, fewer than one molecule in a thousand, with its aldehyde available. And the old carbonyl carbon, flat with three neighbours, now holds four different attachments: it has become a new chiral centre, so the ring can close in two arrangements. Biology tells the two apart, since the difference between digestible starch and indigestible cellulose begins at that corner, and the biomolecules chapter builds on both facts.
 
-## Imines
+### Imines
 
 The amine's nitrogen performs the same addition, but the reaction runs one step further: the first-formed product loses a water molecule, and the carbon–nitrogen bond doubles up. The product, with C=N where C=O used to be, is an **imine**.
 
@@ -99,6 +98,15 @@ Acetaldehyde and methylamine joining. The nitrogen replaces the oxygen entirely,
 :::
 
 An imine is not an amide, though both put nitrogen next to carbon. The amide's nitrogen sits *beside* an intact C=O and stays, while the imine's nitrogen has *replaced* the O, and water can put everything back: add it across the C=N and the amine and carbonyl separate again. That reversibility is why biology uses imines as working attachments: a molecule can be held, transformed, and released. It is also the chemistry of a browning toast crust, where sugar carbonyls and protein amines react in the heat.
+
+The four products, side by side:
+
+| Attacker | Product | What the carbon then holds | Undone by water alone? |
+| --- | --- | --- | --- |
+| water | hydrate | two OH | freely |
+| an alcohol | hemiacetal | an OH and an O–C link | freely |
+| a second alcohol, replacing the hemiacetal's OH | acetal | two O–C links (a water is given off) | no, it needs acid or an enzyme |
+| an amine | imine | a C=N double bond (a water is given off) | freely |
 
 ## Where this leads
 

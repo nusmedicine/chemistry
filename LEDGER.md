@@ -119,7 +119,9 @@ drawing.
 Terms: isomer, structural isomer, cis, trans, trans fat, partial
 hydrogenation (named), chiral/chirality, chiral centre, enantiomer,
 superimpose, D/L and R/S (read as fixed labels; assignment rules out of
-scope), single-enantiomer drug (named).
+scope), three-point contact (an enzyme surface touching three groups at
+once; only one enantiomer completes the set), single-enantiomer drug
+(named in pointer).
 Notation: wedge (bond towards the viewer) and dash (bond behind the
 page).
 

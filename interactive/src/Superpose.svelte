@@ -35,10 +35,16 @@
   const names = $derived(labels.split('|'));
 
   const CAPTIONS = $derived({
-    a: `${names[0]} — drag to rotate about the chiral centre.`,
-    b: `${names[1]} — the mirror twin, same view.`,
+    a: `${names[0]} — drag to rotate about the chiral centre. The green sphere marks the fourth substituent: watch where it sits.`,
+    b: `${names[1]} — the mirror form. The same substituent, now amber, sits on the opposite side.`,
     both: 'The best possible match: three groups lie together, and the highlighted pair points opposite ways. No rotation fixes it.',
   });
+
+  let spinning = $state(false);
+  function toggleSpin() {
+    spinning = !spinning;
+    if (viewer) viewer.spin(spinning ? 'y' : false, 0.4);
+  }
 
   $effect(() => {
     if (viewer) {
@@ -58,10 +64,12 @@
       mA.show();
       mB.hide();
       mA.setStyle({}, ELEM_STYLE);
+      if (hl !== '') mA.setStyle(hlSel, { stick: { radius: 0.15 }, sphere: { scale: 0.45, color: HL_A } });
     } else if (m === 'b') {
       mA.hide();
       mB.show();
       mB.setStyle({}, ELEM_STYLE);
+      if (hl !== '') mB.setStyle(hlSel, { stick: { radius: 0.15 }, sphere: { scale: 0.45, color: HL_B } });
     } else {
       mA.show();
       mB.show();
@@ -107,6 +115,9 @@
     <button type="button" class:active={mode === 'a'} onclick={() => applyMode('a')}>{names[0]}</button>
     <button type="button" class:active={mode === 'b'} onclick={() => applyMode('b')}>{names[1]}</button>
     <button type="button" class:active={mode === 'both'} onclick={() => applyMode('both')}>superimpose</button>
+    <button type="button" class="spin" class:active={spinning} onclick={toggleSpin} disabled={status !== 'ready'}>
+      {spinning ? 'stop spin' : 'spin'}
+    </button>
   </div>
   <div class="viewport" style="height: {Number(height) || 340}px" bind:this={container}>
     {#if status === 'loading'}
@@ -172,6 +183,13 @@
     border-color: var(--accent);
     color: var(--accent);
     font-weight: 600;
+  }
+  .tabs button.spin {
+    margin-left: auto;
+  }
+  .tabs button:disabled {
+    opacity: 0.5;
+    cursor: default;
   }
   .viewport {
     position: relative;

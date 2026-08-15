@@ -83,7 +83,14 @@ Two labelling systems mark which enantiomer is which. Chemists use **R** and **S
 
 ## One-handed biology
 
-An enzyme's pocket, built from L-amino acids, is itself a chiral object — a glove rather than a mitten, fitting one hand only. So enzymes and receptors treat enantiomers as different molecules: one binds, and the other cannot present its groups to the matching places. The carvone pair smells different for the same reason — the receptors in your nose are chiral, so the mirror images light up different receptors.
+How does an enzyme "see" handedness? By touch, at several places at once. An enzyme's surface holds a fixed arrangement of **contact points** — a patch that attracts a COO⁻ here, one that holds an NH₃⁺ there, a nook that fits a CH₃ beside them — and a molecule binds by landing its groups on their matching points simultaneously.
+
+:::{figure} figures/three-point.svg
+:alt: Two panels. In each, an enzyme surface carries three coloured sites: one that binds COO minus, one that binds NH3 plus, one that holds CH3. Above the surface floats alanine, drawn as a central carbon with three groups facing the surface and one pointing away. Left panel, L-alanine: each group sits over its matching site, with three dashed contact lines. Right panel, D-alanine in its best orientation: the COO minus and NH3 plus land on their sites, but the third site is faced by the H, marked with a cross, while the CH3 points away from the surface.
+Three-point contact. L-alanine lands all three groups on their sites at once. Turn D-alanine however you like: at best two groups reach their sites, and the third site faces the wrong group.
+:::
+
+Three simultaneous contacts are what make the surface handed. One or two contact points cannot tell left from right — the mirror form could always rotate to satisfy them — but with three, only one enantiomer can complete the set. Enzymes and receptors make at least that many contacts with anything they bind, so they treat enantiomers as different molecules. The carvone pair smells different for the same reason: the receptors in your nose are chiral surfaces, and the two mirror forms make different contacts.
 
 It is also why pharmacology cares. Half of all drugs are chiral, and the two forms can behave as differently as two unrelated compounds: one binds the target, the other may do nothing — or something else entirely.
 
@@ -109,9 +116,9 @@ Ethanol and dimethyl ether share the formula C₂H₆O. They are:
 :::{chem-mcq}
 Cis and trans isomers exist only where a molecule has:
 * a bond that cannot rotate, such as C=C || Free rotation would interconvert the two arrangements instantly; the locked bond is what traps them.
-- a chiral centre || A chiral centre makes enantiomers, not cis/trans pairs.
-- an oxygen atom || Geometry, not any particular element, is what cis and trans describe.
-- more than ten carbons || Size is irrelevant — 2-butene, four carbons, has a cis and a trans form.
+- a chiral centre somewhere in the molecule || A chiral centre makes enantiomers, not cis/trans pairs.
+- an oxygen atom somewhere in the skeleton || Geometry, not any particular element, is what cis and trans describe.
+- more than ten carbons in its longest chain || Size is irrelevant — 2-butene, four carbons, has a cis and a trans form.
 :::
 
 :::{chem-mcq}
@@ -124,16 +131,16 @@ In adrenaline, one carbon is bonded to an H, an OH, a benzene ring, and a CH₂ 
 
 :::{chem-mcq}
 Enzymes can tell the two enantiomers of a molecule apart because enzymes:
-* are themselves chiral, so their pockets fit one hand and not the other || Built from L-amino acids only, a protein pocket is handed; the wrong enantiomer cannot present its groups to the right places.
-- are much larger than the molecules they bind || Size does not create handedness; a large pocket without handedness would accept both forms.
-- recognise molecular formulas || Enantiomers share a formula exactly; formulas cannot tell them apart.
-- bind only charged molecules || Charge is shared identically by both enantiomers; it offers no distinction.
+* touch a molecule at three or more points at once || Only one enantiomer can land all its groups on their matching contact points; the mirror form manages two at best.
+- are much larger than the molecules they bind || Size does not create handedness; a large surface without arranged contact points would accept both forms.
+- recognise molecular formulas rather than shapes || Enantiomers share a formula exactly; formulas cannot tell them apart.
+- bind only the charged groups of a molecule || Charge is shared identically by both enantiomers; one contact point alone offers no distinction.
 :::
 
 :::{chem-mcq}
 Two enantiomers of a drug molecule always share:
-* their formula, connections, and groups — differing in how they interact with chiral partners like receptors || Everything listable is identical. The difference appears only against another handed object.
+* their formula, their connections, and their groups || Everything listable is identical. The difference appears only against another handed object, such as a receptor.
 - nothing — they are unrelated compounds || They are as related as two molecules can be without being identical.
-- their effects in the body || The body is chiral, so effects are where the two can differ most.
-- their arrangement in space || The spatial arrangement is the one thing they do not share.
+- their effects in the chiral body || The body is chiral, so effects are where the two can differ most.
+- their arrangement of atoms in space || The spatial arrangement is the one thing they do not share.
 :::

@@ -118,7 +118,7 @@ condensed formulas (CH₃CH₂OH).
 ## Chapter 11 — Functional groups
 
 Terms: functional group, hydroxyl, ether, carbonyl as aldehyde vs ketone,
-carboxyl, ester, amine (fish smell; spare electron pair), amide (no base;
+carboxyl, ester, amine (fish smell; lone pair), amide (no base;
 rigid, protein unit), thiol, sulfur–sulfur pairing (named, not yet
 "disulfide"), phosphate (charged at body pH), "same group, same
 behaviour".

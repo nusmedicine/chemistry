@@ -54,7 +54,7 @@ When sugar and fat are dismantled, the pieces converge on one two-carbon fragmen
 
 The link used is a **thioester**: an ester with sulfur in the bridging position. The sulfur belongs to **coenzyme A** (CoA), a long molecule whose only reactive part is the thiol at its tip, and acetyl riding CoA is **acetyl-CoA**, the compound at the centre of every metabolic chart.
 
-Sulfur is the working choice for a reason met with amides. An amide is steadied by its nitrogen sharing a spare pair into the C=O, and an ordinary ester is calmed the same way, a little less, by its bridging oxygen. Sulfur, a larger atom, shares poorly, so a thioester keeps nearly the full reactivity of its carbonyl, and the acyl group passes readily to the next hydroxyl or amine.
+Sulfur is the working choice for a reason met with amides. An amide is steadied by its nitrogen sharing a lone pair into the C=O, and an ordinary ester is calmed the same way, a little less, by its bridging oxygen. Sulfur, a larger atom, shares poorly, so a thioester keeps nearly the full reactivity of its carbonyl, and the acyl group passes readily to the next hydroxyl or amine.
 
 :::{figure} figures/thioester-transfer.svg
 :alt: Reaction scheme. A thioester plus an alcohol gives an ordinary ester plus a free thiol.
@@ -147,7 +147,7 @@ On entering a cell, glucose immediately receives a phosphate from ATP. One direc
 Acetyl groups travel on coenzyme A as a thioester rather than as an ordinary ester because the thioester:
 - is the stronger and more permanent link || A carrier's link must transfer onward. Permanence would defeat the job.
 - stores extra energy in its sulfur bond || The squiggle fallacy again: no bond stores energy, and reactivity is a property of the whole reaction.
-* keeps its carbonyl reactive for transfer || Sulfur shares its spare pair into the C=O poorly, so the acyl group passes readily to the next hydroxyl or amine.
+* keeps its carbonyl reactive for transfer || Sulfur shares its lone pair into the C=O poorly, so the acyl group passes readily to the next hydroxyl or amine.
 - resists hydrolysis in the watery cell || Thioesters split more readily than esters, not less. A long-lived link is the opposite of what a carrier needs.
 :::
 

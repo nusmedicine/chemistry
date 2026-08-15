@@ -23,7 +23,7 @@ Four medicines, each built from between twenty and forty-five atoms:
 Four medicines with their ionisable group in blue and, in amber, one link on each that a later section returns to: the ester the body splits, the amide it leaves alone, the ring it opens, and the sulfoxide that acid rearranges.
 :::
 
-Rings, carboxyls, amides, esters, a hydroxyl on a ring, a ring nitrogen with a spare pair, sulfur in two of its forms, all of them from Part II. Reading a drug means listing its groups and asking what each one does at body pH.
+Rings, carboxyls, amides, esters, a hydroxyl on a ring, a ring nitrogen with a lone pair, sulfur in two of its forms, all of them from Part II. Reading a drug means listing its groups and asking what each one does at body pH.
 
 | Drug | Groups present | Ionisable group and p*K*{sub}`a` | Charge at pH 7.4 | logP |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ The last two columns decide where a drug goes: what charge it holds in a given c
 
 ## Charge at body pH
 
-Work from the structure, not from the name. Three of the four groups need no new ruling. A carboxyl ionises above its p*K*{sub}`a` and the molecule is negatively charged there, while a nitrogen with a spare pair collects a proton below its own p*K*{sub}`a` and is positive there, in a ring exactly as in a chain. The group that does need a ruling is paracetamol's hydroxyl. Attached to a benzene ring, a hydroxyl is a **phenol**, and the ring pulls hard enough on the O–H to make it a weak acid of p*K*{sub}`a` 9.5, far weaker than a carboxyl but an acid nonetheless. Everything else on these four structures stays neutral at any pH the body reaches.
+Work from the structure, not from the name. Three of the four groups need no new ruling. A carboxyl ionises above its p*K*{sub}`a` and the molecule is negatively charged there, while a nitrogen with a lone pair collects a proton below its own p*K*{sub}`a` and is positive there, in a ring exactly as in a chain. The group that does need a ruling is paracetamol's hydroxyl. Attached to a benzene ring, a hydroxyl is a **phenol**, and the ring pulls hard enough on the O–H to make it a weak acid of p*K*{sub}`a` 9.5, far weaker than a carboxyl but an acid nonetheless. Everything else on these four structures stays neutral at any pH the body reaches.
 
 Only then does the arithmetic start. Henderson–Hasselbalch rearranges to a ratio, which for an acid is
 
@@ -148,7 +148,7 @@ Omeprazole's covalent bond is one of two in this chapter. Penicillin makes the o
 The strained ring before and after. Opening it converts one amide into an acid and an amine.
 :::
 
-An ordinary amide is stable because its nitrogen shares a spare pair into the carbonyl, and that sharing needs a flat arrangement. Penicillin's amide is bent into a four-membered ring, the **β-lactam**, where the bond angles are squeezed towards 90° and the sharing is poor, so the carbonyl keeps its reactivity. The enzyme that cross-links the bacterial cell wall attacks that carbonyl with a hydroxyl in its own active site, the ring opens, and the fragment stays bonded to the enzyme. The wall goes uncross-linked and the growing bacterium bursts. Nearly all drug binding is reversible, and omeprazole and penicillin are the two deliberate exceptions here.
+An ordinary amide is stable because its nitrogen shares a lone pair into the carbonyl, and that sharing needs a flat arrangement. Penicillin's amide is bent into a four-membered ring, the **β-lactam**, where the bond angles are squeezed towards 90° and the sharing is poor, so the carbonyl keeps its reactivity. The enzyme that cross-links the bacterial cell wall attacks that carbonyl with a hydroxyl in its own active site, the ring opens, and the fragment stays bonded to the enzyme. The wall goes uncross-linked and the growing bacterium bursts. Nearly all drug binding is reversible, and omeprazole and penicillin are the two deliberate exceptions here.
 
 ## One mirror form, one medicine
 
@@ -201,6 +201,6 @@ In paracetamol overdose the liver damage is caused by:
 Penicillin's amide reacts with a bacterial enzyme while the amide links in your own proteins do not. The difference is that penicillin's amide:
 - holds a negative charge next to the carbonyl || The carboxyl sits elsewhere in the molecule and is not what makes the carbonyl reactive.
 - sits beside a sulfur atom that weakens it || The sulfur ring is present, but the strained geometry is what matters.
-* is bent into a four-membered ring || Squeezed bond angles stop the nitrogen sharing its spare pair into the carbonyl, so the carbonyl stays reactive.
+* is bent into a four-membered ring || Squeezed bond angles stop the nitrogen sharing its lone pair into the carbonyl, so the carbonyl stays reactive.
 - is attacked by water more readily in blood || Hydrolysis in blood would destroy the drug rather than explain its action.
 :::

@@ -139,7 +139,7 @@ A six-membered ring contains one oxygen, and the carbon next to that oxygen carr
 A structure shows a carbon double-bonded to a nitrogen, C=N. This group is:
 * an imine || C=N where C=O used to be: an amine has replaced the carbonyl's oxygen, and adding water back undoes it.
 - an amide || An amide's nitrogen is single-bonded to a carbon that keeps its C=O, and no C=N appears.
-- an amine || An amine's nitrogen makes single bonds only, with its spare pair showing.
+- an amine || An amine's nitrogen makes single bonds only, with its lone pair showing.
 - a hemiacetal || A hemiacetal contains no nitrogen, being the alcohol's product and all oxygen.
 :::
 

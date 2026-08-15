@@ -34,7 +34,7 @@ A group behaves the same way wherever it sits. A carboxyl donates its proton whe
 | ketone | C=O mid-chain | reactive centre |
 | carboxyl | C=O and OH on one carbon | the acid: donates its proton |
 | ester | C=O beside O–C | a link water can split, and small ones smell of fruit |
-| amine | N with its spare pair showing | the base: collects protons |
+| amine | N with its lone pair showing | the base: collects protons |
 | amide | N beside an intact C=O | no base, but a rigid, stable link |
 | thiol | SH on carbon | can pair sulfur-to-sulfur |
 | phosphate | P in a cage of oxygens | charged at body pH, and links backbones |
@@ -59,7 +59,7 @@ Two combined groups close the set. **Carboxyl**, C=O and OH sharing one carbon, 
 The remaining groups: nitrogen's amine and amide, sulfur's thiol, and the phosphate.
 :::
 
-Nitrogen bonded into a skeleton with its spare electron pair showing is an **amine**: the base group, collecting protons the way carboxyl donates them. Small amines smell of fish. Join a carbonyl straight to the nitrogen and the result is an **amide**. The spare pair is drawn into the C=O, so it is no base at all, but it is rigid, stable and hydrogen-bonding, the repeating unit that holds proteins together.
+Nitrogen bonded into a skeleton with its lone pair showing is an **amine**: the base group, collecting protons the way carboxyl donates them. Small amines smell of fish. Join a carbonyl straight to the nitrogen and the result is an **amide**. The lone pair is drawn into the C=O, so it is no base at all, but it is rigid, stable and hydrogen-bonding, the repeating unit that holds proteins together.
 
 An SH in place of the OH makes a **thiol**, hydroxyl's sulfur cousin, a modest group with a strong smell. Ethanethiol is the stench deliberately added to LPG so that a leak can be smelt at once. Two thiols can also bond sulfur-to-sulfur, and Part III uses that bond to staple proteins into shape.
 
@@ -91,7 +91,7 @@ Now find the groups in real structures. A wrong click names what you found inste
 :::{chem-groupspot} adrenaline
 :::
 
-Adrenaline's nitrogen sits between two carbons but still holds a hydrogen and its spare pair, making it an amine and the reason adrenaline is charged in the body. Alanine below is the first biomolecule of the set: an amino acid, with the two groups its name promises on one small skeleton.
+Adrenaline's nitrogen sits between two carbons but still holds a hydrogen and its lone pair, making it an amine and the reason adrenaline is charged in the body. Alanine below is the first biomolecule of the set: an amino acid, with the two groups its name promises on one small skeleton.
 
 :::{chem-groupspot} alanine
 :::
@@ -143,10 +143,10 @@ An unfamiliar molecule in a formulary carries a carboxyl group. Before reading a
 
 :::{chem-mcq}
 Amides and amines both contain nitrogen, yet only the amine behaves as a base, because in the amide:
-- the nitrogen has no spare pair to begin with || Nitrogen always brings a spare pair, and the question is whether the C=O next door occupies it.
+- the nitrogen has no lone pair to begin with || Nitrogen always brings a lone pair, and the question is whether the C=O next door occupies it.
 - the nitrogen carries a permanent positive charge || Amides are neutral, and no charge is involved.
 - amides fall apart in water before they can react || Amides are among the most stable groups in biology, and proteins depend on that.
-* the spare pair is drawn into the C=O, unavailable for protons || The neighbouring carbonyl draws the pair in, and that same sharing is what makes the amide rigid and stable.
+* the lone pair is drawn into the C=O, unavailable for protons || The neighbouring carbonyl draws the pair in, and that same sharing is what makes the amide rigid and stable.
 :::
 
 :::{chem-mcq}

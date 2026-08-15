@@ -112,7 +112,7 @@ Adrenaline's amine has pKa 8.7. At blood pH, most adrenaline molecules are:
 - deprotonated and negative || An amine gains or lacks a proton, and neither state is negative.
 * protonated, carrying a positive charge || Blood pH is 1.3 units below the pKa, so the protonated form outnumbers the neutral one about 20 to 1.
 - neutral, since adrenaline is not an acid || Bases ionise too, by collecting protons rather than donating them.
-- unable to ionise at any pH || The amine's spare pair takes a proton readily, and only the amide lacks that option.
+- unable to ionise at any pH || The amine's lone pair takes a proton readily, and only the amide lacks that option.
 :::
 
 :::{chem-mcq}

@@ -1,6 +1,6 @@
 # Carboxylic acids, amines, and ionisation
 
-Chapter 11 named the acid and base groups — carboxyl gives up a proton, amine takes one — and chapter 8 built the machinery that says when: pH against p*K*{sub}`a`. This chapter puts the two together and asks one question of every molecule: what charge does it carry at the body's pH of 7.4?
+Chapter 11 named the acid and base groups — carboxyl donates a proton, amine collects one — and chapter 8 built the machinery that says when: pH against p*K*{sub}`a`. Put together, they ask one question of every molecule: what charge does it carry at the body's pH of 7.4?
 
 At this moment, nearly every aspirin molecule in your blood carries a negative charge, and nearly every adrenaline molecule a positive one. Neither is drawn that way anywhere — structures are drawn in their neutral forms, and the neutral form is usually not the one that lives in you.
 
@@ -15,16 +15,16 @@ By the end of this chapter you can:
 
 ## The groups get numbers
 
-Vinegar, lactic acid, bicarbonate — the acids met so far arrived one at a time. "Same group, same behaviour" turns those single measurements into a rule: every carboxyl is an acid of roughly the same strength, with a p*K*{sub}`a` between about 2 and 5. Acetic acid sits at 4.76, lactic at 3.9, aspirin's carboxyl at 3.5, alanine's at 2.3. Wherever it appears, a carboxyl below its p*K*{sub}`a` holds its proton and is neutral; above, it has let go and carries a negative charge: COO⁻.
+Vinegar, lactic acid, bicarbonate — the acids met so far arrived one at a time. "Same group, same behaviour" turns those single measurements into a rule: every carboxyl is an acid of roughly the same strength, with a p*K*{sub}`a` between about 2 and 5. Acetic acid sits at 4.76, lactic at 3.9, aspirin's carboxyl at 3.5, alanine's at 2.3. Wherever it appears, a carboxyl below its p*K*{sub}`a` is protonated and neutral; above, deprotonated and negative: COO⁻.
 
-Amines run the same way from the other side. The usual convention covers them: the p*K*{sub}`a` quoted for a base is that of its protonated form, and for amines it falls around 8 to 11 — ammonia 9.2, adrenaline's amine 8.7, alanine's 9.7. Below that p*K*{sub}`a`, protons are abundant and the amine holds one, carrying a positive charge: NH₃⁺. Above it, the amine is neutral.
+Amines follow the same rule from the other side. The usual convention covers them: the p*K*{sub}`a` quoted for a base is that of its protonated form, and for amines it falls around 8 to 11 — ammonia 9.2, adrenaline's amine 8.7, alanine's 9.7. Below that p*K*{sub}`a`, protons are abundant and the amine is protonated, carrying a positive charge: NH₃⁺. Above it, the amine is neutral.
 
 :::{figure} figures/charge-map.svg
 :alt: Two horizontal colour bands across the pH scale from 0 to 14. The carboxyl band changes from neutral COOH, grey, to negative COO minus, blue, around pKa 4. The amine band changes from positive NH3 plus, amber, to neutral NH2, grey, around pKa 9. A dashed vertical line marks blood pH 7.4, which falls in the blue region of the carboxyl band and the amber region of the amine band.
 Charge against pH for the two ionisable groups. Blood pH falls between the two p*K*{sub}`a` regions — so at 7.4, carboxyls are negative and amines are positive.
 :::
 
-Blood pH sits in the gap between the two ranges, and that placement is the chapter's central fact: **at pH 7.4, acids have already let go and bases have already grabbed on.** Carboxyls are negative, amines are positive, and the neutral drawings on paper describe molecules that barely exist in you.
+Blood pH sits in the gap between the two ranges, and the placement decides everything: **at pH 7.4, carboxyls have already donated their protons and sit negative, while amines have collected theirs and sit positive.** The neutral drawings on paper describe minority forms.
 
 The explorer below is the same two-pool picture you used for vinegar, now loaded with aspirin. Its carboxyl p*K*{sub}`a` is 3.5 — slide up to 7.4 and watch how little neutral aspirin remains:
 
@@ -33,7 +33,7 @@ The explorer below is the same two-pool picture you used for vinegar, now loaded
 :kind: acid
 :::
 
-And the same explorer for adrenaline's amine, a base:
+The same explorer, for adrenaline's amine, a base:
 
 :::{chem-ionisation} adrenaline
 :pka: 8.7
@@ -47,35 +47,33 @@ Henderson–Hasselbalch, rearranged as before: the ratio of deprotonated to prot
 
 For adrenaline the direction flips, because the ionised form of a base is the *protonated* one: at pH 7.4, with p*K*{sub}`a` 8.7, the ratio of protonated to neutral is $10^{8.7-7.4} = 10^{1.3} \approx 20$. About 95 in every 100 adrenaline molecules are positively charged.
 
-A common error is using $10^{\mathrm{pH}-\mathrm{p}K_\mathrm{a}}$ for both and concluding that adrenaline, like aspirin, is mostly deprotonated. It is — but for a base, "deprotonated" is the *neutral* form, so the exponent answers a different question. Decide first which form carries the charge, then compute.
+Using $10^{\mathrm{pH}-\mathrm{p}K_\mathrm{a}}$ for both is the tempting slip: it concludes that adrenaline, like aspirin, is mostly deprotonated. It is — but for a base, "deprotonated" is the *neutral* form, so the exponent answers a different question. Decide first which form carries the charge, then compute.
 ::::
 
-One practical consequence sits on medicine boxes everywhere. An amine drug is usually sold as its protonated salt — the "hydrochloride" in names like phenylephrine hydrochloride — because the charged form is stable and dissolves cleanly. The label is announcing the chemistry of this chapter.
+One practical consequence sits on medicine boxes everywhere. An amine drug is usually sold as its protonated salt — the "hydrochloride" in names like phenylephrine hydrochloride — because the charged form is stable and dissolves cleanly.
 
 ## Two groups at once: the zwitterion
 
-Alanine, the amino acid of the mirror-twin models, carries both groups — carboxyl at p*K*{sub}`a` 2.3, amine at 9.7 — and at pH 7.4 both have taken their charged forms. The result is a **zwitterion** (from the German for "hybrid"): a molecule carrying a full negative and a full positive charge at once, net zero.
+Alanine, the amino acid from the enantiomer viewer, has both groups — carboxyl at p*K*{sub}`a` 2.3, amine at 9.7 — and at pH 7.4 both sit in their charged forms. The result is a **zwitterion** (from the German for "hybrid"): a molecule carrying a full negative and a full positive charge at once, net zero.
 
 :::{figure} figures/alanine-forms.svg
 :alt: Alanine drawn three times. In strong acid both groups are protonated: COOH neutral and NH3 plus positive, net charge plus one. At body pH it is a zwitterion: COO minus and NH3 plus, net zero. In strong alkali both groups are deprotonated: COO minus and NH2 neutral, net minus one.
 Alanine across the pH scale. At every pH the body uses, the middle form dominates: both groups charged, net zero.
 :::
 
-A zwitterion is neutral only in arithmetic. Chemically it behaves like a salt — and amino acids behave accordingly: glycine is a crystalline solid that dissolves freely in water and melts above 200 °C, nothing like the small oily molecules its size would suggest. Every free amino acid in your body is a zwitterion, and the +/− pair returns later as the charge pattern on protein surfaces.
+A zwitterion is neutral only in arithmetic: chemically it behaves like a salt. Amino acids bear this out — glycine is a crystalline solid that dissolves freely in water and melts above 200 °C, nothing like the small oily molecules its size would suggest. Every free amino acid in your body is a zwitterion, and the +/− pair returns later as the charge pattern on protein surfaces.
 
 ## Charge decides what crosses
 
-Cell membranes are oily on the inside, so charged molecules cannot cross them. This chapter supplies the arithmetic of who is charged, and the combination runs a good part of pharmacology.
+A cell membrane's interior is oil — the bilayer's buried tails — so charged molecules cannot cross it. Which molecules are charged is now arithmetic, and that combination decides a good part of pharmacology.
 
-Aspirin swallowed into stomach acid at pH 1.5 sits two units *below* its p*K*{sub}`a`: neutral, membrane-ready, absorbed. The same molecule in blood at pH 7.4 is four units *above* it: charged, and effectively held where it is. Adrenaline is charged at every pH the gut offers — part of the reason it is given by injection, never swallowed. And alanine's zwitterion crosses no membrane unassisted; cells import amino acids through dedicated protein channels instead.
+Aspirin swallowed into stomach acid at pH 1.5 sits two units *below* its p*K*{sub}`a`, so it is neutral and crosses the stomach lining readily. The same molecule in blood at pH 7.4 is four units *above* it: charged, and effectively held where it is. Adrenaline is charged at every pH the gut offers — part of the reason it is given by injection, never swallowed. And alanine's zwitterion crosses no membrane unassisted; cells import amino acids through dedicated protein channels instead.
 
-## Why this matters for medicine
+## Where this leads
 
-Three previews of later chapters:
-
-- **Proteins wear these charges.** The amino acid side chains of chapter 16 include extra carboxyls and amines; their +/− pattern at pH 7.4 shapes how every protein folds and what it binds.
-- **Absorption is ionisation arithmetic.** Chapter 18 turns this chapter's ratios into pharmacokinetics: where a drug is absorbed, whether it enters the brain, how it is excreted.
-- **Formulation reads straight off the label.** Hydrochlorides, sodium salts, and "enteric-coated" are all responses to the charge states worked out here.
+- **Charged protein surfaces.** The amino acid side chains of chapter 16 include extra carboxyls and amines; their +/− pattern at pH 7.4 shapes how every protein folds and what it binds.
+- **Absorption arithmetic.** Chapter 18 turns this chapter's ratios into pharmacokinetics: where a drug is absorbed, whether it enters the brain, how it is excreted.
+- **Formulation.** Hydrochlorides, sodium salts, and "enteric-coated" are all responses to the charge states worked out here.
 
 ## Check your understanding
 
@@ -92,32 +90,32 @@ Aspirin's carboxyl has pKa 3.5. In blood at pH 7.4, aspirin is mostly:
 
 :::{chem-mcq}
 Adrenaline's amine has pKa 8.7. At blood pH, most adrenaline molecules are:
-* protonated, carrying a positive charge || Blood pH is 1.3 units below the pKa, so the proton-holding form outnumbers the neutral one about 20 to 1.
+* protonated, carrying a positive charge || Blood pH is 1.3 units below the pKa, so the protonated form outnumbers the neutral one about 20 to 1.
 - deprotonated and negative || An amine gains or lacks a proton; neither state is negative.
-- neutral, since adrenaline is not an acid || Bases ionise too — by picking protons up rather than letting them go.
+- neutral, since adrenaline is not an acid || Bases ionise too — by collecting protons rather than donating them.
 - unable to ionise at any pH || The amine's spare pair takes a proton readily; only the amide lacks that option.
 :::
 
 :::{chem-mcq}
 At pH 7.4, the amino acid alanine carries:
-* one negative charge and one positive charge — a zwitterion, net zero || The carboxyl (pKa 2.3) has let go and the amine (pKa 9.7) has grabbed on; both charged, cancelling.
-- no charges at all || Both of its groups are far from their pKa values at 7.4 — each has committed to its charged form.
+* one negative charge and one positive charge — a zwitterion, net zero || The carboxyl (pKa 2.3) has donated and the amine (pKa 9.7) has collected — both charged, cancelling.
+- no charges at all || Both of its groups are far past their pKa values at 7.4, each fully in its charged form.
 - a single negative charge || That counts the carboxyl and forgets the protonated amine.
 - a single positive charge || That counts the amine and forgets the deprotonated carboxyl.
 :::
 
 :::{chem-mcq}
-Glycine, a molecule of five heavy atoms, is a water-soluble crystalline solid melting above 200 °C because it:
-* exists as a zwitterion — effectively a salt, held by charge attractions || Full + and − charges grip neighbouring molecules the way an ionic lattice does, and water pries the charges apart as it does any salt's.
+Glycine, a molecule of just ten atoms, is a water-soluble crystalline solid melting above 200 °C because it:
+* exists as a zwitterion — effectively a salt, held by charge attractions || Full + and − charges hold neighbouring molecules the way an ionic lattice does, and water pries them apart as it does any salt's.
 - forms unusually strong covalent bonds || Its bonds are ordinary; the difference is between molecules, not within them.
-- is a large polymer || Free glycine is a single small molecule; no polymer is involved.
+- is a chain of many glycines joined together || Free glycine is a single small molecule; no joining is involved.
 - contains no carbon || It is an organic molecule; carbon is not the issue.
 :::
 
 :::{chem-mcq}
 Aspirin is absorbed across the stomach lining (pH about 1.5) more readily than many drugs because there it is:
-* below its pKa, so neutral — and neutral molecules can cross the oily membrane || In acid the carboxyl keeps its proton; the uncharged form slips through the lipid interior.
+* below its pKa, so neutral — and neutral molecules can cross the oily membrane || In acid the carboxyl keeps its proton; the uncharged form slips through the oily interior.
 - above its pKa, so charged || Stomach pH is two units below aspirin's pKa; the charged form dominates in blood, not the stomach.
-- dissolved faster by stomach acid || Dissolution is not the point; the crossing of the membrane is, and charge controls it.
+- dissolved faster by stomach acid || Dissolving happens either way; the crossing of the membrane is what charge controls.
 - pumped across by dedicated channels || Channels are how zwitterions like amino acids get in; aspirin's neutral form needs no help.
 :::

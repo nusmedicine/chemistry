@@ -24,9 +24,6 @@ engine) plus interactive Svelte widgets. Local git only; no remote yet.
    touching any chapter.
 4. [LEDGER.md](LEDGER.md) — the cumulative taught-vocabulary ledger and the
    mandatory pre-commit sweep that goes with it.
-5. [PART3.md](PART3.md) — the Part III chapter briefs and the evidence
-   behind them. Temporary: read it before touching chapters 16–19, delete
-   it once chapter 19 is drafted and its remaining audit actions are closed.
 
 A personal skill `interactive-textbook-scaffold` (in `~/.claude/skills/`)
 captures the whole stack recipe for reuse in other projects.
@@ -50,10 +47,10 @@ captures the whole stack recipe for reuse in other projects.
   ch 4 calling respiration "Part III's centrepiece". New: ch 17 "The
   chemical moves of metabolism". Ch 16 is a covalent reading course and
   ch 18 the non-covalent second pass (two-pass design — both user
-  decisions). **[PART3.md](PART3.md) holds the chapter briefs, the do/don't
-  evidence, and pending audit actions; read it before drafting any Part III
-  chapter, and delete it when Part III is done.** The PRD outline carries
-  the condensed version.
+  decisions). The working brief (PART3.md) was deleted once Part III was
+  drafted and its audit actions closed; it is recoverable from git history
+  (last present at commit 28f5f84) if the evidence behind the design is
+  ever needed again. The PRD outline carries the condensed version.
 - **The writing law hardened again in the August 2026 style audit**
   (AUDIT.md is retired — every finding is either fixed or codified in
   WRITING.md): punctuation
@@ -262,10 +259,7 @@ reused tabs restore old slider/form state, which can look like a bug.
 
 ## Immediate next steps
 
-1. **PART3.md's actions are all closed** and the file has served its
-   purpose — delete it whenever convenient; the PRD carries the condensed
-   Part III outline and this file carries the status.
-2. Standing checklist per chapter: widgets only where they earn their place;
+1. Standing checklist per chapter: widgets only where they earn their place;
    static seaborn/RDKit figures otherwise (figure scripts in
    `scripts/figures/`, one per chapter); every named transformation gets
    its own scheme; five `{chem-mcq}` (length-matched options, correct
@@ -274,7 +268,7 @@ reused tabs restore old slider/form state, which can look like a bug.
    plus fresh-tab browser check before committing. Note the browser
    console buffer is cumulative per tab — an error may date from an
    earlier page load, so check against the load sequence before debugging.
-3. **M5 agenda, in rough priority:** a whole-book read-through for
+2. **M5 agenda, in rough priority:** a whole-book read-through for
    cross-chapter consistency and vocabulary drift, now that Part III has
    settled what it inherits; a decision on whether to enforce the strict
    punctuation budget book-wide (see the Part I pass note above); a check

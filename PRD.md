@@ -57,8 +57,10 @@ By the end of the book a student can:
 Part III is a bridge, not a compressed biochemistry or pharmacology course: it
 teaches the *reading and reasoning skills* med school lectures silently assume,
 never the content those courses will re-teach (pathway maps, enzyme catalogues,
-amino acid tables, cofactor structures). Detailed chapter briefs, with the
-evidence scan behind them, live in [PART3.md](PART3.md) until the part is drafted.
+amino acid tables, cofactor structures). The detailed chapter briefs and the
+evidence scan behind them were kept in a working file (PART3.md) that was
+deleted once Part III was drafted; git history holds it if the reasoning is
+ever needed again.
 
 16. **The biomolecules** — reading carbohydrates, lipids, amino acids and proteins, and nucleotides as applied functional-group chemistry: covalent anatomy only, plus the day-one structural vocabulary lectures assume (Haworth rings and α/β, D-sugars and L-amino acids, side-chain classes, fatty-acid shorthand, phospholipid and nucleotide anatomy). Folding, base pairing and membranes are deferred to chapter 18 (two-pass design). *Bridge: glycation/HbA1c, starch vs cellulose, disulfide staples.*
 17. **The chemical moves of metabolism** — the recurring reaction types of central metabolism as reprises of Parts I–II: phosphoryl transfer, the NAD⁺ oxidation ladder, thioester/acyl transfer, imines and transamination, carbonyl-adjacent C–C making and breaking, hydration/isomerisation/decarboxylation. Group-transfer molecules as kinetically stable but thermodynamically activated; the "high-energy bond" misconception corrected; steady state vs equilibrium. No pathway maps, intermediate names or enzyme catalogues. *Bridge: respiration; glycolysis/TCA/β-oxidation lectures landing on prepared ground.*

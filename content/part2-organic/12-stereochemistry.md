@@ -79,7 +79,7 @@ The three kinds of isomer, side by side:
 
 ## Naming the two hands
 
-Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**; biology mostly keeps an older pair, **D** and **L**. The assignment rules won't be needed in this book — the labels only ever need reading. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your ribosomes use are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
+Two labelling systems mark which enantiomer is which. Chemists use **R** and **S**; biology mostly keeps an older pair, **D** and **L**. Both are assigned by rules that need not be worked through to read the result. They are arbitrary in the way street names are: what matters is that they are fixed, and that biology's choices are absolute. The amino acids your ribosomes use are all L, and the sugars of your metabolism are all D. Your proteins are built from one hand only, and everything downstream follows from that.
 
 ## One-handed biology
 

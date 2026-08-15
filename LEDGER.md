@@ -164,6 +164,27 @@ named). DNA backbone, penicillin's strained amide and prodrugs appear
 only as one-sentence anchors or Where-this-leads pointers.
 Notation: none new.
 
+## Chapter 16 — The biomolecules
+
+Terms: biomolecule (the four families), Haworth-style drawing (groups
+strictly up or down; front edge nearest), anomer / α (OH down) / β (OH
+up), glycosidic bond (the sugar–sugar acetal; named anomer-1,4 style),
+maltose, starch, glycogen (α-1,6 branches named), cellulose / dietary
+fibre, D-sugar as the biological default, glycation (uncatalysed
+imine-type attachment; taught, was pointer-only in ch 14), HbA1c
+(taught), lipid (defined by oil-solubility), fatty-acid shorthand
+(C16:0 = carbons:double bonds), palmitic/oleic (named), phospholipid,
+head group, cholesterol (anatomy only), backbone, side chain, the four
+side-chain classes (hydrophobic/polar/acidic/basic), residue,
+N-terminus / C-terminus (read N → C), cysteine, disulfide bridge
+(ch 11's sulfur pairing named), L-amino acid default, insulin
+(disulfide anchor), base / adenine, guanine, cytosine, thymine (A G C
+T), ribose / deoxyribose, nucleotide, phosphodiester, RNA (named, one
+sentence), leucine/serine/aspartate/lysine/alanine/glycine (class
+examples only, structures not required).
+Notation: prime numbering 1′–5′, strand direction 5′ → 3′, α-1,4 /
+β-1,4 / α-1,6 link names.
+
 ## Part III roadmap page (00-bridge-roadmap)
 
 Same rule as the earlier roadmap pages: teaches nothing new. It may use

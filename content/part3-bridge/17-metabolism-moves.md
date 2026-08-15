@@ -99,11 +99,9 @@ Reading 65 kg as an amount the body holds is the misstep. It is a flow through a
 
 ## Steady state, not equilibrium
 
-Fasting blood glucose reads close to 5 mmol/L year after year. Constancy of that kind resembles equilibrium, since resting mixtures also hold still, but the resemblance is one number deep. Blood glucose is constant because the liver releases glucose at the rate the tissues consume it. Amounts stay level while material streams through: a **steady state**, the open system's version of constancy.
+Fasting blood glucose reads close to 5 mmol/L year after year. Constancy of that kind resembles equilibrium, since resting mixtures also hold still, but the resemblance is one number deep. Blood glucose is constant because the liver releases glucose at the rate the tissues consume it. Amounts stay level while material streams through: a **steady state**, the open system's version of constancy. The vessel below is both cases in one. Sealed, its contents settle to their resting ratio. Open, with the inflow matched to the outflow, the level holds while every molecule inside is on its way through:
 
-:::{figure} figures/steady-state.svg
-:alt: Two diagrams of a vessel holding liquid at a constant level. The left vessel is sealed: internal arrows show exchange continuing in both directions with nothing entering or leaving, labelled equilibrium. The right vessel is open, with an inflow arrow at the top and an outflow arrow at the bottom, labelled steady state: the level holds because inflow matches outflow.
-Two kinds of constancy. The sealed vessel rests; the open one holds its level only while the tap runs.
+:::{chem-steady}
 :::
 
 At equilibrium there is no net flow anywhere; at steady state everything flows, and levels hold because input matches output. The distinction settles a question the equilibrium chapter left open: the uncapped bottle drifted towards flatness because its loss was never made good, and a cell is that bottle with the loss continuously made good, held away from equilibrium by supply and drain that balance.

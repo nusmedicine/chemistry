@@ -70,6 +70,19 @@ that moves rather than anything labelled "energy".
 :::{chem-coupling}
 :::
 
+## Steady state and equilibrium
+
+One vessel of A and B, interconverting inside it and resting at B : A = 2. The
+inflow tap supplies A, the outflow tap drains whatever reaches it, and the
+molecules move like a fluid: arrivals fall in from the pipe mouth, departures
+drift to the outlet, and the liquid surface tracks the count. Matched taps hold
+the level while everything passes through and keep B : A below 2; mismatched
+taps fill or drain the vessel; sealing shuts both taps and the mixture relaxes
+to 2, then trades one-for-one.
+
+:::{chem-steady}
+:::
+
 ## Ion trapping explorer
 
 One population of molecules shared between two compartments of equal volume,

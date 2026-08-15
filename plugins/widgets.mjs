@@ -372,9 +372,25 @@ const coupling = {
   },
 };
 
+const steady = {
+  name: 'chem-steady',
+  doc: 'Steady state against equilibrium: one vessel of A and B (B : A rests at 2) with an inflow tap supplying A, an outflow tap draining the mixture, and a seal that shuts both. Matched taps hold the level while everything flows; sealing lets the mixture settle to its resting ratio.',
+  run() {
+    // No-JS fallback carries both cases in words, since this widget replaces
+    // a figure rather than accompanying one.
+    const fallback =
+      '<p>One vessel of molecules, A and B, which interconvert inside it and rest at B : A = 2 when left alone.</p><ul>' +
+      '<li>Sealed: nothing enters or leaves. A and B keep trading places, and the ratio settles at 2 and stays there. Equilibrium.</li>' +
+      '<li>Open, with the inflow supplying A as fast as the outflow drains the mixture: the level holds while every molecule passes through, and the flow keeps B : A below 2. Steady state.</li>' +
+      '<li>Open, with the taps mismatched: the level rises or falls. With the supply off, the vessel drains until the outflow has nothing left to take, the uncapped bottle gone flat.</li>' +
+      '</ul>';
+    return [{ type: 'html', value: `<div class="chem-widget chem-steady">${fallback}</div>` }];
+  },
+};
+
 const plugin = {
   name: 'Chemistry widgets',
-  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile, coupling],
+  directives: [bridge, ionisation, mol3d, titration, mcq, progress, atom, bond, dilution, lechatelier, roadmap, groupspot, superpose, zwitterion, partition, profile, coupling, steady],
 };
 
 export default plugin;

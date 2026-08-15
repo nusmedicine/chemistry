@@ -6,7 +6,6 @@ Outputs committed to content/part3-bridge/figures/:
   thioester-transfer.svg acetyl moving from a thioester to an alcohol
   aldol-scheme.svg       a C-C bond formed next to a carbonyl
   decarb-scheme.svg      a beta-keto acid losing CO2
-  steady-state.svg       closed-bottle equilibrium vs open-basin steady state
 """
 
 from pathlib import Path
@@ -103,44 +102,6 @@ draw_reaction("CC(C)=O.C=O>>CC(=O)CCO", "aldol-scheme.svg")
 # A beta-keto acid losing its carboxyl as CO2.
 draw_reaction("CC(=O)CC(=O)O>>CC(C)=O.O=C=O", "decarb-scheme.svg")
 
-
-# -------------------------------------------------------------- steady state
-fig, axes = plt.subplots(1, 2, figsize=(9.0, 3.5))
-
-ax = axes[0]
-# sealed bottle: rectangle with a lid, liquid level, internal double arrows
-ax.plot([0.8, 0.8, 2.2, 2.2], [2.6, 0.3, 0.3, 2.6], color=INK, lw=2)
-ax.hlines(2.6, 0.7, 2.3, color=INK, lw=3.2)
-ax.fill_between([0.82, 2.18], 0.32, 1.5, color="#dbeafe")
-ax.hlines(1.5, 0.82, 2.18, color=BLUE_HEX, lw=1.6)
-ax.annotate("", (1.3, 1.95), (1.3, 1.15), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1.4))
-ax.annotate("", (1.7, 1.15), (1.7, 1.95), arrowprops=dict(arrowstyle="-|>", color=MUTED, lw=1.4))
-ax.text(1.5, -0.05, "sealed: exchange continues,\nnothing enters or leaves", ha="center",
-        va="top", fontsize=9.5, color=MUTED)
-ax.set_title("equilibrium", fontsize=11, color=INK)
-
-ax = axes[1]
-# open basin: inflow arrow, outflow arrow, constant level
-ax.plot([0.8, 0.8, 2.2, 2.2], [2.3, 0.3, 0.3, 2.3], color=INK, lw=2)
-ax.fill_between([0.82, 2.18], 0.32, 1.5, color="#dbeafe")
-ax.hlines(1.5, 0.82, 2.18, color=BLUE_HEX, lw=1.6)
-ax.add_patch(FancyArrowPatch((0.25, 2.35), (1.0, 1.62), arrowstyle="-|>",
-                             mutation_scale=14, lw=2.2, color=AMBER_HEX))
-ax.text(0.16, 2.45, "in", fontsize=10, color=AMBER_HEX)
-ax.add_patch(FancyArrowPatch((2.18, 0.6), (2.95, 0.35), arrowstyle="-|>",
-                             mutation_scale=14, lw=2.2, color=AMBER_HEX))
-ax.text(3.0, 0.28, "out", fontsize=10, color=AMBER_HEX)
-ax.text(1.5, -0.05, "open: the level holds because\ninflow matches outflow", ha="center",
-        va="top", fontsize=9.5, color=MUTED)
-ax.set_title("steady state", fontsize=11, color=INK)
-
-for ax in axes:
-    ax.set_xlim(-0.1, 3.4)
-    ax.set_ylim(-0.75, 2.95)
-    ax.set_aspect("equal")
-    ax.axis("off")
-
-fig.tight_layout()
-fig.savefig(FIGS / "steady-state.svg", bbox_inches="tight")
-plt.close(fig)
-print("wrote steady-state.svg")
+# The steady-state-vs-equilibrium figure was replaced by the {chem-steady}
+# widget (interactive/src/SteadyState.svelte); its generator block is
+# recoverable from git history if a static version is ever wanted again.

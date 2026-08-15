@@ -44,7 +44,7 @@ When sugar and fat are dismantled, the pieces converge on one two-carbon fragmen
 
 The link used is a **thioester**: an ester with sulfur in the bridging position. The sulfur belongs to **coenzyme A** (CoA), a long molecule whose only reactive part is the thiol at its tip, and acetyl riding CoA is **acetyl-CoA**, the compound at the centre of every metabolic chart.
 
-Sulfur is the working choice for a reason the ester chapter set up. An ordinary ester is calmed by its bridging oxygen, which shares a spare pair into the C=O, the sharing that steadies amides too. Sulfur, a larger atom, shares poorly, so a thioester keeps nearly the full reactivity of its carbonyl, and the acyl group passes readily to the next hydroxyl or amine.
+Sulfur is the working choice for a reason met with amides. An amide is steadied by its nitrogen sharing a spare pair into the C=O, and an ordinary ester is calmed the same way, a little less, by its bridging oxygen. Sulfur, a larger atom, shares poorly, so a thioester keeps nearly the full reactivity of its carbonyl, and the acyl group passes readily to the next hydroxyl or amine.
 
 :::{figure} figures/thioester-transfer.svg
 :alt: Reaction scheme. A thioester plus an alcohol gives an ordinary ester plus a free thiol.
@@ -62,11 +62,11 @@ A carbonyl polarises its neighbourhood. The carbon attached to a C=O can give up
 Two carbonyl compounds joining. The new C–C bond (between the fragments) forms at the carbon beside acetone's C=O.
 :::
 
-The exhaust leaves by the matching route. A carboxyl positioned two carbons from a C=O falls away as CO₂ (**decarboxylation**), and every CO₂ molecule you exhale left its parent this way.
+The exhaust leaves by the matching route. A carboxyl sitting next to a C=O, or with one carbon between them, falls away as CO₂ (**decarboxylation**), and every CO₂ molecule you exhale left its parent from one of those two positions.
 
 :::{figure} figures/decarb-scheme.svg
-:alt: Reaction scheme. A keto acid, with a carboxyl two carbons from a ketone C double bond O, gives acetone plus carbon dioxide.
-Decarboxylation. The carboxyl two carbons from the C=O departs as CO₂.
+:alt: Reaction scheme. A keto acid, with one carbon between its carboxyl and a ketone C double bond O, gives acetone plus carbon dioxide.
+Decarboxylation, drawn for the case with one carbon between carboxyl and C=O: the carboxyl departs as CO₂.
 :::
 
 Between the big moves sit small adjustments: water added or removed across a C=C, and the C=O itself shifted one carbon along the chain by isomerisation. Neither changes the oxidation count; they reposition groups so the next big move lines up.
@@ -82,7 +82,7 @@ Nitrogen also moves by chemistry already met. An amine plus a carbonyl gives an 
 | acyl transfer | an acetyl swaps its thioester for a new partner | ester chemistry, minus the calming oxygen |
 | C–C make or break | a bond forms or splits beside a C=O | carbonyl polarisation |
 | decarboxylation | a carboxyl leaves as CO₂ | the same carbonyl neighbourhood |
-| hydration and isomerisation | water across a C=C; a C=O reposition | addition chemistry |
+| hydration and isomerisation | water across a C=C; a C=O reposition | small repositioning steps, no rung changed |
 | transamination | an amino group changes skeletons via an imine | imine formation and hydrolysis |
 
 ## Carriers, loaded and waiting

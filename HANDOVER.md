@@ -159,9 +159,18 @@ reused tabs restore old slider/form state, which can look like a bug.
   a pedagogy review (user-driven): the bridge-to-hook seam read as
   disjointed, and labelling the recap fixes the expectation without boxing
   the hook (boxed hooks signal "skippable", and the hooks are load-bearing
-  anchors). Objectives stay after the hook (Gagné: attention before
-  objectives). Bridge prose no longer opens with "Chapter N"; the kicker
-  carries the attribution.
+  anchors). Bridge prose no longer opens with "Chapter N"; the kicker
+  carries the attribution. **Then the standalone hook was retired
+  altogether** (user decision, after ch 14's hook inflated into a
+  distractor): the opening is now bridge + link to the chapter's subject,
+  objectives directly after, and concrete facts live inside the sections
+  that teach them. Chapter 14 follows the new form; **chapters 1–13 still
+  carry hook paragraphs pending a de-drift pass**, which should also check
+  Part II ch 10–13 against WRITING.md's anti-drift rules (tables/bullets
+  as organisers, no protagonist molecules, clinical facts as one-sentence
+  anchors or pointers only). The Part II roadmap acts were regrouped at
+  the same time: ch 13 sits under "What makes molecules distinct", and
+  "The reactions of biology" is ch 14–15.
 - **Reference discipline** (August 2026, user-driven): chapter numbers only
   in bridges and Why-this-matters pointers; concepts by name everywhere
   else. Transactional and mixed metaphors are banned habits in WRITING.md.

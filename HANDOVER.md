@@ -36,27 +36,35 @@ captures the whole stack recipe for reuse in other projects.
   Part III.
 - **Both parts open with roadmap pages** (`/foundations-roadmap`,
   `/organic-roadmap`) — see the decisions section.
-- **The writing law hardened this session** (all rules now in WRITING.md,
-  applied book-wide): bridges open every chapter *before* the hook;
-  transactional metaphors (entry fees, payoffs, "X sells Y") and mixed
-  metaphors ("equilibrium defends") are banned and were swept out; chapter
-  numbers appear only in bridges and Why-this-matters pointers — body prose
-  refers to concepts by name, never "chapter X's Y".
-- **Part I was resequenced twice in August 2026** after scaffolding reviews:
-  first, equilibrium was split out of thermodynamics and moved before acids;
-  second, a curse-of-knowledge audit found the book used reactions, equations,
-  → and ⇌ without ever teaching them — a new "Chemical reactions" chapter was
-  inserted as ch 4 (GCSE order: equations before moles) and everything after
-  shifted by one. The book is now 18 chapters. Current Part I order:
+- **The writing law hardened again in the August 2026 style audit** (see
+  [AUDIT.md](AUDIT.md) for the full findings and status): punctuation
+  budgets (semicolon-antithesis, drumroll colons, em-dash cap including MCQ
+  feedback), retired furniture ("Three previews of later chapters:",
+  "A common error is…" as a fixed opener), bridge-into-hook flow with
+  variety, agency-personification ban (grip/grab/claim/announce/wear/spend),
+  applause-line and caption-template rations, no verbatim sentence reuse.
+  The closing section of every chapter is now **"Where this leads"** (2–4
+  varied bullets, no lead-in sentence) — the old "Why this matters for
+  medicine" is gone book-wide. All 13 drafted chapters were swept, one
+  commit each; the `.claude/skills/prose-sweep` skill automates the audit
+  for future chapters. Earlier rules still stand: bridges open every
+  chapter before the hook; transactional and mixed metaphors banned;
+  chapter numbers only in bridges and Where-this-leads pointers.
+- **Part I has been resequenced three times in August 2026**: equilibrium
+  split out and moved before acids; a "Chemical reactions" chapter inserted
+  as ch 4; and finally **chapters 7 and 8 swapped** so the order follows the
+  roadmap's thematic acts ("What governs change" = equilibrium + energy;
+  "Two particles run the body" = acids + redox). Current Part I order:
   1 atoms · 2 bonding · 3 shape/forces · 4 chemical reactions ·
-  5 moles/concentration · 6 equilibrium · 7 acids/bases/buffers ·
-  8 reaction energy and rates · 9 redox.
+  5 moles/concentration · 6 equilibrium · **7 reaction energy and rates ·
+  8 acids/bases/buffers** · 9 redox. The book is 18 chapters.
 - **[LEDGER.md](LEDGER.md) is the defence against recurrence**: every term and
   notation each chapter introduces, with a mandatory pre-commit sweep (rule in
   WRITING.md). Keep it current in the same commit as any chapter change.
-- **Chapter 7 (acids) is the original style-calibration sample**; match its
+- **Chapter 8 (acids) is the original style-calibration sample**; match its
   voice, widget usage, and MCQ style — as amended by the newer WRITING.md
-  rules above, which post-date it.
+  rules above, which post-date it. Run the `/prose-sweep` skill on any
+  chapter before committing it.
 - **Part II so far:** 10 carbon frameworks (first RDKit-from-SMILES figures);
   11 functional groups (chem-groupspot widget, five molecules); 12
   stereochemistry (chem-superpose enantiomer viewer, locally embedded/aligned
@@ -74,8 +82,8 @@ captures the whole stack recipe for reuse in other projects.
 | `{chem-mol3d}` | Rotatable 3D molecule (3Dmol.js, lazy chunk); local SDF files in `interactive/public/structures/`; `zoom` option for small molecules | Ch 3, 16–18 |
 | `{chem-dilution}` | Fixed solute, variable volume; particles in constant motion | Ch 5 |
 | `{chem-lechatelier}` | Disturb A⇌B, watch conversion restore the fixed ratio | Ch 6 |
-| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 7, 13; later 18 |
-| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 7 |
+| `{chem-ionisation}` | Two-pool equilibrium explorer: molecules migrate with pH, continuous two-way exchange at rest; starts at the pKa | Ch 8, 13; later 18 |
+| `{chem-titration}` | Exact charge-balance titration curve, pKa slider, buffer band | Ch 8 |
 | `{chem-mcq}` | Interactive MCQ: instant per-option feedback, retry, localStorage persistence, per-question Reset | Every chapter |
 | `{chem-progress}` | "n of m correct" dots + Reset all; place once under the Check-your-understanding heading | Every chapter |
 | `{chem-roadmap}` | Part roadmap (arg = part number): syllabus spine of clickable chapter rows, hover-explained dependencies, plain-list fallback | Roadmap pages |
@@ -166,9 +174,10 @@ reused tabs restore old slider/form state, which can look like a bug.
    ring closure is the aldehyde meeting a hydroxyl (both taught in ch 11)
    and its ring carbon becomes a new chiral centre (ch 12's handedness —
    this is the roadmap's 12→14 skip-link); glycation is the amine + carbonyl
-   imine reaction, and HbA1c its clinical readout. Write to the chapter 7
-   standard as amended: bridge first, concepts not chapter numbers, five
-   MCQs, ledger sweep.
+   imine reaction, and HbA1c its clinical readout. Write to the chapter 8
+   standard as amended by the August audit rules: bridge flowing into hook,
+   "Where this leads" close (2–4 bullets, no lead-in), five MCQs with
+   varied feedback, `/prose-sweep` pass, ledger sweep.
 2. **Chapter 15, Condensation and hydrolysis**, completes Part II — esters,
    amides, phosphoesters/anhydrides; making and breaking biological
    polymers. Then the Part III roadmap page (pattern: `00-*-roadmap.md`,

@@ -4,6 +4,29 @@ Consolidated findings from a three-way sweep (language tics Part I, language tic
 Part II, whole-book flow review) of chapters 1–13 plus both roadmap pages.
 Working checklist for the pre-Part-III cleanup. Delete when done.
 
+## STATUS — sweep executed 15 Aug 2026
+
+All of section A (tics), B1 (reader-facing breaks), B2 (worked examples and
+MCQs) and B3 (pacing/ordering) were fixed across chapters 1–13, one commit
+per chapter, after the WRITING.md amendments (commit "Codify anti-tic
+writing rules") and the 7↔8 resequence. The `/prose-sweep` skill encodes
+the method for future chapters. Spot checks confirm zero hits for the old
+heading, "Three previews", "A common error", the applause lines, the
+agency-verb cluster, and chapter-subject meta-commentary; semicolon density
+is down from 8.5–15/1k words to 2–10/1k gross (remaining instances are
+audit-lists, single definitional pairs, and varied MCQ feedback, not the
+A;B template).
+
+Consciously left as-is (cosmetic tier):
+- B4 hook-formula repetition: chapters 3, 7 (energy) and 12 still open on a
+  two-similar-things contrast; each earns it individually. Revisit only if
+  it grates on a full read-through.
+- B4 kitchen-vs-clinic hook distribution — unchanged.
+- Ch 11 "Same group, same behaviour" appears as heading, rule and MCQ
+  feedback — kept: it is the chapter's named rule and a ledger term.
+- Part II roadmap still describes stub chapters 14–15 (expected until they
+  are drafted).
+
 The banned-word list itself is clean (zero hits for delve/crucial/robust/
 Moreover/Interestingly/Remember-that). What survives is syntax, rhythm, and
 furniture — patterns WRITING.md does not yet name.

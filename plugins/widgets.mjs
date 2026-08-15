@@ -170,8 +170,8 @@ const ROADMAP_FALLBACKS = {
     '<p>The stages of foundational chemistry:</p><ol>' +
     '<li>Structure — ch 1 atoms and elements; ch 2 chemical bonding; ch 3 shape and forces.</li>' +
     '<li>Change — ch 4 chemical reactions; ch 5 moles and concentration.</li>' +
-    '<li>What governs change — ch 6 equilibrium; ch 8 energy and rates.</li>' +
-    '<li>Two particles run the body — ch 7 acids, bases, buffers; ch 9 oxidation and reduction.</li>' +
+    '<li>What governs change — ch 6 equilibrium; ch 7 energy and rates.</li>' +
+    '<li>Two particles run the body — ch 8 acids, bases, buffers; ch 9 oxidation and reduction.</li>' +
     '</ol>',
   2:
     '<p>The stages of organic chemistry:</p><ol>' +

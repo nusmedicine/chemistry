@@ -95,22 +95,30 @@
           ],
         },
         {
-          label: 'Recognition',
+          label: 'Transformation',
           cls: 'a2',
           chapters: [
-            { n: 17, q: 'How do molecules recognise each other?', t: 'Molecular recognition', slug: 'molecular-recognition' },
+            { n: 17, q: 'What does the body do with them?', t: 'Chemical moves of metabolism', slug: 'metabolism-moves' },
+          ],
+        },
+        {
+          label: 'Recognition',
+          cls: 'a3',
+          chapters: [
+            { n: 18, q: 'How do molecules recognise each other?', t: 'Molecular recognition', slug: 'molecular-recognition' },
           ],
         },
         {
           label: 'Drugs',
-          cls: 'a3',
+          cls: 'a4',
           chapters: [
-            { n: 18, q: 'What makes a molecule a medicine?', t: 'The chemistry of drugs', slug: 'drug-chemistry' },
+            { n: 19, q: 'What makes a molecule a medicine?', t: 'The chemistry of drugs', slug: 'drug-chemistry' },
           ],
         },
       ],
       deps: [
-        { from: 16, to: 18, note: "Chapter 18's drug targets and clearing enzymes are chapter 16's proteins." },
+        { from: 16, to: 18, note: "Chapter 18 re-reads chapter 16's molecules through the forces between them." },
+        { from: 17, to: 19, note: "Chapter 19's drug metabolism reuses chapter 17's chemical moves." },
       ],
     },
   };

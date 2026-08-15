@@ -87,7 +87,7 @@ A molecule with a hydrophilic end and a hydrophobic end is called **amphipathic*
 
 - **Membranes.** The bilayer is the hydrophobic effect holding your anatomy together at its smallest scale; Part III builds receptors and channels into it.
 - **Protein shape.** Proteins fold with hydrogen bonds and bury their nonpolar parts in hydrophobic cores; the forces of this chapter set the shapes of Part III.
-- **Which drugs dissolve where.** "Like dissolves like", plus the ionisation of chapter 8, decides whether a medicine dissolves in gut fluid and crosses the oily membrane — the central trade-off of chapter 18.
+- **Which drugs dissolve where.** "Like dissolves like", plus the ionisation of chapter 8, decides whether a medicine dissolves in gut fluid and crosses the oily membrane — the central trade-off of chapter 19.
 
 ## Check your understanding
 

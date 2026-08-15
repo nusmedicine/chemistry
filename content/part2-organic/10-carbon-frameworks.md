@@ -104,7 +104,7 @@ This is the chemistry behind two words on every nutrition label. A **saturated**
 
 ## Where this leads
 
-- **Drug structures are now readable.** Every structure in chapter 18 — and on every data sheet you will ever see — is a skeletal drawing built from this chapter's rules.
+- **Drug structures are now readable.** Every structure in chapter 19 — and on every data sheet you will ever see — is a skeletal drawing built from this chapter's rules.
 - **Membranes and fats.** Saturated against unsaturated is a statement about double-bond kinks; Part III turns chain packing into cell membranes and cholesterol.
 - **Decorated skeletons.** The carbohydrates, fats and proteins of chapter 16 are carbon frameworks bearing small reactive groups — the subject of the next chapter.
 

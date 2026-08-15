@@ -211,8 +211,9 @@ const ROADMAP_FALLBACKS = {
   3:
     '<p>The stages of the bridge to medicine:</p><ol>' +
     '<li>Assembly — ch 16 the biomolecules.</li>' +
-    '<li>Recognition — ch 17 molecular recognition.</li>' +
-    '<li>Drugs — ch 18 the chemistry of drugs.</li>' +
+    '<li>Transformation — ch 17 chemical moves of metabolism.</li>' +
+    '<li>Recognition — ch 18 molecular recognition.</li>' +
+    '<li>Drugs — ch 19 the chemistry of drugs.</li>' +
     '</ol>',
 };
 

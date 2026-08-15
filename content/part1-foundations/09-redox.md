@@ -78,7 +78,7 @@ NADH passes its electrons to the **electron transport chain**, a relay of protei
 ## Where this leads
 
 - **Metabolism.** Food carbons descend the ladder step by enzyme-catalysed step, handing electrons to NAD⁺ at each one; Part III follows the carriers into the biomolecules.
-- **Drug clearance.** The liver's main chemical treatment of foreign molecules — ethanol included — is enzymatic oxidation, the subject of chapter 18.
+- **Drug clearance.** The liver's main chemical treatment of foreign molecules — ethanol included — is enzymatic oxidation, the subject of chapter 19.
 - **Oxidants cut both ways.** Immune cells kill microbes with deliberate bursts of oxidising agents, and red blood cells need constant protection from the same chemistry — G6PD deficiency, common in Singapore, is a gap in that protection.
 
 ## Check your understanding

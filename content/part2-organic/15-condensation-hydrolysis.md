@@ -114,8 +114,8 @@ Lasting is a question of rate, not of equilibrium. An amide in neutral water tak
 ## Where this leads
 
 - **The biomolecules.** Chapter 16 builds carbohydrates, proteins, fats and DNA from their monomers, and every joint is one of the links met here.
-- **A strained amide.** Penicillin's centre is an amide bent into a four-membered ring, and the strain is what makes it lethal to bacteria; chapter 18 shows how.
-- **Prodrugs.** Chapter 18 shows medicines designed as esters, inactive as swallowed, that the body's own hydrolysis switches on.
+- **A strained amide.** Penicillin's centre is an amide bent into a four-membered ring, and the strain is what makes it lethal to bacteria; chapter 19 shows how.
+- **Prodrugs.** Chapter 19 shows medicines designed as esters, inactive as swallowed, that the body's own hydrolysis switches on.
 
 ## Check your understanding
 

@@ -110,7 +110,7 @@ Aspirin last: the worked example above already told its two oxygen groups apart.
 
 ## Where this leads
 
-- **Reading drugs.** Chapter 18's structures read as a handful of clusters with known behaviour — acid here, base there, ester waiting to be split by the liver.
+- **Reading drugs.** Chapter 19's structures read as a handful of clusters with known behaviour — acid here, base there, ester waiting to be split by the liver.
 - **Biomolecule parts.** Sugars are hydroxyls plus a carbonyl, amino acids an amine plus a carboxyl, fats esters of long chains; chapter 16 builds all three from this chapter's groups.
 - **Charge at body pH.** The acid and base groups met here are what chapter 13 sets against pH 7.4, and drug absorption and distribution follow.
 

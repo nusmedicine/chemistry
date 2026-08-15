@@ -97,8 +97,8 @@ It is also why pharmacology cares. Half of all drugs are chiral, and the two for
 ## Where this leads
 
 - **Biology's raw materials are single-handed.** L-amino acids and D-sugars are fixed choices, and the structures of chapter 16 inherit them everywhere.
-- **Enantiomers are separate drugs.** Thalidomide, sold in the 1950s for morning sickness, caused severe birth defects attributed to differing biology of its two enantiomers — the episode that rebuilt drug regulation. Regulators now treat a mirror-image pair as distinct compounds; chapter 18 looks at single-enantiomer medicines.
-- **Molecular recognition.** Chapter 17's receptor binding is intermolecular forces plus handedness.
+- **Enantiomers are separate drugs.** Thalidomide, sold in the 1950s for morning sickness, caused severe birth defects attributed to differing biology of its two enantiomers — the episode that rebuilt drug regulation. Regulators now treat a mirror-image pair as distinct compounds; chapter 19 looks at single-enantiomer medicines.
+- **Molecular recognition.** Chapter 18's receptor binding is intermolecular forces plus handedness.
 
 ## Check your understanding
 

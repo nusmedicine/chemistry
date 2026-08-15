@@ -35,8 +35,9 @@ project:
       children:
         - file: content/part3-bridge/00-bridge-roadmap.md
         - file: content/part3-bridge/16-biomolecules.md
-        - file: content/part3-bridge/17-molecular-recognition.md
-        - file: content/part3-bridge/18-drug-chemistry.md
+        - file: content/part3-bridge/17-metabolism-moves.md
+        - file: content/part3-bridge/18-molecular-recognition.md
+        - file: content/part3-bridge/19-drug-chemistry.md
     - title: Appendix
       children:
         - file: content/widgets-demo.md

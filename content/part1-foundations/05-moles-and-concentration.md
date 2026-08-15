@@ -115,7 +115,7 @@ The same conversion makes a glucose meter reading tangible: 5.5 mmol/L × 180 mg
 ## Where this leads
 
 - **Lab reports.** Sodium, potassium, glucose, creatinine — all mmol/L or µmol/L. Reading them is reading concentrations, and mistaking units is a real category of clinical error.
-- **From dose to effect.** A tablet is quoted in mg, but the body meets molecules — molar mass links the label to the action (chapter 18).
+- **From dose to effect.** A tablet is quoted in mg, but the body meets molecules — molar mass links the label to the action (chapter 19).
 - **pH needs the nano scale.** Chapter 8 takes the 40 nmol/L point on the figure and compresses the whole hydrogen-ion axis into one number, once chapter 6 has put square brackets to work in the equilibrium constant.
 
 ## Check your understanding

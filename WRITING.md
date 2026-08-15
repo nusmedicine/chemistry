@@ -77,6 +77,11 @@ pass the checklist at the bottom before it is committed.
 ## Explanations
 
 - Mechanism before assertion: show *why* something happens, then name it.
+- **A paragraph of spatial description is a missing figure.** When saying who
+  bonds to whom takes more than a couple of sentences, draw it — a generated
+  before-and-after scheme — and let the prose carry only the why. Every named
+  transformation the reader must recognise gets its own scheme, never a
+  neighbouring one to extrapolate from.
 - Define each term once, precisely, at first use — then use it freely without
   re-apologising ("as a reminder, pKa is…" is banned after the definition chapter).
 - At most one analogy per concept. It must map structurally onto the chemistry (say

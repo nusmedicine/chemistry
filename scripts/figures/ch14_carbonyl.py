@@ -37,6 +37,8 @@ def draw_reaction(smiles, name, width=760, height=200):
 # --------------------------------------------- hemiacetal and imine schemes
 # Acetaldehyde + methanol -> the hemiacetal (one carbon holding OH and OR).
 draw_reaction("CC=O.CO>>COC(C)O", "hemiacetal-scheme.svg")
+# Hemiacetal + a second methanol -> the acetal (two OR links), releasing water.
+draw_reaction("COC(C)O.CO>>COC(C)OC.O", "acetal-scheme.svg")
 # Acetaldehyde + methylamine -> the imine, releasing water.
 draw_reaction("CC=O.CN>>CC=NC.O", "imine-scheme.svg")
 

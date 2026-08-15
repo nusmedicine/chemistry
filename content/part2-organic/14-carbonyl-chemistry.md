@@ -59,7 +59,14 @@ The **hemiacetal**'s signature is its single carbon holding an OH and an O–C l
 
 Between two free-floating molecules the balance favours the starting materials, so mixed aldehydes and alcohols stay mostly unreacted. The case that matters comes in the next section.
 
-The **acetal** is the hemiacetal's sealed form: a second alcohol replaces the OH, a water molecule is given off, and the carbon is left holding two O–C links. Unlike the hemiacetal, an acetal does not reopen in water on its own — splitting it needs acid or an enzyme. Acetals are the links that join sugars to each other: lactose, milk's sugar, is two rings connected through one, and digesting it means an enzyme splitting that link (the enzyme most adults in Singapore stop making — hence lactose intolerance).
+The **acetal** is the hemiacetal's sealed form: a second alcohol replaces the OH, a water molecule is given off, and the carbon is left holding two O–C links.
+
+:::{figure} figures/acetal-scheme.svg
+:alt: Reaction scheme. The hemiacetal from the previous figure plus a second methanol gives an acetal, in which the central carbon is bonded to two O CH3 groups, plus water.
+The second step. The hemiacetal's OH is replaced by another alcohol, leaving the central carbon with two O–C links — an acetal — and releasing water.
+:::
+
+Unlike the hemiacetal, an acetal does not reopen in water on its own — splitting it needs acid or an enzyme. Acetals are the links that join sugars to each other: lactose, milk's sugar, is two rings connected through one, and digesting it means an enzyme splitting that link (the enzyme most adults in Singapore stop making — hence lactose intolerance).
 
 ::::{note} Worked example: reading a ring
 **A six-membered ring in a biomolecule contains one oxygen, and the carbon beside that oxygen bears an OH. What is that corner?**

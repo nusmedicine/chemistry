@@ -1,4 +1,4 @@
-# Roadmap of foundational chemistry
+# Roadmap
 
 The chapters ahead build in four stages: what the body is made of, how it changes, what governs the change, and the two exchanges the body runs on.
 

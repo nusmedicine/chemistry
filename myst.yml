@@ -6,6 +6,8 @@ project:
   keywords: [chemistry, organic chemistry, medicine, biochemistry, pharmacology, preclinical]
   authors:
     - name: Kenneth Ban
+      affiliations:
+        - Department of Biochemistry, NUS
   plugins:
     - plugins/widgets.mjs
   toc:
@@ -38,9 +40,10 @@ project:
         - file: content/part3-bridge/17-metabolism-moves.md
         - file: content/part3-bridge/18-molecular-recognition.md
         - file: content/part3-bridge/19-drug-chemistry.md
-    - title: Appendix
-      children:
-        - file: content/widgets-demo.md
+    # Developer reference for the widget pipeline (see CLAUDE.md); built but
+    # kept out of the reader-facing navigation.
+    - file: content/widgets-demo.md
+      hidden: true
 site:
   template: book-theme
   options:

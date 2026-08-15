@@ -39,9 +39,9 @@ There are three ways to see an oxidation, each a coarser view of the same electr
 
 For carbon compounds, a shortcut nearly always suffices: **losing hydrogen or gaining oxygen is oxidation, and gaining hydrogen or losing oxygen is reduction.** The shortcut is the same count in disguise. A C–H bond leaves the shared electrons sitting close to carbon, while a C–O bond hauls them away towards oxygen. Swap an H for an O and carbon's share of electrons falls, an oxidation without a single formal count.
 
-## The carbon ladder
+## The carbon oxidation ladder
 
-A nutrition label credits fat with 37 kilojoules per gram and carbohydrate with 17. (The **kilojoule**, kJ, is the energy unit on every Singapore nutrition label.) The reason for the gap is a ladder.
+A nutrition label credits fat with 37 kilojoules per gram and carbohydrate with 17. (The kilojoule, kJ, the unit of the barriers met with reaction energy, is also the energy unit on every Singapore nutrition label.) The reason for the gap is a ladder.
 
 :::{figure} figures/carbon-ladder.svg
 :alt: Five rungs descending from left to right, each a carbon compound: methane CH4, methanol CH3OH, formaldehyde HCHO, formic acid HCOOH, and carbon dioxide CO2. The vertical axis is the energy held in the carbon's electrons. Arrows between rungs are labelled: each step down loses two hydrogens or gains one oxygen, an oxidation that releases energy. Annotations mark that fat carbons start near the top rung, carbohydrate carbons one rung lower, and that carbon dioxide at the bottom is fully oxidised, the carbon you exhale.
